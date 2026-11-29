@@ -102,14 +102,21 @@ describe('pickQuestionsForSession', () => {
       const generated = Array.from({ length: 60 }, (_, i) =>
         mcq(`g${s}-${i}`, `g${s}-${i}`, `G${s}-${i}`, true),
       );
-      const picks = pickQuestionsForSession([...authored, ...generated], history, 10, mulberry32(s));
+      const picks = pickQuestionsForSession(
+        [...authored, ...generated],
+        history,
+        10,
+        mulberry32(s),
+      );
       expect(picks).toHaveLength(10);
       expect(picks.filter((q) => !q.procedural)).toHaveLength(5);
     }
   });
 
   it('avoids the same answer twice in a row when possible', () => {
-    const sameAnswers = Array.from({ length: 10 }, (_, i) => mcq(`q${i}`, `v${i}`, i % 2 ? 'A' : 'B'));
+    const sameAnswers = Array.from({ length: 10 }, (_, i) =>
+      mcq(`q${i}`, `v${i}`, i % 2 ? 'A' : 'B'),
+    );
     for (let seed = 0; seed < 20; seed += 1) {
       const picks = pickQuestionsForSession(sameAnswers, [], 10, mulberry32(seed));
       for (let i = 1; i < picks.length; i += 1) {

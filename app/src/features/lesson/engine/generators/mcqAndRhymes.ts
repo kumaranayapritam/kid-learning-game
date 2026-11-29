@@ -21,7 +21,12 @@ export function generateScienceMcqBank(module: ScienceMcqModule, rng: Rng): Ques
   const authored = generateAuthoredMcqs(module, rng);
   if (!module.generators?.length) return authored;
   const exclude = new Set(module.items.map((i) => i.question));
-  const generated = generateProceduralItems(module.generators, rng, PROCEDURAL_PER_SESSION, exclude);
+  const generated = generateProceduralItems(
+    module.generators,
+    rng,
+    PROCEDURAL_PER_SESSION,
+    exclude,
+  );
   return [
     ...authored,
     ...generated.map((item, gi) => ({

@@ -23,8 +23,25 @@ type Gen = (rng: Rng) => GeneratedItem;
 // ── helpers ──────────────────────────────────────────────────────────────────
 
 const ONES = [
-  'zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten',
-  'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen',
+  'zero',
+  'one',
+  'two',
+  'three',
+  'four',
+  'five',
+  'six',
+  'seven',
+  'eight',
+  'nine',
+  'ten',
+  'eleven',
+  'twelve',
+  'thirteen',
+  'fourteen',
+  'fifteen',
+  'sixteen',
+  'seventeen',
+  'eighteen',
   'nineteen',
 ];
 const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
@@ -73,10 +90,28 @@ function numItem(
   max = 100,
 ): GeneratedItem {
   const a = String(answer);
-  return { question, visual, answer: a, options: finalize(rng, a, numDistractors(rng, answer, min, max)) };
+  return {
+    question,
+    visual,
+    answer: a,
+    options: finalize(rng, a, numDistractors(rng, answer, min, max)),
+  };
 }
 
-const NAMES = ['Riya', 'Aman', 'Meera', 'Kabir', 'Anu', 'Ravi', 'Zoya', 'Arjun', 'Isha', 'Dev', 'Sara', 'Nikhil'];
+const NAMES = [
+  'Riya',
+  'Aman',
+  'Meera',
+  'Kabir',
+  'Anu',
+  'Ravi',
+  'Zoya',
+  'Arjun',
+  'Isha',
+  'Dev',
+  'Sara',
+  'Nikhil',
+];
 const THINGS = [
   { word: 'apples', emoji: '🍎' },
   { word: 'balloons', emoji: '🎈' },
@@ -113,8 +148,18 @@ function noBorrowSubPair(rng: Rng): [number, number] {
 const SHAPES = ['🔺', '🔵', '🟩', '⭐', '🟡', '❤️'];
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 const MONTHS = [
-  'January', 'February', 'March', 'April', 'May', 'June',
-  'July', 'August', 'September', 'October', 'November', 'December',
+  'January',
+  'February',
+  'March',
+  'April',
+  'May',
+  'June',
+  'July',
+  'August',
+  'September',
+  'October',
+  'November',
+  'December',
 ];
 const FRUITS = [
   { name: 'Apple', plural: 'apples', emoji: '🍎' },
@@ -166,7 +211,12 @@ const oneMoreLess: Gen = (rng) => {
   const n = more ? randomInt(rng, 1, 100 - step) : randomInt(rng, step, 100);
   const answer = more ? n + step : n - step;
   const word = step === 1 ? '1' : '10';
-  return numItem(rng, `What is ${word} ${more ? 'more' : 'less'} than ${n}?`, more ? '➕' : '➖', answer);
+  return numItem(
+    rng,
+    `What is ${word} ${more ? 'more' : 'less'} than ${n}?`,
+    more ? '➕' : '➖',
+    answer,
+  );
 };
 
 const placeValue: Gen = (rng) => {
@@ -175,11 +225,21 @@ const placeValue: Gen = (rng) => {
   const o = n % 10;
   const mode = randomInt(rng, 0, 2);
   if (mode === 0) {
-    const options = finalize(rng, String(t), [String(o), String(n), String(t + 1), String(Math.max(0, t - 1))]);
+    const options = finalize(rng, String(t), [
+      String(o),
+      String(n),
+      String(t + 1),
+      String(Math.max(0, t - 1)),
+    ]);
     return { question: `In ${n}, how many TENS?`, visual: `${n}`, answer: String(t), options };
   }
   if (mode === 1) {
-    const options = finalize(rng, String(o), [String(t), String(n), String((o + 1) % 10), String((o + 9) % 10)]);
+    const options = finalize(rng, String(o), [
+      String(t),
+      String(n),
+      String((o + 1) % 10),
+      String((o + 9) % 10),
+    ]);
     return { question: `In ${n}, how many ONES?`, visual: `${n}`, answer: String(o), options };
   }
   const swapped = o * 10 + t;
@@ -195,7 +255,7 @@ const placeValue: Gen = (rng) => {
 const numberNames: Gen = (rng) => {
   const n = randomInt(rng, 1, 100);
   const word = numberToWords(n);
-  const near = [n + 1, n - 1, n + 10, n - 10, n % 10 * 10 + Math.floor(n / 10)].filter(
+  const near = [n + 1, n - 1, n + 10, n - 10, (n % 10) * 10 + Math.floor(n / 10)].filter(
     (x) => x !== n && x >= 1 && x <= 100,
   );
   if (rng() < 0.5) {
@@ -287,7 +347,12 @@ const numberPattern: Gen = (rng) => {
 
 const shapePattern: Gen = (rng) => {
   const [a, b, c] = shuffle(rng, SHAPES) as [string, string, string];
-  const unit = pickRandom(rng, [[a, b], [a, a, b], [a, b, b], [a, b, c]]);
+  const unit = pickRandom(rng, [
+    [a, b],
+    [a, a, b],
+    [a, b, b],
+    [a, b, c],
+  ]);
   const total = unit.length * 2 + randomInt(rng, 1, unit.length - 1);
   const seq = Array.from({ length: total }, (_, i) => unit[i % unit.length]!);
   const answer = unit[total % unit.length]!;
@@ -385,7 +450,12 @@ const clock: Gen = (rng) => {
   const answer = label(hour, half);
   const other = ((hour % 12) + 1) as number;
   const prev = (((hour + 10) % 12) + 1) as number;
-  const distractors = [label(hour, !half), label(other, half), label(prev, half), label(other, !half)];
+  const distractors = [
+    label(hour, !half),
+    label(other, half),
+    label(prev, half),
+    label(other, !half),
+  ];
   if (rng() < 0.5) {
     return {
       question: 'What time does the clock show?',
@@ -445,14 +515,17 @@ const pictograph: Gen = (rng) => {
       question: `Look at the chart. Which fruit is ${most ? 'MOST' : 'LEAST'}?`,
       visual: chart,
       answer: target.name,
-      options: shuffle(rng, rows.map((r) => r.name)),
+      options: shuffle(
+        rng,
+        rows.map((r) => r.name),
+      ),
     };
   }
   if (mode === 2) {
     const total = rows.reduce((s, r) => s + r.n, 0);
     return numItem(rng, 'Look at the chart. How many fruits in all?', chart, total, 0, 30);
   }
-  const [x, y] = [...rows].sort((p, q) => q.n - p.n) as [typeof rows[0], typeof rows[0]];
+  const [x, y] = [...rows].sort((p, q) => q.n - p.n) as [(typeof rows)[0], (typeof rows)[0]];
   return numItem(
     rng,
     `Look at the chart. How many more ${x.plural} than ${y.plural}?`,

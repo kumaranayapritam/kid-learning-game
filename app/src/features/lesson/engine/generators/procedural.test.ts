@@ -29,7 +29,10 @@ describe.each(Object.entries(PROCEDURAL_GENERATORS))('generator %s', (_name, gen
       expect(item.question.length).toBeGreaterThan(0);
       expect(item.options.length).toBeGreaterThanOrEqual(2);
       expect(new Set(item.options).size, item.question).toBe(item.options.length);
-      expect(item.options.filter((o) => o === item.answer), item.question).toHaveLength(1);
+      expect(
+        item.options.filter((o) => o === item.answer),
+        item.question,
+      ).toHaveLength(1);
       expect(item.question).not.toMatch(/undefined|NaN/);
       expect(item.visual).not.toMatch(/undefined|NaN/);
       // CBSE Class 1 range: no numbers beyond 100 in the question or answer.
@@ -94,12 +97,18 @@ describe('arithmetic answers are correct', () => {
 
       const ba = PROCEDURAL_GENERATORS.beforeAfterBetween!(rng);
       const k = Number(ba.question.match(/\d+/)![0]);
-      const want = ba.question.includes('AFTER') ? k + 1 : ba.question.includes('BEFORE') ? k - 1 : k + 1;
+      const want = ba.question.includes('AFTER')
+        ? k + 1
+        : ba.question.includes('BEFORE')
+          ? k - 1
+          : k + 1;
       expect(Number(ba.answer), ba.question).toBe(want);
 
       const ml = PROCEDURAL_GENERATORS.oneMoreLess!(rng);
       const [step, base] = ml.question.match(/\d+/g)!.map(Number) as [number, number];
-      expect(Number(ml.answer), ml.question).toBe(ml.question.includes('more') ? base + step : base - step);
+      expect(Number(ml.answer), ml.question).toBe(
+        ml.question.includes('more') ? base + step : base - step,
+      );
     }
   });
 });
@@ -119,7 +128,9 @@ describe('content wiring', () => {
   it('every math and mental-math number topic has generators', () => {
     const numberTopics = LESSON_SUBJECTS.filter((s) => s.id === 'math' || s.id === 'mental_math')
       .flatMap((s) => s.modules)
-      .filter((m) => m.type === 'scienceMcq' && !m.id.startsWith('sci_') && m.id !== 'math_spatial_3d');
+      .filter(
+        (m) => m.type === 'scienceMcq' && !m.id.startsWith('sci_') && m.id !== 'math_spatial_3d',
+      );
     for (const m of numberTopics) {
       expect(m.type === 'scienceMcq' && m.generators?.length, m.id).toBeTruthy();
     }

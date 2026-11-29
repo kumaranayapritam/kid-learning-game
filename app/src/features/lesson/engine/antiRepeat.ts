@@ -56,8 +56,7 @@ function pickFresh(
     // Oldest first; shuffle within the oldest slice so the fallback order
     // still varies from session to session.
     const byAge = [...seen].sort(
-      (a, b) =>
-        recency.get(hashKey(getContentKey(a)))! - recency.get(hashKey(getContentKey(b)))!,
+      (a, b) => recency.get(hashKey(getContentKey(a)))! - recency.get(hashKey(getContentKey(b)))!,
     );
     const need = count - picks.length;
     // Only the older half is eligible, so the most recent session can
