@@ -40,15 +40,23 @@ export function makeQuestionId(moduleId: string, ...parts: (string | number)[]):
 
 /**
  * Four numeric answer options (as strings) around the correct answer,
- * clamped to [0, maxAnswer]. Ported from v1 with a bounded retry so tiny
- * ranges cannot loop forever.
+ * clamped to [minAnswer, maxAnswer]. Ported from v1 with a bounded retry so
+ * tiny ranges cannot loop forever.
  */
-export function numberOptions(rng: Rng, answer: number, maxAnswer: number, spread = 4): string[] {
+export function numberOptions(
+  rng: Rng,
+  answer: number,
+  maxAnswer: number,
+  spread = 4,
+  minAnswer = 0,
+): string[] {
   const set = new Set<number>([answer]);
   let attempts = 0;
   while (set.size < 4 && attempts < 200) {
-    const delta = randomInt(rng, -spread, spread);
-    set.add(Math.max(0, Math.min(maxAnswer, answer + delta)));
+    // For numbers > 20, mix nearby offsets with +/-10 so 2-digit distractors feel natural.
+    const useTenStep = maxAnswer > 20 && attempts % 3 === 0;
+    const delta = useTenStep ? (rng() < 0.5 ? -10 : 10) : randomInt(rng, -spread, spread);
+    set.add(Math.max(minAnswer, Math.min(maxAnswer, answer + delta)));
     attempts += 1;
   }
   return shuffle(rng, [...set]).map(String);

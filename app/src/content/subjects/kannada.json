@@ -1847,6 +1847,126 @@
           "visual": "🐻",
           "answer": "Bear",
           "options": ["Bear", "Boar", "Wolf", "Lion"]
+        },
+        {
+          "question": "\"ಜಿಂಕೆ\" ಎಂದರೆ ಯಾವ ಪ್ರಾಣಿ?",
+          "visual": "🦌",
+          "answer": "Deer",
+          "options": ["Deer", "Tiger", "Lion", "Bear"]
+        },
+        {
+          "question": "\"ಆಡು\" ಎಂದರೆ ಯಾವ ಪ್ರಾಣಿ?",
+          "visual": "🐐",
+          "answer": "Goat",
+          "options": ["Goat", "Sheep", "Cow", "Dog"]
+        }
+      ]
+    },
+    {
+      "id": "kan_numbers_100",
+      "title": "Kannada Numbers (10 to 100)",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "What is \"ಹತ್ತು\" (hattu)?",
+          "visual": "🔟",
+          "answer": "10",
+          "options": ["10", "20", "100", "1"]
+        },
+        {
+          "question": "What is \"ಇಪ್ಪತ್ತು\" (ippattu)?",
+          "visual": "2️⃣0️⃣",
+          "answer": "20",
+          "options": ["20", "12", "30", "2"]
+        },
+        {
+          "question": "What is \"ಮೂವತ್ತು\" (moovattu)?",
+          "visual": "3️⃣0️⃣",
+          "answer": "30",
+          "options": ["30", "13", "40", "20"]
+        },
+        {
+          "question": "What is \"ನಲವತ್ತು\" (nalavattu)?",
+          "visual": "4️⃣0️⃣",
+          "answer": "40",
+          "options": ["40", "14", "50", "30"]
+        },
+        {
+          "question": "What is \"ಐವತ್ತು\" (aivattu)?",
+          "visual": "5️⃣0️⃣",
+          "answer": "50",
+          "options": ["50", "15", "60", "40"]
+        },
+        {
+          "question": "What is \"ಅರವತ್ತು\" (aravattu)?",
+          "visual": "6️⃣0️⃣",
+          "answer": "60",
+          "options": ["60", "16", "70", "50"]
+        },
+        {
+          "question": "What is \"ಎಪ್ಪತ್ತು\" (eppattu)?",
+          "visual": "7️⃣0️⃣",
+          "answer": "70",
+          "options": ["70", "17", "80", "60"]
+        },
+        {
+          "question": "What is \"ಎಂಬತ್ತು\" (embattu)?",
+          "visual": "8️⃣0️⃣",
+          "answer": "80",
+          "options": ["80", "18", "90", "70"]
+        },
+        {
+          "question": "What is \"ತೊಂಬತ್ತು\" (tombattu)?",
+          "visual": "9️⃣0️⃣",
+          "answer": "90",
+          "options": ["90", "19", "100", "80"]
+        },
+        {
+          "question": "What is \"ನೂರು\" (nooru)?",
+          "visual": "💯",
+          "answer": "100",
+          "options": ["100", "10", "90", "1000"]
+        },
+        {
+          "question": "How do you say 20 in Kannada?",
+          "visual": "2️⃣0️⃣",
+          "answer": "ಇಪ್ಪತ್ತು (ippattu)",
+          "options": ["ಇಪ್ಪತ್ತು (ippattu)", "ಹತ್ತು (hattu)", "ಮೂವತ್ತು (moovattu)", "ನೂರು (nooru)"]
+        },
+        {
+          "question": "How do you say 50 in Kannada?",
+          "visual": "5️⃣0️⃣",
+          "answer": "ಐವತ್ತು (aivattu)",
+          "options": [
+            "ಐವತ್ತು (aivattu)",
+            "ನಲವತ್ತು (nalavattu)",
+            "ಅರವತ್ತು (aravattu)",
+            "ನೂರು (nooru)"
+          ]
+        },
+        {
+          "question": "How do you say 100 in Kannada?",
+          "visual": "💯",
+          "answer": "ನೂರು (nooru)",
+          "options": ["ನೂರು (nooru)", "ಹತ್ತು (hattu)", "ಐವತ್ತು (aivattu)", "ತೊಂಬತ್ತು (tombattu)"]
+        },
+        {
+          "question": "What comes after ತೊಂಬತ್ತೊಂಬತ್ತು (99)?",
+          "visual": "💯",
+          "answer": "ನೂರು (100)",
+          "options": ["ನೂರು (100)", "ಎಂಬತ್ತು (80)", "ಹತ್ತು (10)", "ಐವತ್ತು (50)"]
+        },
+        {
+          "question": "How do you say 30 in Kannada?",
+          "visual": "3️⃣0️⃣",
+          "answer": "ಮೂವತ್ತು (moovattu)",
+          "options": [
+            "ಮೂವತ್ತು (moovattu)",
+            "ಇಪ್ಪತ್ತು (ippattu)",
+            "ನಲವತ್ತು (nalavattu)",
+            "ಹತ್ತು (hattu)"
+          ]
         }
       ]
     }

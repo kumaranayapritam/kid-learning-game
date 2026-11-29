@@ -2,7 +2,7 @@
   "id": "english",
   "name": "English",
   "icon": "📘",
-  "description": "CVC words, picture-word matching, and sight words.",
+  "description": "Phonics, vocabulary, grammar, reading comprehension, and sentence building.",
   "modules": [
     {
       "id": "eng_missing_letters",
@@ -630,6 +630,66 @@
           "visual": "🍎 APPLE",
           "answer": "Vowel",
           "options": ["Vowel", "Consonant", "Number", "Symbol"]
+        },
+        {
+          "question": "How many vowels are there in the English alphabet?",
+          "visual": "AEIOU",
+          "answer": "5",
+          "options": ["5", "4", "6", "21"]
+        },
+        {
+          "question": "How many consonants are there in English?",
+          "visual": "🔤",
+          "answer": "21",
+          "options": ["21", "5", "26", "20"]
+        },
+        {
+          "question": "Which word starts with a vowel?",
+          "visual": "🦉",
+          "answer": "OWL",
+          "options": ["OWL", "BAT", "DOG", "SUN"]
+        },
+        {
+          "question": "Which word starts with a vowel?",
+          "visual": "☂️",
+          "answer": "UMBRELLA",
+          "options": ["UMBRELLA", "HAT", "PEN", "CAR"]
+        },
+        {
+          "question": "Which word starts with a consonant?",
+          "visual": "🪁",
+          "answer": "KITE",
+          "options": ["KITE", "ANT", "EGG", "INK"]
+        },
+        {
+          "question": "Which letter is a vowel in \"CAT\"?",
+          "visual": "🐱",
+          "answer": "A",
+          "options": ["A", "C", "T", "B"]
+        },
+        {
+          "question": "Which letter is a vowel in \"PEN\"?",
+          "visual": "🖊️",
+          "answer": "E",
+          "options": ["E", "P", "N", "S"]
+        },
+        {
+          "question": "Which letter is a vowel in \"SUN\"?",
+          "visual": "☀️",
+          "answer": "U",
+          "options": ["U", "S", "N", "M"]
+        },
+        {
+          "question": "Which letter is a vowel in \"FISH\"?",
+          "visual": "🐟",
+          "answer": "I",
+          "options": ["I", "F", "S", "H"]
+        },
+        {
+          "question": "Which letter is a vowel in \"FROG\"?",
+          "visual": "🐸",
+          "answer": "O",
+          "options": ["O", "F", "R", "G"]
         }
       ]
     },
@@ -698,6 +758,66 @@
           "visual": "🐟 FISH",
           "answer": "DISH",
           "options": ["DISH", "BOAT", "TREE", "BALL"]
+        },
+        {
+          "question": "Which word rhymes with SUN?",
+          "visual": "☀️",
+          "answer": "RUN",
+          "options": ["RUN", "SIT", "CAT", "CUP"]
+        },
+        {
+          "question": "Which word rhymes with HAT?",
+          "visual": "🎩",
+          "answer": "MAT",
+          "options": ["MAT", "HIT", "HOT", "DOG"]
+        },
+        {
+          "question": "Which word rhymes with PEN?",
+          "visual": "🖊️",
+          "answer": "HEN",
+          "options": ["HEN", "PAN", "PIN", "POT"]
+        },
+        {
+          "question": "Which word rhymes with PIG?",
+          "visual": "🐷",
+          "answer": "BIG",
+          "options": ["BIG", "BAG", "BUG", "DOG"]
+        },
+        {
+          "question": "Which word rhymes with HOT?",
+          "visual": "🔥",
+          "answer": "POT",
+          "options": ["POT", "HAT", "HIT", "CUP"]
+        },
+        {
+          "question": "Which word rhymes with KING?",
+          "visual": "👑",
+          "answer": "RING",
+          "options": ["RING", "RAIN", "RUN", "KITE"]
+        },
+        {
+          "question": "Which word rhymes with BALL?",
+          "visual": "⚽",
+          "answer": "TALL",
+          "options": ["TALL", "BELL", "BILL", "BOWL"]
+        },
+        {
+          "question": "Which word rhymes with CAKE?",
+          "visual": "🎂",
+          "answer": "MAKE",
+          "options": ["MAKE", "COOK", "BOOK", "BIKE"]
+        },
+        {
+          "question": "Which word rhymes with TREE?",
+          "visual": "🌳",
+          "answer": "BEE",
+          "options": ["BEE", "BOY", "TEA", "TOP"]
+        },
+        {
+          "question": "Which word rhymes with BOAT?",
+          "visual": "⛵",
+          "answer": "COAT",
+          "options": ["COAT", "BOOT", "BALL", "BIKE"]
         }
       ]
     },
@@ -766,6 +886,66 @@
           "visual": "👍↔️👎",
           "answer": "BAD",
           "options": ["BAD", "NICE", "KIND", "HAPPY"]
+        },
+        {
+          "question": "Opposite of BIG is ___",
+          "visual": "🐘",
+          "answer": "Small",
+          "options": ["Small", "Tall", "Fat", "Long"]
+        },
+        {
+          "question": "Opposite of HAPPY is ___",
+          "visual": "😊",
+          "answer": "Sad",
+          "options": ["Sad", "Glad", "Fast", "Good"]
+        },
+        {
+          "question": "Opposite of FAST is ___",
+          "visual": "🐇",
+          "answer": "Slow",
+          "options": ["Slow", "Quick", "High", "Near"]
+        },
+        {
+          "question": "Opposite of TALL is ___",
+          "visual": "🦒",
+          "answer": "Short",
+          "options": ["Short", "Long", "Wide", "Big"]
+        },
+        {
+          "question": "Opposite of DAY is ___",
+          "visual": "☀️",
+          "answer": "Night",
+          "options": ["Night", "Morning", "Noon", "Sun"]
+        },
+        {
+          "question": "Opposite of OPEN is ___",
+          "visual": "🚪",
+          "answer": "Close",
+          "options": ["Close", "Start", "Enter", "Push"]
+        },
+        {
+          "question": "Opposite of FULL is ___",
+          "visual": "🥛",
+          "answer": "Empty",
+          "options": ["Empty", "More", "Heavy", "Big"]
+        },
+        {
+          "question": "Opposite of HARD is ___",
+          "visual": "🪨",
+          "answer": "Soft",
+          "options": ["Soft", "Heavy", "Loud", "Rough"]
+        },
+        {
+          "question": "Opposite of CLEAN is ___",
+          "visual": "🧼",
+          "answer": "Dirty",
+          "options": ["Dirty", "Neat", "Pure", "Bright"]
+        },
+        {
+          "question": "Opposite of IN is ___",
+          "visual": "📦",
+          "answer": "Out",
+          "options": ["Out", "On", "Up", "Near"]
         }
       ]
     },
@@ -834,6 +1014,66 @@
           "visual": "⚽ playing",
           "answer": "PLAY",
           "options": ["PLAY", "WORK", "SLEEP", "EAT"]
+        },
+        {
+          "question": "What does a bird do in the sky?",
+          "visual": "🐦",
+          "answer": "Fly",
+          "options": ["Fly", "Swim", "Drive", "Cook"]
+        },
+        {
+          "question": "What does a fish do in water?",
+          "visual": "🐟",
+          "answer": "Swim",
+          "options": ["Swim", "Walk", "Fly", "Climb"]
+        },
+        {
+          "question": "We ___ a book to learn.",
+          "visual": "📖",
+          "answer": "Read",
+          "options": ["Read", "Kick", "Throw", "Sleep"]
+        },
+        {
+          "question": "We ___ with a pencil.",
+          "visual": "✏️",
+          "answer": "Write",
+          "options": ["Write", "Drink", "Sing", "Swim"]
+        },
+        {
+          "question": "We ___ with our ears.",
+          "visual": "👂",
+          "answer": "Hear",
+          "options": ["Hear", "See", "Taste", "Walk"]
+        },
+        {
+          "question": "A frog can ___ high.",
+          "visual": "🐸",
+          "answer": "Jump",
+          "options": ["Jump", "Fly", "Read", "Bake"]
+        },
+        {
+          "question": "We ___ water when thirsty.",
+          "visual": "🥤",
+          "answer": "Drink",
+          "options": ["Drink", "Eat", "Sleep", "Read"]
+        },
+        {
+          "question": "Children ___ games in the park.",
+          "visual": "⚽",
+          "answer": "Play",
+          "options": ["Play", "Sleep", "Wash", "Cook"]
+        },
+        {
+          "question": "Mother can ___ tasty food.",
+          "visual": "🍲",
+          "answer": "Cook",
+          "options": ["Cook", "Fly", "Swim", "Bark"]
+        },
+        {
+          "question": "We ___ at night on a bed.",
+          "visual": "🛏️",
+          "answer": "Sleep",
+          "options": ["Sleep", "Run", "Jump", "Clap"]
         }
       ]
     },
@@ -902,6 +1142,36 @@
           "visual": "🌙 MOON",
           "answer": "THE",
           "options": ["A", "AN", "THE", "NO ARTICLE"]
+        },
+        {
+          "question": "Use ___ before IGLOO.",
+          "visual": "🧊",
+          "answer": "AN",
+          "options": ["AN", "A", "THE", "NO ARTICLE"]
+        },
+        {
+          "question": "Use ___ before BALL.",
+          "visual": "⚽",
+          "answer": "A",
+          "options": ["A", "AN", "THE", "NO ARTICLE"]
+        },
+        {
+          "question": "Use ___ before OWL.",
+          "visual": "🦉",
+          "answer": "AN",
+          "options": ["AN", "A", "THE", "NO ARTICLE"]
+        },
+        {
+          "question": "Use ___ before SUN (only one sun).",
+          "visual": "☀️",
+          "answer": "THE",
+          "options": ["THE", "A", "AN", "NO ARTICLE"]
+        },
+        {
+          "question": "Use ___ before MOON (only one moon).",
+          "visual": "🌙",
+          "answer": "THE",
+          "options": ["THE", "A", "AN", "NO ARTICLE"]
         }
       ]
     },
@@ -970,6 +1240,66 @@
           "visual": "🐟→🐟🐟",
           "answer": "FISH",
           "options": ["FISH", "FISHES", "FISHS", "FISHIES"]
+        },
+        {
+          "question": "Plural of CAT is ___",
+          "visual": "🐱",
+          "answer": "Cats",
+          "options": ["Cats", "Cates", "Cat", "Catties"]
+        },
+        {
+          "question": "Plural of BOX is ___",
+          "visual": "📦",
+          "answer": "Boxes",
+          "options": ["Boxes", "Boxs", "Boxies", "Box"]
+        },
+        {
+          "question": "Plural of BUS is ___",
+          "visual": "🚌",
+          "answer": "Buses",
+          "options": ["Buses", "Buss", "Busies", "Bus"]
+        },
+        {
+          "question": "Plural of TREE is ___",
+          "visual": "🌳",
+          "answer": "Trees",
+          "options": ["Trees", "Treez", "Tree", "Treees"]
+        },
+        {
+          "question": "Plural of BIRD is ___",
+          "visual": "🐦",
+          "answer": "Birds",
+          "options": ["Birds", "Birdes", "Bird", "Birdies"]
+        },
+        {
+          "question": "Plural of CHILD is ___",
+          "visual": "🧒",
+          "answer": "Children",
+          "options": ["Children", "Childs", "Childes", "Child"]
+        },
+        {
+          "question": "Plural of TOOTH is ___",
+          "visual": "🦷",
+          "answer": "Teeth",
+          "options": ["Teeth", "Tooths", "Teeths", "Tooth"]
+        },
+        {
+          "question": "Plural of FOOT is ___",
+          "visual": "🦶",
+          "answer": "Feet",
+          "options": ["Feet", "Foots", "Feets", "Foot"]
+        },
+        {
+          "question": "Plural of MANGO is ___",
+          "visual": "🥭",
+          "answer": "Mangoes",
+          "options": ["Mangoes", "Mangos", "Mango", "Mangies"]
+        },
+        {
+          "question": "Plural of TOMATO is ___",
+          "visual": "🍅",
+          "answer": "Tomatoes",
+          "options": ["Tomatoes", "Tomatos", "Tomato", "Tomaties"]
         }
       ]
     },
@@ -1410,6 +1740,54 @@
           "visual": "🌹 Rose",
           "answer": "PINK",
           "options": ["PINK", "BLUE", "GREEN", "BROWN"]
+        },
+        {
+          "question": "What colour is a ripe banana?",
+          "visual": "🍌",
+          "answer": "Yellow",
+          "options": ["Yellow", "Blue", "Purple", "Black"]
+        },
+        {
+          "question": "What colour is fresh grass?",
+          "visual": "🌿",
+          "answer": "Green",
+          "options": ["Green", "Red", "Pink", "White"]
+        },
+        {
+          "question": "What colour is milk?",
+          "visual": "🥛",
+          "answer": "White",
+          "options": ["White", "Black", "Orange", "Blue"]
+        },
+        {
+          "question": "What colour is a crow?",
+          "visual": "🐦‍⬛",
+          "answer": "Black",
+          "options": ["Black", "Yellow", "Green", "Pink"]
+        },
+        {
+          "question": "What colour is a carrot?",
+          "visual": "🥕",
+          "answer": "Orange",
+          "options": ["Orange", "Blue", "Black", "White"]
+        },
+        {
+          "question": "What colour is a lotus flower?",
+          "visual": "🪷",
+          "answer": "Pink",
+          "options": ["Pink", "Black", "Brown", "Grey"]
+        },
+        {
+          "question": "What colour is chocolate or tree bark?",
+          "visual": "🍫",
+          "answer": "Brown",
+          "options": ["Brown", "Pink", "Blue", "Yellow"]
+        },
+        {
+          "question": "What colour is a brinjal?",
+          "visual": "🍆",
+          "answer": "Purple",
+          "options": ["Purple", "Yellow", "White", "Orange"]
         }
       ]
     },
@@ -1574,6 +1952,54 @@
           "visual": "👧 Girl",
           "answer": "COUSIN",
           "options": ["COUSIN", "SISTER", "NIECE", "AUNT"]
+        },
+        {
+          "question": "My father's father is my ___.",
+          "visual": "👴",
+          "answer": "Grandfather",
+          "options": ["Grandfather", "Uncle", "Brother", "Cousin"]
+        },
+        {
+          "question": "My mother's mother is my ___.",
+          "visual": "👵",
+          "answer": "Grandmother",
+          "options": ["Grandmother", "Aunt", "Sister", "Niece"]
+        },
+        {
+          "question": "My father's brother is my ___.",
+          "visual": "👨",
+          "answer": "Uncle",
+          "options": ["Uncle", "Grandfather", "Brother", "Nephew"]
+        },
+        {
+          "question": "My mother's sister is my ___.",
+          "visual": "👩",
+          "answer": "Aunt",
+          "options": ["Aunt", "Grandmother", "Sister", "Mother"]
+        },
+        {
+          "question": "My uncle's child is my ___.",
+          "visual": "🧒",
+          "answer": "Cousin",
+          "options": ["Cousin", "Brother", "Uncle", "Nephew"]
+        },
+        {
+          "question": "Parents and children together make a ___.",
+          "visual": "👨‍👩‍👧‍👦",
+          "answer": "Family",
+          "options": ["Family", "School", "Market", "Garden"]
+        },
+        {
+          "question": "A boy sibling is my ___.",
+          "visual": "👦",
+          "answer": "Brother",
+          "options": ["Brother", "Sister", "Uncle", "Father"]
+        },
+        {
+          "question": "A girl sibling is my ___.",
+          "visual": "👧",
+          "answer": "Sister",
+          "options": ["Sister", "Brother", "Aunt", "Mother"]
         }
       ]
     },
@@ -1966,6 +2392,692 @@
           "picture": "🧺",
           "word": "BASKET",
           "image": "images/words/1F9FA.svg"
+        }
+      ]
+    },
+    {
+      "id": "eng_pronouns",
+      "title": "Pronouns (He, She, It, We, They)",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "Rohan is a boy. ___ likes to play football.",
+          "visual": "👦",
+          "answer": "He",
+          "options": ["He", "She", "It", "They"]
+        },
+        {
+          "question": "Meera is a girl. ___ is reading a book.",
+          "visual": "👧",
+          "answer": "She",
+          "options": ["She", "He", "It", "We"]
+        },
+        {
+          "question": "This is a cute puppy. ___ is brown.",
+          "visual": "🐶",
+          "answer": "It",
+          "options": ["It", "He", "She", "They"]
+        },
+        {
+          "question": "Aarav and I are friends. ___ play together.",
+          "visual": "🧑‍🤝‍🧑",
+          "answer": "We",
+          "options": ["We", "He", "It", "She"]
+        },
+        {
+          "question": "The birds are flying. ___ have wings.",
+          "visual": "🐦🐦",
+          "answer": "They",
+          "options": ["They", "It", "She", "He"]
+        },
+        {
+          "question": "___ am a student of Class 1.",
+          "visual": "🎒",
+          "answer": "I",
+          "options": ["I", "He", "She", "They"]
+        },
+        {
+          "question": "___ are my best friend.",
+          "visual": "🤝",
+          "answer": "You",
+          "options": ["You", "I", "He", "It"]
+        },
+        {
+          "question": "My mother is a doctor. ___ helps sick people.",
+          "visual": "👩‍⚕️",
+          "answer": "She",
+          "options": ["She", "He", "It", "We"]
+        },
+        {
+          "question": "My father drives a car. ___ goes to office.",
+          "visual": "👨",
+          "answer": "He",
+          "options": ["He", "She", "It", "They"]
+        },
+        {
+          "question": "Look at the red apple. ___ is sweet.",
+          "visual": "🍎",
+          "answer": "It",
+          "options": ["It", "He", "She", "We"]
+        },
+        {
+          "question": "My grandparents live in Delhi. ___ love me.",
+          "visual": "👴👵",
+          "answer": "They",
+          "options": ["They", "It", "He", "She"]
+        },
+        {
+          "question": "My sister and I go to school. ___ take the bus.",
+          "visual": "🚌",
+          "answer": "We",
+          "options": ["We", "It", "He", "She"]
+        },
+        {
+          "question": "Sita has a doll. ___ plays with it.",
+          "visual": "👧",
+          "answer": "She",
+          "options": ["She", "He", "We", "They"]
+        },
+        {
+          "question": "The sun shines brightly. ___ gives us light.",
+          "visual": "☀️",
+          "answer": "It",
+          "options": ["It", "He", "She", "We"]
+        },
+        {
+          "question": "Ravi and Kabir are brothers. ___ live near the park.",
+          "visual": "👦👦",
+          "answer": "They",
+          "options": ["They", "He", "It", "She"]
+        }
+      ]
+    },
+    {
+      "id": "eng_this_that",
+      "title": "This, That, These, Those",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "___ is an apple in my hand. (One, near)",
+          "visual": "🍎👋",
+          "answer": "This",
+          "options": ["This", "That", "These", "Those"]
+        },
+        {
+          "question": "___ is the moon far in the sky. (One, far)",
+          "visual": "🌙",
+          "answer": "That",
+          "options": ["That", "This", "These", "Those"]
+        },
+        {
+          "question": "___ are my books on the desk here. (Many, near)",
+          "visual": "📚",
+          "answer": "These",
+          "options": ["These", "Those", "This", "That"]
+        },
+        {
+          "question": "___ are stars far up in the sky. (Many, far)",
+          "visual": "⭐⭐⭐",
+          "answer": "Those",
+          "options": ["Those", "These", "This", "That"]
+        },
+        {
+          "question": "___ is a pencil near me. (One, near)",
+          "visual": "✏️",
+          "answer": "This",
+          "options": ["This", "That", "These", "Those"]
+        },
+        {
+          "question": "___ is a tall tree across the road. (One, far)",
+          "visual": "🌳",
+          "answer": "That",
+          "options": ["That", "This", "These", "Those"]
+        },
+        {
+          "question": "___ are sweet grapes in my bowl. (Many, near)",
+          "visual": "🍇",
+          "answer": "These",
+          "options": ["These", "Those", "This", "That"]
+        },
+        {
+          "question": "___ are birds flying high above. (Many, far)",
+          "visual": "🐦🐦",
+          "answer": "Those",
+          "options": ["Those", "These", "This", "That"]
+        },
+        {
+          "question": "We use \"This\" and \"These\" for things that are ___.",
+          "visual": "👋",
+          "answer": "Near",
+          "options": ["Near", "Far", "Old", "Small"]
+        },
+        {
+          "question": "We use \"That\" and \"Those\" for things that are ___.",
+          "visual": "🔭",
+          "answer": "Far",
+          "options": ["Far", "Near", "Tiny", "Soft"]
+        },
+        {
+          "question": "___ is my pet cat sitting beside me.",
+          "visual": "🐱",
+          "answer": "This",
+          "options": ["This", "That", "These", "Those"]
+        },
+        {
+          "question": "___ are apples on that high branch.",
+          "visual": "🍎🍎",
+          "answer": "Those",
+          "options": ["Those", "These", "This", "That"]
+        },
+        {
+          "question": "___ is a kite flying far away.",
+          "visual": "🪁",
+          "answer": "That",
+          "options": ["That", "This", "These", "Those"]
+        },
+        {
+          "question": "___ are my new shoes right here.",
+          "visual": "👟👟",
+          "answer": "These",
+          "options": ["These", "Those", "This", "That"]
+        },
+        {
+          "question": "Which word is used for ONE thing near you?",
+          "visual": "☝️",
+          "answer": "This",
+          "options": ["This", "These", "Those", "They"]
+        }
+      ]
+    },
+    {
+      "id": "eng_is_am_are",
+      "title": "Is, Am, Are & Has, Have",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "I ___ six years old.",
+          "visual": "🎂",
+          "answer": "am",
+          "options": ["am", "is", "are", "has"]
+        },
+        {
+          "question": "She ___ a good singer.",
+          "visual": "🎤",
+          "answer": "is",
+          "options": ["is", "am", "are", "have"]
+        },
+        {
+          "question": "They ___ playing in the garden.",
+          "visual": "🌳",
+          "answer": "are",
+          "options": ["are", "is", "am", "has"]
+        },
+        {
+          "question": "We ___ happy today.",
+          "visual": "😊",
+          "answer": "are",
+          "options": ["are", "is", "am", "has"]
+        },
+        {
+          "question": "He ___ my elder brother.",
+          "visual": "👦",
+          "answer": "is",
+          "options": ["is", "am", "are", "have"]
+        },
+        {
+          "question": "You ___ very kind.",
+          "visual": "💛",
+          "answer": "are",
+          "options": ["are", "is", "am", "has"]
+        },
+        {
+          "question": "The sky ___ blue.",
+          "visual": "☁️",
+          "answer": "is",
+          "options": ["is", "am", "are", "have"]
+        },
+        {
+          "question": "I ___ a red bicycle.",
+          "visual": "🚲",
+          "answer": "have",
+          "options": ["have", "has", "is", "am"]
+        },
+        {
+          "question": "A cow ___ four legs.",
+          "visual": "🐮",
+          "answer": "has",
+          "options": ["has", "have", "are", "am"]
+        },
+        {
+          "question": "Birds ___ two wings.",
+          "visual": "🐦",
+          "answer": "have",
+          "options": ["have", "has", "is", "am"]
+        },
+        {
+          "question": "Ria ___ a new school bag.",
+          "visual": "🎒",
+          "answer": "has",
+          "options": ["has", "have", "are", "am"]
+        },
+        {
+          "question": "We ___ many storybooks.",
+          "visual": "📚",
+          "answer": "have",
+          "options": ["have", "has", "is", "am"]
+        },
+        {
+          "question": "The dog ___ a long tail.",
+          "visual": "🐶",
+          "answer": "has",
+          "options": ["has", "have", "are", "am"]
+        },
+        {
+          "question": "I ___ going to school now.",
+          "visual": "🏫",
+          "answer": "am",
+          "options": ["am", "is", "are", "has"]
+        },
+        {
+          "question": "Apples ___ red or green.",
+          "visual": "🍎🍏",
+          "answer": "are",
+          "options": ["are", "is", "am", "has"]
+        }
+      ]
+    },
+    {
+      "id": "eng_describing_words",
+      "title": "Describing Words (Adjectives)",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "Ice cream is ___.",
+          "visual": "🍦",
+          "answer": "Cold",
+          "options": ["Cold", "Hot", "Spicy", "Sour"]
+        },
+        {
+          "question": "Tea or soup is ___.",
+          "visual": "☕",
+          "answer": "Hot",
+          "options": ["Hot", "Cold", "Freezing", "Hard"]
+        },
+        {
+          "question": "An elephant is a ___ animal.",
+          "visual": "🐘",
+          "answer": "Huge",
+          "options": ["Huge", "Tiny", "Little", "Thin"]
+        },
+        {
+          "question": "An ant is a ___ insect.",
+          "visual": "🐜",
+          "answer": "Tiny",
+          "options": ["Tiny", "Giant", "Tall", "Heavy"]
+        },
+        {
+          "question": "Sugar and honey taste ___.",
+          "visual": "🍯",
+          "answer": "Sweet",
+          "options": ["Sweet", "Salty", "Bitter", "Sour"]
+        },
+        {
+          "question": "A lemon tastes ___.",
+          "visual": "🍋",
+          "answer": "Sour",
+          "options": ["Sour", "Sweet", "Salty", "Hot"]
+        },
+        {
+          "question": "A pillow is ___.",
+          "visual": "🛏️",
+          "answer": "Soft",
+          "options": ["Soft", "Hard", "Sharp", "Rough"]
+        },
+        {
+          "question": "A stone is ___.",
+          "visual": "🪨",
+          "answer": "Hard",
+          "options": ["Hard", "Soft", "Sweet", "Fluffy"]
+        },
+        {
+          "question": "A giraffe has a ___ neck.",
+          "visual": "🦒",
+          "answer": "Long",
+          "options": ["Long", "Short", "Round", "Square"]
+        },
+        {
+          "question": "A rabbit has a ___ tail.",
+          "visual": "🐰",
+          "answer": "Short",
+          "options": ["Short", "Long", "Tall", "Heavy"]
+        },
+        {
+          "question": "Find the describing word: \"The red rose is pretty.\"",
+          "visual": "🌹",
+          "answer": "red / pretty",
+          "options": ["red / pretty", "rose", "is", "the"]
+        },
+        {
+          "question": "Find the describing word: \"A brave lion roared.\"",
+          "visual": "🦁",
+          "answer": "brave",
+          "options": ["brave", "lion", "roared", "a"]
+        },
+        {
+          "question": "A rainbow has ___ colours.",
+          "visual": "🌈",
+          "answer": "Seven",
+          "options": ["Seven", "Two", "One", "Zero"]
+        },
+        {
+          "question": "The sun is ___.",
+          "visual": "☀️",
+          "answer": "Bright",
+          "options": ["Bright", "Dark", "Cold", "Wet"]
+        },
+        {
+          "question": "Cotton is ___.",
+          "visual": "☁️",
+          "answer": "Soft",
+          "options": ["Soft", "Hard", "Heavy", "Sharp"]
+        }
+      ]
+    },
+    {
+      "id": "eng_naming_words",
+      "title": "Naming Words (Nouns)",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "Which is the name of a PERSON?",
+          "visual": "👩‍🏫",
+          "answer": "Teacher",
+          "options": ["Teacher", "Table", "Park", "Tiger"]
+        },
+        {
+          "question": "Which is the name of a PLACE?",
+          "visual": "🏫",
+          "answer": "School",
+          "options": ["School", "Pencil", "Doctor", "Monkey"]
+        },
+        {
+          "question": "Which is the name of an ANIMAL?",
+          "visual": "🦁",
+          "answer": "Lion",
+          "options": ["Lion", "Chair", "Garden", "Nurse"]
+        },
+        {
+          "question": "Which is the name of a THING?",
+          "visual": "✏️",
+          "answer": "Pencil",
+          "options": ["Pencil", "Hospital", "Farmer", "Parrot"]
+        },
+        {
+          "question": "Find the naming word: \"The dog barks.\"",
+          "visual": "🐶",
+          "answer": "dog",
+          "options": ["dog", "barks", "the", "loudly"]
+        },
+        {
+          "question": "Find the naming word: \"Riya eats an apple.\"",
+          "visual": "🍎",
+          "answer": "Riya / apple",
+          "options": ["Riya / apple", "eats", "an", "fast"]
+        },
+        {
+          "question": "Which word is a PLACE?",
+          "visual": "🏥",
+          "answer": "Hospital",
+          "options": ["Hospital", "Spoon", "Rabbit", "Mother"]
+        },
+        {
+          "question": "Which word is a PERSON?",
+          "visual": "👮",
+          "answer": "Police officer",
+          "options": ["Police officer", "Market", "Bicycle", "Sparrow"]
+        },
+        {
+          "question": "Which word is a THING?",
+          "visual": "🪑",
+          "answer": "Chair",
+          "options": ["Chair", "Zoo", "Brother", "Duck"]
+        },
+        {
+          "question": "Names of people, places, animals, and things are called ___.",
+          "visual": "📝",
+          "answer": "Naming words",
+          "options": ["Naming words", "Action words", "Opposites", "Vowels"]
+        },
+        {
+          "question": "Special names like \"Delhi\" and \"Anaya\" always start with a ___ letter.",
+          "visual": "🔠",
+          "answer": "Capital",
+          "options": ["Capital", "Small", "Number", "Silent"]
+        },
+        {
+          "question": "Which is a special name (proper noun)?",
+          "visual": "🇮🇳",
+          "answer": "India",
+          "options": ["India", "city", "boy", "book"]
+        },
+        {
+          "question": "Which is a common naming word?",
+          "visual": "📘",
+          "answer": "book",
+          "options": ["book", "Monday", "January", "Ganga"]
+        },
+        {
+          "question": "Which word names a BIRD?",
+          "visual": "🦚",
+          "answer": "Peacock",
+          "options": ["Peacock", "Mango", "Library", "Tailor"]
+        },
+        {
+          "question": "Which word names a FRUIT?",
+          "visual": "🥭",
+          "answer": "Mango",
+          "options": ["Mango", "Bus", "Beach", "Sister"]
+        }
+      ]
+    },
+    {
+      "id": "eng_punctuation",
+      "title": "Capital Letters & Punctuation (. ?)",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "Every sentence begins with a ___ letter.",
+          "visual": "🔠",
+          "answer": "Capital",
+          "options": ["Capital", "Small", "Red", "Number"]
+        },
+        {
+          "question": "A telling sentence ends with a ___.",
+          "visual": "⚫",
+          "answer": "Full stop (.)",
+          "options": ["Full stop (.)", "Question mark (?)", "Comma (,)", "Plus (+)"]
+        },
+        {
+          "question": "An asking sentence ends with a ___.",
+          "visual": "❓",
+          "answer": "Question mark (?)",
+          "options": ["Question mark (?)", "Full stop (.)", "Dash (-)", "Dot"]
+        },
+        {
+          "question": "Choose the end mark: \"What is your name___\"",
+          "visual": "❓",
+          "answer": "?",
+          "options": ["?", ".", ",", "!"]
+        },
+        {
+          "question": "Choose the end mark: \"I like mangoes___\"",
+          "visual": "🥭",
+          "answer": ".",
+          "options": [".", "?", ",", "!"]
+        },
+        {
+          "question": "Choose the end mark: \"Where do you live___\"",
+          "visual": "🏠",
+          "answer": "?",
+          "options": ["?", ".", ",", "!"]
+        },
+        {
+          "question": "Choose the end mark: \"The sun is hot___\"",
+          "visual": "☀️",
+          "answer": ".",
+          "options": [".", "?", ",", "!"]
+        },
+        {
+          "question": "Which word is ALWAYS written as a capital letter?",
+          "visual": "🙋",
+          "answer": "I",
+          "options": ["I", "a", "the", "is"]
+        },
+        {
+          "question": "Which sentence is written correctly?",
+          "visual": "✍️",
+          "answer": "My name is Tia.",
+          "options": ["My name is Tia.", "my name is tia.", "My name is tia", "my name is Tia?"]
+        },
+        {
+          "question": "Which sentence is written correctly?",
+          "visual": "❓",
+          "answer": "How are you?",
+          "options": ["How are you?", "how are you.", "How are you.", "how are you?"]
+        },
+        {
+          "question": "Which word needs a capital letter: \"we live in india.\"?",
+          "visual": "🇮🇳",
+          "answer": "We and India",
+          "options": ["We and India", "live", "in", "only we"]
+        },
+        {
+          "question": "Days of the week like \"sunday\" should start with a ___ letter.",
+          "visual": "📅",
+          "answer": "Capital (Sunday)",
+          "options": ["Capital (Sunday)", "Small", "Number", "Question mark"]
+        },
+        {
+          "question": "Choose the end mark: \"Can a bird fly___\"",
+          "visual": "🐦",
+          "answer": "?",
+          "options": ["?", ".", ",", "!"]
+        },
+        {
+          "question": "Choose the end mark: \"My cat is sleeping___\"",
+          "visual": "🐱",
+          "answer": ".",
+          "options": [".", "?", ",", "!"]
+        },
+        {
+          "question": "Choose the correctly punctuated sentence:",
+          "visual": "📘",
+          "answer": "Today is Monday.",
+          "options": ["Today is Monday.", "today is monday.", "Today is monday?", "today is Monday"]
+        }
+      ]
+    },
+    {
+      "id": "eng_comprehension",
+      "title": "Short Reading Comprehension",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "Read: \"Tom has a big red ball. He plays in the park.\" What colour is the ball?",
+          "visual": "⚽",
+          "answer": "Red",
+          "options": ["Red", "Blue", "Green", "Yellow"]
+        },
+        {
+          "question": "Read: \"Tom has a big red ball. He plays in the park.\" Where does Tom play?",
+          "visual": "🌳",
+          "answer": "Park",
+          "options": ["Park", "School", "Kitchen", "Roof"]
+        },
+        {
+          "question": "Read: \"Mira has a pet rabbit. Its name is Snowy. It eats carrots.\" What is the rabbit’s name?",
+          "visual": "🐰",
+          "answer": "Snowy",
+          "options": ["Snowy", "Mira", "Fluffy", "Coco"]
+        },
+        {
+          "question": "Read: \"Mira has a pet rabbit. Its name is Snowy. It eats carrots.\" What does Snowy eat?",
+          "visual": "🥕",
+          "answer": "Carrots",
+          "options": ["Carrots", "Fish", "Cake", "Rice"]
+        },
+        {
+          "question": "Read: \"Today is Sunday. Avi goes to the zoo with Mom. He sees a tall giraffe.\" Who goes to the zoo with Avi?",
+          "visual": "🦒",
+          "answer": "Mom",
+          "options": ["Mom", "Dad", "Uncle", "Sister"]
+        },
+        {
+          "question": "Read: \"Today is Sunday. Avi goes to the zoo with Mom. He sees a tall giraffe.\" Which day is it?",
+          "visual": "📅",
+          "answer": "Sunday",
+          "options": ["Sunday", "Monday", "Friday", "Tuesday"]
+        },
+        {
+          "question": "Read: \"A little green frog sits on a leaf. It jumps into the pond.\" Where does the frog sit?",
+          "visual": "🐸",
+          "answer": "On a leaf",
+          "options": ["On a leaf", "On a chair", "In a bus", "On a bed"]
+        },
+        {
+          "question": "Read: \"A little green frog sits on a leaf. It jumps into the pond.\" What colour is the frog?",
+          "visual": "🐸",
+          "answer": "Green",
+          "options": ["Green", "Red", "Yellow", "Blue"]
+        },
+        {
+          "question": "Read: \"Sara has two pencils and three erasers in her blue box.\" How many erasers does Sara have?",
+          "visual": "✏️",
+          "answer": "Three",
+          "options": ["Three", "Two", "Five", "One"]
+        },
+        {
+          "question": "Read: \"Sara has two pencils and three erasers in her blue box.\" What colour is her box?",
+          "visual": "📦",
+          "answer": "Blue",
+          "options": ["Blue", "Red", "Green", "Yellow"]
+        },
+        {
+          "question": "Read: \"The sun rises in the morning. Birds sing sweet songs.\" When do birds sing?",
+          "visual": "🌅",
+          "answer": "Morning",
+          "options": ["Morning", "Midnight", "Noon", "Evening"]
+        },
+        {
+          "question": "Read: \"Rohan loves rainy days. He wears a yellow raincoat and jumps in puddles.\" What does Rohan wear?",
+          "visual": "🧥",
+          "answer": "Raincoat",
+          "options": ["Raincoat", "Sweater", "Cap", "Shorts"]
+        },
+        {
+          "question": "Read: \"Grandma bakes five warm cookies. Two are for Sam and three for Tia.\" How many cookies does Grandma bake?",
+          "visual": "🍪",
+          "answer": "Five",
+          "options": ["Five", "Two", "Three", "Four"]
+        },
+        {
+          "question": "Read: \"My school bag is heavy. It has books, a tiffin, and a water bottle.\" What is NOT in the bag?",
+          "visual": "🎒",
+          "answer": "A bicycle",
+          "options": ["A bicycle", "Books", "A tiffin", "A water bottle"]
+        },
+        {
+          "question": "Read: \"Buzo is a friendly puppy. He wags his tail when he sees me.\" What does Buzo wag?",
+          "visual": "🐶",
+          "answer": "His tail",
+          "options": ["His tail", "His nose", "His ears", "His paw"]
         }
       ]
     }

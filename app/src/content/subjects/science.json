@@ -2,7 +2,7 @@
   "id": "science",
   "name": "Science",
   "icon": "🔬",
-  "description": "My body, animals, plants, food, and the world around us (EVS).",
+  "description": "My body, animals, plants, food, clothes, shelter, neighbourhood, and Earth.",
   "modules": [
     {
       "id": "sci_body",
@@ -1395,6 +1395,501 @@
           "visual": "💇",
           "answer": "Head",
           "options": ["Head", "Teeth", "Nails", "Tongue"]
+        }
+      ]
+    },
+    {
+      "id": "sci_clothes",
+      "title": "Clothes We Wear",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "We wear light cotton clothes in ___.",
+          "visual": "☀️",
+          "answer": "Summer",
+          "options": ["Summer", "Winter", "Snow", "Rain"]
+        },
+        {
+          "question": "We wear warm woollen sweaters in ___.",
+          "visual": "🧥",
+          "answer": "Winter",
+          "options": ["Winter", "Summer", "Spring", "Noon"]
+        },
+        {
+          "question": "We wear a raincoat and gumboots in the ___ season.",
+          "visual": "🌧️",
+          "answer": "Rainy",
+          "options": ["Rainy", "Summer", "Winter", "Spring"]
+        },
+        {
+          "question": "Cotton comes from the ___ plant.",
+          "visual": "🌿",
+          "answer": "Cotton",
+          "options": ["Cotton", "Mango", "Rose", "Neem"]
+        },
+        {
+          "question": "Wool comes from ___.",
+          "visual": "🐑",
+          "answer": "Sheep",
+          "options": ["Sheep", "Cow", "Hen", "Fish"]
+        },
+        {
+          "question": "We wear a ___ to school.",
+          "visual": "🎒",
+          "answer": "Uniform",
+          "options": ["Uniform", "Pyjama", "Raincoat", "Swimsuit"]
+        },
+        {
+          "question": "Why do we wear clothes?",
+          "visual": "👕",
+          "answer": "To cover and protect our body",
+          "options": ["To cover and protect our body", "To eat food", "To fly", "To sleep only"]
+        },
+        {
+          "question": "What keeps our hands warm in winter?",
+          "visual": "🧤",
+          "answer": "Gloves",
+          "options": ["Gloves", "Shorts", "Sandals", "Cap"]
+        },
+        {
+          "question": "What keeps our head warm in winter?",
+          "visual": "🧶",
+          "answer": "Woollen cap",
+          "options": ["Woollen cap", "Sunglasses", "Umbrella", "Raincoat"]
+        },
+        {
+          "question": "Silk thread is made by a ___.",
+          "visual": "🐛",
+          "answer": "Silkworm",
+          "options": ["Silkworm", "Butterfly", "Bee", "Ant"]
+        },
+        {
+          "question": "What do we wear on our feet inside shoes?",
+          "visual": "🧦",
+          "answer": "Socks",
+          "options": ["Socks", "Gloves", "Scarf", "Hat"]
+        },
+        {
+          "question": "Clothes protect us from heat, cold, and ___.",
+          "visual": "🌧️",
+          "answer": "Rain",
+          "options": ["Rain", "Music", "Books", "Toys"]
+        },
+        {
+          "question": "We should always wear ___ clothes.",
+          "visual": "✨",
+          "answer": "Clean",
+          "options": ["Clean", "Dirty", "Torn", "Wet"]
+        },
+        {
+          "question": "Which is a traditional Indian dress?",
+          "visual": "🥻",
+          "answer": "Saree / Kurta",
+          "options": ["Saree / Kurta", "Helmet", "Gumboots", "Swimsuit"]
+        },
+        {
+          "question": "Who stitches our clothes?",
+          "visual": "🪡",
+          "answer": "Tailor",
+          "options": ["Tailor", "Cobbler", "Doctor", "Farmer"]
+        }
+      ]
+    },
+    {
+      "id": "sci_houses",
+      "title": "Houses & Rooms in a Home",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "A house protects us from heat, cold, rain, and ___.",
+          "visual": "🏠",
+          "answer": "Wild animals & thieves",
+          "options": ["Wild animals & thieves", "Books", "Toys", "Clouds"]
+        },
+        {
+          "question": "A house made of bricks and cement is a ___ house.",
+          "visual": "🏢",
+          "answer": "Pucca",
+          "options": ["Pucca", "Kutcha", "Tent", "Igloo"]
+        },
+        {
+          "question": "A house made of mud and straw is a ___ house.",
+          "visual": "🛖",
+          "answer": "Kutcha",
+          "options": ["Kutcha", "Pucca", "Skyscraper", "Bungalow"]
+        },
+        {
+          "question": "A house made of snow/ice is called an ___.",
+          "visual": "🧊",
+          "answer": "Igloo",
+          "options": ["Igloo", "Hut", "Tent", "Caravan"]
+        },
+        {
+          "question": "A movable house made of cloth for camping is a ___.",
+          "visual": "⛺",
+          "answer": "Tent",
+          "options": ["Tent", "Igloo", "Bungalow", "Flat"]
+        },
+        {
+          "question": "A house that floats on water is a ___.",
+          "visual": "⛵",
+          "answer": "Houseboat",
+          "options": ["Houseboat", "Igloo", "Hut", "Tent"]
+        },
+        {
+          "question": "Where do we cook food at home?",
+          "visual": "🍳",
+          "answer": "Kitchen",
+          "options": ["Kitchen", "Bedroom", "Bathroom", "Garage"]
+        },
+        {
+          "question": "Where do we sleep at night?",
+          "visual": "🛏️",
+          "answer": "Bedroom",
+          "options": ["Bedroom", "Kitchen", "Dining room", "Bathroom"]
+        },
+        {
+          "question": "Where do we take a bath?",
+          "visual": "🚿",
+          "answer": "Bathroom",
+          "options": ["Bathroom", "Kitchen", "Bedroom", "Balcony"]
+        },
+        {
+          "question": "Where do we welcome guests and sit together?",
+          "visual": "🛋️",
+          "answer": "Living room",
+          "options": ["Living room", "Bathroom", "Kitchen", "Terrace"]
+        },
+        {
+          "question": "Where do we eat meals with family?",
+          "visual": "🍽️",
+          "answer": "Dining room",
+          "options": ["Dining room", "Bathroom", "Garage", "Store"]
+        },
+        {
+          "question": "Windows let in fresh air and ___.",
+          "visual": "☀️",
+          "answer": "Sunlight",
+          "options": ["Sunlight", "Rainwater", "Snow", "Smoke"]
+        },
+        {
+          "question": "We should keep our home neat and ___.",
+          "visual": "🧹",
+          "answer": "Clean",
+          "options": ["Clean", "Messy", "Dirty", "Dusty"]
+        },
+        {
+          "question": "A tall building with many homes is an ___.",
+          "visual": "🏢",
+          "answer": "Apartment",
+          "options": ["Apartment", "Igloo", "Tent", "Hut"]
+        },
+        {
+          "question": "Garbage should always be thrown in a ___.",
+          "visual": "🗑️",
+          "answer": "Dustbin",
+          "options": ["Dustbin", "Bedroom", "Street", "Garden"]
+        }
+      ]
+    },
+    {
+      "id": "sci_neighbourhood",
+      "title": "My Neighbourhood & Places",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "Where do we go when we are sick or hurt?",
+          "visual": "🏥",
+          "answer": "Hospital",
+          "options": ["Hospital", "Market", "Post office", "Park"]
+        },
+        {
+          "question": "Where do children go to study and learn?",
+          "visual": "🏫",
+          "answer": "School",
+          "options": ["School", "Bank", "Police station", "Fire station"]
+        },
+        {
+          "question": "Where do we go to buy fruits, vegetables, and things?",
+          "visual": "🛒",
+          "answer": "Market",
+          "options": ["Market", "Hospital", "Police station", "Library"]
+        },
+        {
+          "question": "Where do we post letters and buy stamps?",
+          "visual": "📮",
+          "answer": "Post office",
+          "options": ["Post office", "Bank", "Hospital", "Park"]
+        },
+        {
+          "question": "Who keeps our neighbourhood safe from thieves?",
+          "visual": "👮",
+          "answer": "Police",
+          "options": ["Police", "Chef", "Tailor", "Postman"]
+        },
+        {
+          "question": "Who puts out big fires?",
+          "visual": "🚒",
+          "answer": "Firefighter",
+          "options": ["Firefighter", "Doctor", "Teacher", "Baker"]
+        },
+        {
+          "question": "Where do people keep their money safe?",
+          "visual": "🏦",
+          "answer": "Bank",
+          "options": ["Bank", "Park", "Market", "School"]
+        },
+        {
+          "question": "Where do children play on swings and slides?",
+          "visual": "🛝",
+          "answer": "Park",
+          "options": ["Park", "Hospital", "Bank", "Station"]
+        },
+        {
+          "question": "People living near our house are our ___.",
+          "visual": "🏘️",
+          "answer": "Neighbours",
+          "options": ["Neighbours", "Strangers", "Doctors", "Teachers"]
+        },
+        {
+          "question": "Where can we borrow and read many books quietly?",
+          "visual": "📚",
+          "answer": "Library",
+          "options": ["Library", "Market", "Hospital", "Playground"]
+        },
+        {
+          "question": "Where do we catch a train?",
+          "visual": "🚉",
+          "answer": "Railway station",
+          "options": ["Railway station", "Airport", "Post office", "Bank"]
+        },
+        {
+          "question": "Where do aeroplanes land and take off?",
+          "visual": "✈️",
+          "answer": "Airport",
+          "options": ["Airport", "Bus stop", "Port", "Park"]
+        },
+        {
+          "question": "Who brings letters to our house?",
+          "visual": "✉️",
+          "answer": "Postman",
+          "options": ["Postman", "Doctor", "Cobbler", "Farmer"]
+        },
+        {
+          "question": "Who mends our shoes?",
+          "visual": "👞",
+          "answer": "Cobbler",
+          "options": ["Cobbler", "Tailor", "Barber", "Doctor"]
+        },
+        {
+          "question": "Who grows crops and food for us?",
+          "visual": "🌾",
+          "answer": "Farmer",
+          "options": ["Farmer", "Pilot", "Teacher", "Painter"]
+        }
+      ]
+    },
+    {
+      "id": "sci_transport_comm",
+      "title": "Transport & Communication",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "Which is a LAND transport?",
+          "visual": "🚌",
+          "answer": "Bus",
+          "options": ["Bus", "Boat", "Aeroplane", "Ship"]
+        },
+        {
+          "question": "Which is a WATER transport?",
+          "visual": "🚢",
+          "answer": "Ship",
+          "options": ["Ship", "Car", "Train", "Bicycle"]
+        },
+        {
+          "question": "Which is an AIR transport?",
+          "visual": "✈️",
+          "answer": "Aeroplane",
+          "options": ["Aeroplane", "Auto", "Bus", "Truck"]
+        },
+        {
+          "question": "Which vehicle runs on iron tracks?",
+          "visual": "🚂",
+          "answer": "Train",
+          "options": ["Train", "Car", "Boat", "Scooter"]
+        },
+        {
+          "question": "Which is the FASTEST means of transport?",
+          "visual": "✈️",
+          "answer": "Aeroplane",
+          "options": ["Aeroplane", "Bicycle", "Bullock cart", "Boat"]
+        },
+        {
+          "question": "A bicycle has ___ wheels.",
+          "visual": "🚲",
+          "answer": "2",
+          "options": ["2", "3", "4", "6"]
+        },
+        {
+          "question": "An auto-rickshaw has ___ wheels.",
+          "visual": "🛺",
+          "answer": "3",
+          "options": ["3", "2", "4", "1"]
+        },
+        {
+          "question": "A car has ___ wheels.",
+          "visual": "🚗",
+          "answer": "4",
+          "options": ["4", "2", "3", "8"]
+        },
+        {
+          "question": "What does the RED traffic light mean?",
+          "visual": "🔴",
+          "answer": "Stop",
+          "options": ["Stop", "Go", "Wait", "Run"]
+        },
+        {
+          "question": "What does the YELLOW traffic light mean?",
+          "visual": "🟡",
+          "answer": "Wait / Get ready",
+          "options": ["Wait / Get ready", "Go fast", "Sleep", "Stop forever"]
+        },
+        {
+          "question": "What does the GREEN traffic light mean?",
+          "visual": "🟢",
+          "answer": "Go",
+          "options": ["Go", "Stop", "Turn back", "Park"]
+        },
+        {
+          "question": "We should cross the road at the ___ crossing.",
+          "visual": "🦓",
+          "answer": "Zebra",
+          "options": ["Zebra", "Lion", "Tiger", "Horse"]
+        },
+        {
+          "question": "Which helps us talk to someone far away?",
+          "visual": "📞",
+          "answer": "Telephone",
+          "options": ["Telephone", "Bicycle", "Train", "Boat"]
+        },
+        {
+          "question": "Which vehicle carries sick people to the hospital?",
+          "visual": "🚑",
+          "answer": "Ambulance",
+          "options": ["Ambulance", "Fire engine", "School bus", "Tractor"]
+        },
+        {
+          "question": "Which is an animal-pulled cart in villages?",
+          "visual": "🐂",
+          "answer": "Bullock cart",
+          "options": ["Bullock cart", "Helicopter", "Metro", "Ship"]
+        }
+      ]
+    },
+    {
+      "id": "sci_earth_sky",
+      "title": "The Earth, Sun, Moon & Stars",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "We live on planet ___.",
+          "visual": "🌍",
+          "answer": "Earth",
+          "options": ["Earth", "Mars", "Moon", "Sun"]
+        },
+        {
+          "question": "The Sun gives us heat and ___.",
+          "visual": "☀️",
+          "answer": "Light",
+          "options": ["Light", "Snow", "Rain", "Darkness"]
+        },
+        {
+          "question": "In which direction does the Sun rise?",
+          "visual": "🌅",
+          "answer": "East",
+          "options": ["East", "West", "North", "South"]
+        },
+        {
+          "question": "In which direction does the Sun set?",
+          "visual": "🌇",
+          "answer": "West",
+          "options": ["West", "East", "North", "South"]
+        },
+        {
+          "question": "When do we see the Sun in the sky?",
+          "visual": "☀️",
+          "answer": "Day",
+          "options": ["Day", "Night", "Midnight", "Dark"]
+        },
+        {
+          "question": "When do we see the Moon and stars?",
+          "visual": "🌙",
+          "answer": "Night",
+          "options": ["Night", "Afternoon", "Noon", "Morning"]
+        },
+        {
+          "question": "Does the Moon change its shape every night?",
+          "visual": "🌓",
+          "answer": "Yes",
+          "options": ["Yes", "No", "Only in summer", "Never"]
+        },
+        {
+          "question": "When the Moon looks like a big round ball, it is a ___ Moon.",
+          "visual": "🌕",
+          "answer": "Full",
+          "options": ["Full", "Half", "New", "Small"]
+        },
+        {
+          "question": "Why do stars look tiny?",
+          "visual": "⭐",
+          "answer": "They are very far away",
+          "options": [
+            "They are very far away",
+            "They are smaller than ants",
+            "They sleep in day",
+            "They hide"
+          ]
+        },
+        {
+          "question": "A rainbow has ___ colours.",
+          "visual": "🌈",
+          "answer": "7",
+          "options": ["7", "5", "3", "10"]
+        },
+        {
+          "question": "A model of the Earth is called a ___.",
+          "visual": "🌐",
+          "answer": "Globe",
+          "options": ["Globe", "Clock", "Compass", "Map"]
+        },
+        {
+          "question": "Most of the Earth is covered with ___.",
+          "visual": "🌊",
+          "answer": "Water",
+          "options": ["Water", "Sand", "Ice", "Roads"]
+        },
+        {
+          "question": "Clouds float in the ___.",
+          "visual": "☁️",
+          "answer": "Sky",
+          "options": ["Sky", "Ocean", "Ground", "Room"]
+        },
+        {
+          "question": "What shines in the sky right after rain with sunshine?",
+          "visual": "🌈",
+          "answer": "Rainbow",
+          "options": ["Rainbow", "Snow", "Fog", "Hail"]
+        },
+        {
+          "question": "What shape is the Earth?",
+          "visual": "🌍",
+          "answer": "Round like a ball",
+          "options": ["Round like a ball", "Flat like paper", "Square", "Triangle"]
         }
       ]
     }

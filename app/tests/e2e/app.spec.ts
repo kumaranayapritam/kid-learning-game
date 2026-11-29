@@ -10,9 +10,9 @@ test('first run: create profile, finish a lesson, history persists across reload
   await page.getByRole('button', { name: /Let's Go/ }).click();
   await expect(page.getByText(/Hi, SuperTiger/)).toBeVisible();
 
-  // Into Math → Mission 1 (Counting 1 to 20, 10 questions).
+  // Into Math → Mission 1 (Counting 1 to 100, 10 questions).
   await page.getByRole('link', { name: 'Math Island', exact: true }).click();
-  await page.getByRole('button', { name: /Mission 1 Counting 1 to 20/ }).click();
+  await page.getByRole('button', { name: /Mission 1 Counting 1 to 100/ }).click();
   await expect(page.getByText(/Q 1 \/ 10/)).toBeVisible();
 
   // Play through all 10 questions (first option each time — correctness
@@ -32,7 +32,7 @@ test('first run: create profile, finish a lesson, history persists across reload
   // The session landed in history.
   await page.getByRole('button', { name: /History/ }).click();
   await expect(page.getByText('Sessions')).toBeVisible();
-  await expect(page.getByText('Counting 1 to 20')).toBeVisible();
+  await expect(page.getByText('Counting 1 to 100')).toBeVisible();
 });
 
 test('v1 localStorage users are imported with stars intact', async ({ page }) => {

@@ -2,7 +2,9 @@ import { beforeEach, describe, expect, it } from 'vitest';
 import { APP_META, getLessonSubject } from '../content';
 import { getContentKey } from '../features/lesson/engine/antiRepeat';
 import { mulberry32 } from '../services/rng';
+import { useSeenStore } from './seenStore';
 import { clearSeenHistory, sessionStars, useSessionStore } from './sessionStore';
+import { useUserStore } from './userStore';
 
 const COUNTING = { subjectId: 'math', moduleId: 'math_counting' };
 
@@ -35,6 +37,23 @@ describe('startLesson', () => {
     for (const q of useSessionStore.getState().questions) {
       expect(firstKeys.has(getContentKey(q))).toBe(false);
     }
+  });
+
+  it('remembers seen questions per child in the persisted seen store', () => {
+    useUserStore.setState({ currentProfileId: 'kid-a' });
+    useSessionStore.getState().startLesson(COUNTING.subjectId, COUNTING.moduleId, mulberry32(1));
+    const a = useSeenStore.getState().getHistory('kid-a', COUNTING.moduleId);
+    expect(a).toHaveLength(useSessionStore.getState().questions.length);
+    expect(useSeenStore.getState().getHistory('kid-b', COUNTING.moduleId)).toHaveLength(0);
+    useUserStore.setState({ currentProfileId: null });
+  });
+
+  it('mixes fresh generated questions into number topics every session', () => {
+    useSessionStore.getState().startLesson('math', 'math_compare', mulberry32(1));
+    const first = useSessionStore.getState();
+    expect(first.bankSize).toBeGreaterThan(60);
+    expect(first.questions.some((q) => q.procedural)).toBe(true);
+    expect(first.questions.some((q) => !q.procedural)).toBe(true);
   });
 });
 

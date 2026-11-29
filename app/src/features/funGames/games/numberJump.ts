@@ -32,23 +32,36 @@ export function createNumberJumpGame(def: {
 
       const g = canvas.getContext('2d');
       let score = 0;
-      let targetNum = Math.floor(ctx.rng() * 10) + 1;
+      const maxForScore = () => (score < 30 ? 20 : score < 60 ? 50 : 100);
+      let targetNum = Math.floor(ctx.rng() * 20) + 1;
       let platforms: Platform[] = [];
 
       ctx.onScore(`Score: ${score}`);
 
       const makePlatforms = () => {
         platforms = [];
+        const maxN = maxForScore();
+        const used = new Set<number>([targetNum]);
+        const nums = [targetNum];
+        while (nums.length < 8) {
+          const candidate = Math.floor(ctx.rng() * maxN) + 1;
+          if (!used.has(candidate)) {
+            used.add(candidate);
+            nums.push(candidate);
+          }
+        }
+        const targetSlot = Math.floor(ctx.rng() * 8);
+        [nums[0], nums[targetSlot]] = [nums[targetSlot]!, nums[0]!];
+
         for (let i = 0; i < 8; i += 1) {
           platforms.push({
             x: (i % 4) * 100,
             y: Math.floor(i / 4) * 200 + 50,
             width: 90,
             height: 40,
-            number: Math.floor(ctx.rng() * 10) + 1,
+            number: nums[i]!,
           });
         }
-        platforms[Math.floor(ctx.rng() * platforms.length)]!.number = targetNum;
       };
 
       const draw = () => {
@@ -67,7 +80,7 @@ export function createNumberJumpGame(def: {
       };
 
       const newTarget = () => {
-        targetNum = Math.floor(ctx.rng() * 10) + 1;
+        targetNum = Math.floor(ctx.rng() * maxForScore()) + 1;
         ctx.onPrompt(`Jump on: ${targetNum}`);
         makePlatforms();
         draw();

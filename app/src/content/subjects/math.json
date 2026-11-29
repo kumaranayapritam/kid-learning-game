@@ -2,35 +2,37 @@
   "id": "math",
   "name": "Math",
   "icon": "➕",
-  "description": "Numbers 1–20, operations, and basic geometry.",
+  "description": "Numbers 1–100, operations, shapes, time, money, measurement & data.",
   "modules": [
     {
       "id": "math_counting",
-      "title": "Counting 1 to 20",
+      "title": "Counting 1 to 100",
       "type": "counting",
       "questions": 10,
-      "items": ["🍎", "🧸", "⭐", "🟢", "🦋", "🍌", "🐝", "🌸"]
+      "items": ["🍎", "🧸", "⭐", "🟢", "🦋", "🍌", "🐝", "🌸"],
+      "minCount": 1,
+      "maxCount": 100
     },
     {
       "id": "math_addition",
-      "title": "Simple Addition",
+      "title": "Addition (0 to 100)",
       "type": "arithmetic",
       "questions": 10,
       "operation": "add",
       "minValue": 0,
-      "maxValue": 10,
-      "maxAnswer": 20,
+      "maxValue": 99,
+      "maxAnswer": 100,
       "visualItems": ["🍎", "🍊", "🍋", "🍇", "🍓"]
     },
     {
       "id": "math_subtraction",
-      "title": "Simple Subtraction",
+      "title": "Subtraction (0 to 100)",
       "type": "arithmetic",
       "questions": 10,
       "operation": "subtract",
       "minValue": 0,
-      "maxValue": 10,
-      "maxAnswer": 10,
+      "maxValue": 99,
+      "maxAnswer": 99,
       "visualItems": ["🧱", "⭐", "🏀", "🐝", "🌻"]
     },
     {
@@ -75,8 +77,9 @@
     },
     {
       "id": "math_numbers_big",
-      "title": "Numbers 21 to 99",
+      "title": "Numbers 21 to 100",
       "type": "scienceMcq",
+      "generators": ["numberNames", "placeValue"],
       "questions": 10,
       "items": [
         {
@@ -198,13 +201,134 @@
           "visual": "🔢",
           "answer": "22",
           "options": ["22", "21", "23", "25"]
+        },
+        {
+          "question": "How many tens and ones in 76?",
+          "visual": "7️⃣6️⃣",
+          "answer": "7 tens 6 ones",
+          "options": ["7 tens 6 ones", "6 tens 7 ones", "76 tens", "7 ones"]
+        },
+        {
+          "question": "98 means ___ tens and 8 ones.",
+          "visual": "9️⃣8️⃣",
+          "answer": "9",
+          "options": ["9", "8", "90", "10"]
+        },
+        {
+          "question": "What comes just before 100?",
+          "visual": "💯",
+          "answer": "99",
+          "options": ["99", "98", "90", "101"]
+        },
+        {
+          "question": "What comes after 59?",
+          "visual": "5️⃣9️⃣",
+          "answer": "60",
+          "options": ["60", "58", "61", "50"]
+        },
+        {
+          "question": "Which number is between 78 and 80?",
+          "visual": "🔢",
+          "answer": "79",
+          "options": ["79", "77", "81", "69"]
+        },
+        {
+          "question": "Count by 10s: 60, 70, 80, ___.",
+          "visual": "🔟",
+          "answer": "90",
+          "options": ["90", "85", "100", "75"]
+        },
+        {
+          "question": "Count by 10s: 70, 80, 90, ___.",
+          "visual": "💯",
+          "answer": "100",
+          "options": ["100", "95", "99", "110"]
+        },
+        {
+          "question": "Which is the greatest 2-digit number?",
+          "visual": "9️⃣9️⃣",
+          "answer": "99",
+          "options": ["99", "100", "90", "98"]
+        },
+        {
+          "question": "Which is the smallest 3-digit number?",
+          "visual": "💯",
+          "answer": "100",
+          "options": ["100", "99", "10", "101"]
+        },
+        {
+          "question": "80 written in words is…",
+          "visual": "8️⃣0️⃣",
+          "answer": "Eighty",
+          "options": ["Eighty", "Eighteen", "Seventy", "Ninety"]
+        },
+        {
+          "question": "90 written in words is…",
+          "visual": "9️⃣0️⃣",
+          "answer": "Ninety",
+          "options": ["Ninety", "Nineteen", "Eighty", "Hundred"]
+        },
+        {
+          "question": "100 written in words is…",
+          "visual": "💯",
+          "answer": "One hundred",
+          "options": ["One hundred", "Ten", "Ninety", "Thousand"]
+        },
+        {
+          "question": "What is 60 + 8?",
+          "visual": "➕",
+          "answer": "68",
+          "options": ["68", "86", "608", "78"]
+        },
+        {
+          "question": "What is 90 + 9?",
+          "visual": "➕",
+          "answer": "99",
+          "options": ["99", "90", "909", "100"]
+        },
+        {
+          "question": "How many tens are in 100?",
+          "visual": "💯",
+          "answer": "10",
+          "options": ["10", "1", "100", "0"]
+        },
+        {
+          "question": "What is the tens digit in 94?",
+          "visual": "9️⃣4️⃣",
+          "answer": "9",
+          "options": ["9", "4", "90", "13"]
+        },
+        {
+          "question": "What is the ones digit in 52?",
+          "visual": "5️⃣2️⃣",
+          "answer": "2",
+          "options": ["2", "5", "50", "7"]
+        },
+        {
+          "question": "Which number is greatest: 63, 36, 84, 48?",
+          "visual": "🔢",
+          "answer": "84",
+          "options": ["84", "63", "48", "36"]
+        },
+        {
+          "question": "Which number is smallest: 57, 75, 49, 94?",
+          "visual": "🔢",
+          "answer": "49",
+          "options": ["49", "57", "75", "94"]
+        },
+        {
+          "question": "Count by 5s: 85, 90, 95, ___.",
+          "visual": "5️⃣",
+          "answer": "100",
+          "options": ["100", "96", "99", "105"]
         }
       ]
     },
     {
       "id": "math_compare",
-      "title": "Greater, Smaller, Equal",
+      "title": "Greater, Smaller, Equal (1–100)",
       "type": "scienceMcq",
+      "generators": ["compare", "biggestSmallest"],
       "questions": 10,
       "items": [
         {
@@ -296,13 +420,134 @@
           "visual": "🔢",
           "answer": "1",
           "options": ["1", "2", "5", "8"]
+        },
+        {
+          "question": "34 ___ 43  (Use >, < or =)",
+          "visual": "34 ☐ 43",
+          "answer": "<",
+          "options": ["<", ">", "=", "+"]
+        },
+        {
+          "question": "78 ___ 68  (Use >, < or =)",
+          "visual": "78 ☐ 68",
+          "answer": ">",
+          "options": [">", "<", "=", "-"]
+        },
+        {
+          "question": "55 ___ 55  (Use >, < or =)",
+          "visual": "55 ☐ 55",
+          "answer": "=",
+          "options": ["=", ">", "<", "≠"]
+        },
+        {
+          "question": "99 ___ 100 (Use >, < or =)",
+          "visual": "99 ☐ 100",
+          "answer": "<",
+          "options": ["<", ">", "=", "+"]
+        },
+        {
+          "question": "82 ___ 28  (Use >, < or =)",
+          "visual": "82 ☐ 28",
+          "answer": ">",
+          "options": [">", "<", "=", "-"]
+        },
+        {
+          "question": "60 ___ 60  (Use >, < or =)",
+          "visual": "60 ☐ 60",
+          "answer": "=",
+          "options": ["=", ">", "<", "≠"]
+        },
+        {
+          "question": "47 ___ 74  (Use >, < or =)",
+          "visual": "47 ☐ 74",
+          "answer": "<",
+          "options": ["<", ">", "=", "+"]
+        },
+        {
+          "question": "100 ___ 90 (Use >, < or =)",
+          "visual": "100 ☐ 90",
+          "answer": ">",
+          "options": [">", "<", "=", "≠"]
+        },
+        {
+          "question": "Which is greater: 67 or 76?",
+          "visual": "⚖️",
+          "answer": "76",
+          "options": ["76", "67", "Both equal", "Neither"]
+        },
+        {
+          "question": "Which is smaller: 89 or 98?",
+          "visual": "⚖️",
+          "answer": "89",
+          "options": ["89", "98", "Both equal", "Neither"]
+        },
+        {
+          "question": "Which is greatest: 45, 92, 78, 61?",
+          "visual": "🔢",
+          "answer": "92",
+          "options": ["92", "78", "61", "45"]
+        },
+        {
+          "question": "Which is smallest: 83, 38, 54, 45?",
+          "visual": "🔢",
+          "answer": "38",
+          "options": ["38", "45", "54", "83"]
+        },
+        {
+          "question": "Which is greater: 50 + 6 or 65?",
+          "visual": "🔢",
+          "answer": "65",
+          "options": ["65", "56", "Both equal", "50"]
+        },
+        {
+          "question": "90 + 10 ___ 100 (Use >, < or =)",
+          "visual": "100 ☐ 100",
+          "answer": "=",
+          "options": ["=", ">", "<", "≠"]
+        },
+        {
+          "question": "Which number is smaller than 40: 42, 39, 51, 60?",
+          "visual": "🔢",
+          "answer": "39",
+          "options": ["39", "42", "51", "60"]
+        },
+        {
+          "question": "Which number is greater than 85: 79, 85, 84, 91?",
+          "visual": "🔢",
+          "answer": "91",
+          "options": ["91", "85", "84", "79"]
+        },
+        {
+          "question": "63 ___ 36  (Use >, < or =)",
+          "visual": "63 ☐ 36",
+          "answer": ">",
+          "options": [">", "<", "=", "+"]
+        },
+        {
+          "question": "29 ___ 92  (Use >, < or =)",
+          "visual": "29 ☐ 92",
+          "answer": "<",
+          "options": ["<", ">", "=", "-"]
+        },
+        {
+          "question": "Greatest number from: 25, 100, 75, 50",
+          "visual": "💯",
+          "answer": "100",
+          "options": ["100", "75", "50", "25"]
+        },
+        {
+          "question": "Smallest number from: 91, 64, 37, 82",
+          "visual": "🔢",
+          "answer": "37",
+          "options": ["37", "64", "82", "91"]
         }
       ]
     },
     {
       "id": "math_patterns",
-      "title": "Patterns",
+      "title": "Patterns (Shapes & Numbers to 100)",
       "type": "scienceMcq",
+      "generators": ["numberPattern", "shapePattern"],
       "questions": 10,
       "items": [
         {
@@ -394,13 +639,104 @@
           "visual": "■▲■▲■",
           "answer": "▲",
           "options": ["▲", "■", "●", "◆"]
+        },
+        {
+          "question": "Complete: 50, 60, 70, 80, ___",
+          "visual": "50 60 70 80",
+          "answer": "90",
+          "options": ["90", "85", "100", "81"]
+        },
+        {
+          "question": "Complete: 60, 70, 80, 90, ___",
+          "visual": "60 70 80 90",
+          "answer": "100",
+          "options": ["100", "95", "99", "85"]
+        },
+        {
+          "question": "Complete: 25, 30, 35, 40, ___",
+          "visual": "25 30 35 40",
+          "answer": "45",
+          "options": ["45", "42", "50", "41"]
+        },
+        {
+          "question": "Complete: 75, 80, 85, 90, ___",
+          "visual": "75 80 85 90",
+          "answer": "95",
+          "options": ["95", "92", "100", "91"]
+        },
+        {
+          "question": "Complete: 80, 85, 90, 95, ___",
+          "visual": "80 85 90 95",
+          "answer": "100",
+          "options": ["100", "96", "99", "98"]
+        },
+        {
+          "question": "Complete: 90, 80, 70, 60, ___",
+          "visual": "90 80 70 60",
+          "answer": "50",
+          "options": ["50", "55", "40", "65"]
+        },
+        {
+          "question": "Complete: 50, 40, 30, 20, ___",
+          "visual": "50 40 30 20",
+          "answer": "10",
+          "options": ["10", "15", "0", "25"]
+        },
+        {
+          "question": "Complete: 42, 44, 46, 48, ___",
+          "visual": "42 44 46 48",
+          "answer": "50",
+          "options": ["50", "49", "52", "51"]
+        },
+        {
+          "question": "Complete: 92, 94, 96, 98, ___",
+          "visual": "92 94 96 98",
+          "answer": "100",
+          "options": ["100", "99", "97", "90"]
+        },
+        {
+          "question": "Complete: 11, 22, 33, 44, ___",
+          "visual": "11 22 33 44",
+          "answer": "55",
+          "options": ["55", "45", "66", "50"]
+        },
+        {
+          "question": "Complete: 55, 66, 77, 88, ___",
+          "visual": "55 66 77 88",
+          "answer": "99",
+          "options": ["99", "90", "100", "89"]
+        },
+        {
+          "question": "Complete: 100, 95, 90, 85, ___",
+          "visual": "100 95 90 85",
+          "answer": "80",
+          "options": ["80", "82", "75", "70"]
+        },
+        {
+          "question": "Complete: 🔺🔻🔺🔻🔺 ___",
+          "visual": "🔺🔻🔺🔻🔺",
+          "answer": "🔻",
+          "options": ["🔻", "🔺", "🔵", "⭐"]
+        },
+        {
+          "question": "Complete: 🟩🟨🟦🟩🟨 ___",
+          "visual": "🟩🟨🟦🟩🟨",
+          "answer": "🟦",
+          "options": ["🟦", "🟩", "🟨", "🟥"]
+        },
+        {
+          "question": "Complete: 10, 30, 50, 70, ___",
+          "visual": "10 30 50 70",
+          "answer": "90",
+          "options": ["90", "80", "100", "75"]
         }
       ]
     },
     {
       "id": "math_time",
-      "title": "Time and Calendar",
+      "title": "Time, Clock & Calendar",
       "type": "scienceMcq",
+      "generators": ["clock", "daysMonths"],
       "questions": 10,
       "items": [
         {
@@ -522,13 +858,86 @@
           "visual": "🎉",
           "answer": "Sunday",
           "options": ["Sunday", "Monday", "Tuesday", "Wednesday"]
+        },
+        {
+          "question": "When the short hand is on 3 and long hand is on 12, what time is it?",
+          "visual": "🕒",
+          "answer": "3 o'clock",
+          "options": ["3 o'clock", "12 o'clock", "6 o'clock", "9 o'clock"]
+        },
+        {
+          "question": "When the short hand is on 7 and long hand is on 12, what time is it?",
+          "visual": "🕖",
+          "answer": "7 o'clock",
+          "options": ["7 o'clock", "12 o'clock", "5 o'clock", "8 o'clock"]
+        },
+        {
+          "question": "When both clock hands are on 12, what time is it?",
+          "visual": "🕛",
+          "answer": "12 o'clock",
+          "options": ["12 o'clock", "6 o'clock", "1 o'clock", "3 o'clock"]
+        },
+        {
+          "question": "When the short hand is on 9 and long hand is on 12, what time is it?",
+          "visual": "🕘",
+          "answer": "9 o'clock",
+          "options": ["9 o'clock", "3 o'clock", "12 o'clock", "6 o'clock"]
+        },
+        {
+          "question": "How many numbers are on a clock face?",
+          "visual": "⏰",
+          "answer": "12",
+          "options": ["12", "10", "24", "60"]
+        },
+        {
+          "question": "Which month has 28 or 29 days?",
+          "visual": "🗓️",
+          "answer": "February",
+          "options": ["February", "January", "March", "July"]
+        },
+        {
+          "question": "Which month comes between May and July?",
+          "visual": "🗓️",
+          "answer": "June",
+          "options": ["June", "April", "August", "March"]
+        },
+        {
+          "question": "If today is Wednesday, tomorrow is ___.",
+          "visual": "📅",
+          "answer": "Thursday",
+          "options": ["Thursday", "Tuesday", "Friday", "Monday"]
+        },
+        {
+          "question": "If today is Friday, yesterday was ___.",
+          "visual": "📅",
+          "answer": "Thursday",
+          "options": ["Thursday", "Saturday", "Wednesday", "Sunday"]
+        },
+        {
+          "question": "We see stars in the sky at ___.",
+          "visual": "🌃",
+          "answer": "Night",
+          "options": ["Night", "Morning", "Afternoon", "Noon"]
+        },
+        {
+          "question": "Which takes LONGER: brushing teeth or sleeping all night?",
+          "visual": "⏱️",
+          "answer": "Sleeping all night",
+          "options": ["Sleeping all night", "Brushing teeth", "Both same", "1 second"]
+        },
+        {
+          "question": "Which takes SHORTER time: clapping once or eating dinner?",
+          "visual": "👏",
+          "answer": "Clapping once",
+          "options": ["Clapping once", "Eating dinner", "Both same", "1 hour"]
         }
       ]
     },
     {
       "id": "math_measurement",
-      "title": "Measurement & Money",
+      "title": "Measurement & Money (to ₹100)",
       "type": "scienceMcq",
+      "generators": ["money"],
       "questions": 10,
       "items": [
         {
@@ -620,13 +1029,104 @@
           "visual": "🛒",
           "answer": "Banana",
           "options": ["Banana", "Apple", "Same price", "Cannot say"]
+        },
+        {
+          "question": "How do we measure a table with our open hand?",
+          "visual": "✋",
+          "answer": "Handspan",
+          "options": ["Handspan", "Footspan", "Kilogram", "Litre"]
+        },
+        {
+          "question": "Measuring a classroom floor with your feet uses ___.",
+          "visual": "👣",
+          "answer": "Footspan",
+          "options": ["Footspan", "Handspan", "Clock", "Spoon"]
+        },
+        {
+          "question": "Which container holds the MOST water: cup, jug, or bucket?",
+          "visual": "🪣",
+          "answer": "Bucket",
+          "options": ["Bucket", "Jug", "Cup", "Spoon"]
+        },
+        {
+          "question": "Which is the LIGHTEST: watermelon, apple, or grape?",
+          "visual": "🍇",
+          "answer": "Grape",
+          "options": ["Grape", "Apple", "Watermelon", "Pumpkin"]
+        },
+        {
+          "question": "Two ₹50 notes make ___.",
+          "visual": "💵",
+          "answer": "₹100",
+          "options": ["₹100", "₹50", "₹70", "₹20"]
+        },
+        {
+          "question": "Five ₹20 notes make ___.",
+          "visual": "💵",
+          "answer": "₹100",
+          "options": ["₹100", "₹50", "₹80", "₹40"]
+        },
+        {
+          "question": "₹50 + ₹20 + ₹10 = ?",
+          "visual": "💰",
+          "answer": "₹80",
+          "options": ["₹80", "₹70", "₹90", "₹60"]
+        },
+        {
+          "question": "You have ₹100. You buy a toy for ₹60. How much change is left?",
+          "visual": "🧸",
+          "answer": "₹40",
+          "options": ["₹40", "₹60", "₹50", "₹160"]
+        },
+        {
+          "question": "How many ₹10 coins make ₹100?",
+          "visual": "🪙",
+          "answer": "10",
+          "options": ["10", "5", "20", "100"]
+        },
+        {
+          "question": "A book costs ₹45 and a pen costs ₹15. Total cost?",
+          "visual": "📘",
+          "answer": "₹60",
+          "options": ["₹60", "₹50", "₹30", "₹70"]
+        },
+        {
+          "question": "Which coin has the highest value: ₹1, ₹2, ₹5, or ₹20?",
+          "visual": "🪙",
+          "answer": "₹20",
+          "options": ["₹20", "₹5", "₹2", "₹1"]
+        },
+        {
+          "question": "₹25 + ₹25 = ?",
+          "visual": "💵",
+          "answer": "₹50",
+          "options": ["₹50", "₹45", "₹75", "₹100"]
+        },
+        {
+          "question": "You pay ₹50 for a ₹35 notebook. Change left?",
+          "visual": "📓",
+          "answer": "₹15",
+          "options": ["₹15", "₹25", "₹85", "₹20"]
+        },
+        {
+          "question": "A thick book is ___ than a single sheet of paper.",
+          "visual": "📚",
+          "answer": "Thicker",
+          "options": ["Thicker", "Thinner", "Lighter", "Shorter"]
+        },
+        {
+          "question": "Which is tallest: a coconut tree, a rose plant, or grass?",
+          "visual": "🌴",
+          "answer": "Coconut tree",
+          "options": ["Coconut tree", "Rose plant", "Grass", "All same"]
         }
       ]
     },
     {
       "id": "math_ascending_descending",
-      "title": "Ascending & Descending Order",
+      "title": "Ascending & Descending (1–100)",
       "type": "scienceMcq",
+      "generators": ["order"],
       "questions": 10,
       "items": [
         {
@@ -718,13 +1218,104 @@
           "visual": "↗️",
           "answer": "25",
           "options": ["20", "25", "30", "15"]
+        },
+        {
+          "question": "Arrange in ascending order: 45, 23, 89, 61. First is:",
+          "visual": "↗️",
+          "answer": "23",
+          "options": ["23", "45", "61", "89"]
+        },
+        {
+          "question": "Arrange in ascending order: 74, 38, 95, 52. Last is:",
+          "visual": "↗️",
+          "answer": "95",
+          "options": ["95", "74", "52", "38"]
+        },
+        {
+          "question": "Arrange in descending order: 31, 84, 56, 72. First is:",
+          "visual": "↘️",
+          "answer": "84",
+          "options": ["84", "72", "56", "31"]
+        },
+        {
+          "question": "Arrange in descending order: 99, 44, 77, 22. Last is:",
+          "visual": "↘️",
+          "answer": "22",
+          "options": ["22", "44", "77", "99"]
+        },
+        {
+          "question": "Arrange ascending: 65, 56, 75, 45. Second is:",
+          "visual": "↗️",
+          "answer": "56",
+          "options": ["56", "45", "65", "75"]
+        },
+        {
+          "question": "Arrange descending: 40, 90, 20, 70. Second is:",
+          "visual": "↘️",
+          "answer": "70",
+          "options": ["70", "90", "40", "20"]
+        },
+        {
+          "question": "Smallest to largest: 88, 19, 100, 47. First is:",
+          "visual": "↗️",
+          "answer": "19",
+          "options": ["19", "47", "88", "100"]
+        },
+        {
+          "question": "Largest to smallest: 53, 91, 68, 27. First is:",
+          "visual": "↘️",
+          "answer": "91",
+          "options": ["91", "68", "53", "27"]
+        },
+        {
+          "question": "Which order is: 25, 40, 65, 80, 100?",
+          "visual": "↗️",
+          "answer": "Ascending",
+          "options": ["Ascending", "Descending", "Random", "Equal"]
+        },
+        {
+          "question": "Which order is: 100, 85, 70, 55, 40?",
+          "visual": "↘️",
+          "answer": "Descending",
+          "options": ["Descending", "Ascending", "Random", "Equal"]
+        },
+        {
+          "question": "Next in ascending: 60, 70, 80, ___",
+          "visual": "↗️",
+          "answer": "90",
+          "options": ["90", "85", "100", "50"]
+        },
+        {
+          "question": "Next in descending: 100, 90, 80, ___",
+          "visual": "↘️",
+          "answer": "70",
+          "options": ["70", "75", "60", "90"]
+        },
+        {
+          "question": "Arrange 67, 76, 58 in ascending. Middle is:",
+          "visual": "↗️",
+          "answer": "67",
+          "options": ["67", "58", "76", "68"]
+        },
+        {
+          "question": "Arrange 92, 48, 84 in descending. Middle is:",
+          "visual": "↘️",
+          "answer": "84",
+          "options": ["84", "92", "48", "74"]
+        },
+        {
+          "question": "Arrange ascending: 30, 100, 50, 70. Third is:",
+          "visual": "↗️",
+          "answer": "70",
+          "options": ["70", "50", "30", "100"]
         }
       ]
     },
     {
       "id": "math_word_problems",
-      "title": "Simple Word Problems",
+      "title": "Word Problems (up to 100)",
       "type": "scienceMcq",
+      "generators": ["wordProblem"],
       "questions": 10,
       "items": [
         {
@@ -816,13 +1407,134 @@
           "visual": "👧👦",
           "answer": "5",
           "options": ["5", "25", "15", "10"]
+        },
+        {
+          "question": "A box has 24 red crayons and 15 blue crayons. Total crayons?",
+          "visual": "🖍️",
+          "answer": "39",
+          "options": ["39", "29", "9", "49"]
+        },
+        {
+          "question": "There are 50 mangoes in a basket. 20 are eaten. How many left?",
+          "visual": "🥭",
+          "answer": "30",
+          "options": ["30", "70", "20", "40"]
+        },
+        {
+          "question": "Riya has 35 stickers. She gets 25 more. Total stickers?",
+          "visual": "⭐",
+          "answer": "60",
+          "options": ["60", "50", "10", "70"]
+        },
+        {
+          "question": "A school bus has 48 seats. 30 children sit. How many empty seats?",
+          "visual": "🚌",
+          "answer": "18",
+          "options": ["18", "78", "28", "12"]
+        },
+        {
+          "question": "40 boys and 45 girls are in Class 1. Total children?",
+          "visual": "🏫",
+          "answer": "85",
+          "options": ["85", "75", "95", "5"]
+        },
+        {
+          "question": "100 pages in a storybook. Aarav read 40 pages. How many left?",
+          "visual": "📖",
+          "answer": "60",
+          "options": ["60", "40", "70", "50"]
+        },
+        {
+          "question": "A shopkeeper had 75 balloons. He sold 25. How many left?",
+          "visual": "🎈",
+          "answer": "50",
+          "options": ["50", "100", "45", "55"]
+        },
+        {
+          "question": "There are 62 birds on a tree. 12 more join. Total birds?",
+          "visual": "🐦",
+          "answer": "74",
+          "options": ["74", "50", "72", "84"]
+        },
+        {
+          "question": "Meera saved ₹50 in January and ₹40 in February. Total saved?",
+          "visual": "💰",
+          "answer": "₹90",
+          "options": ["₹90", "₹80", "₹100", "₹10"]
+        },
+        {
+          "question": "A basket has 86 apples. 34 are green, rest are red. How many red?",
+          "visual": "🍎",
+          "answer": "52",
+          "options": ["52", "42", "62", "120"]
+        },
+        {
+          "question": "60 children on a picnic, 40 more arrive. Total children?",
+          "visual": "🌳",
+          "answer": "100",
+          "options": ["100", "90", "20", "80"]
+        },
+        {
+          "question": "Kabir scored 44 runs and Ananya scored 35 runs. Total runs?",
+          "visual": "🏏",
+          "answer": "79",
+          "options": ["79", "69", "89", "9"]
+        },
+        {
+          "question": "There are 90 flowers in a garden. 30 are plucked. How many left?",
+          "visual": "🌸",
+          "answer": "60",
+          "options": ["60", "50", "70", "120"]
+        },
+        {
+          "question": "A jar has 55 marbles. 23 are blue. How many are not blue?",
+          "visual": "🔮",
+          "answer": "32",
+          "options": ["32", "78", "22", "42"]
+        },
+        {
+          "question": "Sam has ₹70. He buys a ball for ₹25. How much money left?",
+          "visual": "⚽",
+          "answer": "₹45",
+          "options": ["₹45", "₹55", "₹95", "₹35"]
+        },
+        {
+          "question": "36 frogs in one pond and 42 in another. Total frogs?",
+          "visual": "🐸",
+          "answer": "78",
+          "options": ["78", "68", "88", "6"]
+        },
+        {
+          "question": "A train has 65 passengers. 15 get off at a station. How many left?",
+          "visual": "🚂",
+          "answer": "50",
+          "options": ["50", "80", "40", "60"]
+        },
+        {
+          "question": "18 books on top shelf, 22 on bottom shelf. Total books?",
+          "visual": "📚",
+          "answer": "40",
+          "options": ["40", "30", "50", "4"]
+        },
+        {
+          "question": "A baker baked 80 buns and sold 50. How many buns left?",
+          "visual": "🥐",
+          "answer": "30",
+          "options": ["30", "20", "40", "130"]
+        },
+        {
+          "question": "₹50 and ₹50 make ₹100. So how many ₹50 notes make ₹100?",
+          "visual": "💵",
+          "answer": "2",
+          "options": ["2", "1", "5", "10"]
         }
       ]
     },
     {
       "id": "math_even_odd",
-      "title": "Even & Odd Numbers",
+      "title": "Even & Odd Numbers (up to 100)",
       "type": "scienceMcq",
+      "generators": ["evenOdd"],
       "questions": 10,
       "items": [
         {
@@ -914,13 +1626,104 @@
           "visual": "🔢",
           "answer": "Even",
           "options": ["Even", "Odd", "Neither", "Both"]
+        },
+        {
+          "question": "Is 24 even or odd?",
+          "visual": "2️⃣4️⃣",
+          "answer": "Even",
+          "options": ["Even", "Odd", "Neither", "Both"]
+        },
+        {
+          "question": "Is 37 even or odd?",
+          "visual": "3️⃣7️⃣",
+          "answer": "Odd",
+          "options": ["Odd", "Even", "Neither", "Both"]
+        },
+        {
+          "question": "Is 48 even or odd?",
+          "visual": "4️⃣8️⃣",
+          "answer": "Even",
+          "options": ["Even", "Odd", "Neither", "Both"]
+        },
+        {
+          "question": "Is 53 even or odd?",
+          "visual": "5️⃣3️⃣",
+          "answer": "Odd",
+          "options": ["Odd", "Even", "Neither", "Both"]
+        },
+        {
+          "question": "Is 66 even or odd?",
+          "visual": "6️⃣6️⃣",
+          "answer": "Even",
+          "options": ["Even", "Odd", "Neither", "Both"]
+        },
+        {
+          "question": "Is 79 even or odd?",
+          "visual": "7️⃣9️⃣",
+          "answer": "Odd",
+          "options": ["Odd", "Even", "Neither", "Both"]
+        },
+        {
+          "question": "Is 82 even or odd?",
+          "visual": "8️⃣2️⃣",
+          "answer": "Even",
+          "options": ["Even", "Odd", "Neither", "Both"]
+        },
+        {
+          "question": "Is 95 even or odd?",
+          "visual": "9️⃣5️⃣",
+          "answer": "Odd",
+          "options": ["Odd", "Even", "Neither", "Both"]
+        },
+        {
+          "question": "Is 100 even or odd?",
+          "visual": "💯",
+          "answer": "Even",
+          "options": ["Even", "Odd", "Neither", "Both"]
+        },
+        {
+          "question": "Which is an even number: 31, 45, 68, 77?",
+          "visual": "🔢",
+          "answer": "68",
+          "options": ["68", "31", "45", "77"]
+        },
+        {
+          "question": "Which is an odd number: 22, 46, 80, 93?",
+          "visual": "🔢",
+          "answer": "93",
+          "options": ["93", "22", "46", "80"]
+        },
+        {
+          "question": "Which is an even number: 51, 73, 84, 99?",
+          "visual": "🔢",
+          "answer": "84",
+          "options": ["84", "51", "73", "99"]
+        },
+        {
+          "question": "Which is an odd number: 30, 52, 67, 88?",
+          "visual": "🔢",
+          "answer": "67",
+          "options": ["67", "30", "52", "88"]
+        },
+        {
+          "question": "Even numbers always end in 0, 2, 4, 6, or ___.",
+          "visual": "🔢",
+          "answer": "8",
+          "options": ["8", "5", "7", "9"]
+        },
+        {
+          "question": "Odd numbers always end in 1, 3, 5, 7, or ___.",
+          "visual": "🔢",
+          "answer": "9",
+          "options": ["9", "2", "4", "6"]
         }
       ]
     },
     {
       "id": "math_before_after_between",
-      "title": "Before, After & Between",
+      "title": "Before, After & Between (1–100)",
       "type": "scienceMcq",
+      "generators": ["beforeAfterBetween"],
       "questions": 10,
       "items": [
         {
@@ -1012,13 +1815,134 @@
           "visual": "5, _, 7",
           "answer": "6",
           "options": ["6", "4", "8", "5"]
+        },
+        {
+          "question": "Which number comes before 30?",
+          "visual": "_ , 30",
+          "answer": "29",
+          "options": ["29", "31", "28", "20"]
+        },
+        {
+          "question": "Which number comes after 39?",
+          "visual": "39 , _",
+          "answer": "40",
+          "options": ["40", "38", "41", "49"]
+        },
+        {
+          "question": "Which number is between 44 and 46?",
+          "visual": "44, _, 46",
+          "answer": "45",
+          "options": ["45", "43", "47", "44"]
+        },
+        {
+          "question": "Which number comes before 50?",
+          "visual": "_ , 50",
+          "answer": "49",
+          "options": ["49", "51", "40", "48"]
+        },
+        {
+          "question": "Which number comes after 59?",
+          "visual": "59 , _",
+          "answer": "60",
+          "options": ["60", "58", "61", "69"]
+        },
+        {
+          "question": "Which number is between 67 and 69?",
+          "visual": "67, _, 69",
+          "answer": "68",
+          "options": ["68", "66", "70", "67"]
+        },
+        {
+          "question": "Which number comes before 70?",
+          "visual": "_ , 70",
+          "answer": "69",
+          "options": ["69", "71", "60", "68"]
+        },
+        {
+          "question": "Which number comes after 79?",
+          "visual": "79 , _",
+          "answer": "80",
+          "options": ["80", "78", "81", "89"]
+        },
+        {
+          "question": "Which number is between 82 and 84?",
+          "visual": "82, _, 84",
+          "answer": "83",
+          "options": ["83", "81", "85", "82"]
+        },
+        {
+          "question": "Which number comes before 90?",
+          "visual": "_ , 90",
+          "answer": "89",
+          "options": ["89", "91", "80", "88"]
+        },
+        {
+          "question": "Which number comes after 89?",
+          "visual": "89 , _",
+          "answer": "90",
+          "options": ["90", "88", "91", "99"]
+        },
+        {
+          "question": "Which number is between 95 and 97?",
+          "visual": "95, _, 97",
+          "answer": "96",
+          "options": ["96", "94", "98", "95"]
+        },
+        {
+          "question": "Which number comes before 100?",
+          "visual": "_ , 100",
+          "answer": "99",
+          "options": ["99", "98", "90", "101"]
+        },
+        {
+          "question": "Which number comes after 99?",
+          "visual": "99 , _",
+          "answer": "100",
+          "options": ["100", "98", "90", "101"]
+        },
+        {
+          "question": "Which number is between 98 and 100?",
+          "visual": "98, _, 100",
+          "answer": "99",
+          "options": ["99", "97", "101", "98"]
+        },
+        {
+          "question": "Which number comes before 61?",
+          "visual": "_ , 61",
+          "answer": "60",
+          "options": ["60", "62", "59", "51"]
+        },
+        {
+          "question": "Which number comes after 49?",
+          "visual": "49 , _",
+          "answer": "50",
+          "options": ["50", "48", "51", "40"]
+        },
+        {
+          "question": "Which number is between 28 and 30?",
+          "visual": "28, _, 30",
+          "answer": "29",
+          "options": ["29", "27", "31", "28"]
+        },
+        {
+          "question": "Which number comes before 80?",
+          "visual": "_ , 80",
+          "answer": "79",
+          "options": ["79", "81", "70", "78"]
+        },
+        {
+          "question": "Which number comes after 69?",
+          "visual": "69 , _",
+          "answer": "70",
+          "options": ["70", "68", "71", "79"]
         }
       ]
     },
     {
       "id": "math_place_value",
-      "title": "Tens & Ones (Place Value)",
+      "title": "Tens & Ones (Place Value to 100)",
       "type": "scienceMcq",
+      "generators": ["placeValue"],
       "questions": 10,
       "items": [
         {
@@ -1110,13 +2034,104 @@
           "visual": "7️⃣8️⃣",
           "answer": "8",
           "options": ["8", "7", "78", "15"]
+        },
+        {
+          "question": "60 + 4 = ?",
+          "visual": "🔢",
+          "answer": "64",
+          "options": ["64", "46", "604", "10"]
+        },
+        {
+          "question": "80 + 7 = ?",
+          "visual": "🔢",
+          "answer": "87",
+          "options": ["87", "78", "807", "15"]
+        },
+        {
+          "question": "90 + 5 = ?",
+          "visual": "🔢",
+          "answer": "95",
+          "options": ["95", "59", "905", "14"]
+        },
+        {
+          "question": "73 = 70 + ___",
+          "visual": "7️⃣3️⃣",
+          "answer": "3",
+          "options": ["3", "7", "30", "70"]
+        },
+        {
+          "question": "49 = ___ + 9",
+          "visual": "4️⃣9️⃣",
+          "answer": "40",
+          "options": ["40", "4", "90", "49"]
+        },
+        {
+          "question": "10 tens make ___.",
+          "visual": "💯",
+          "answer": "100",
+          "options": ["100", "10", "1", "1000"]
+        },
+        {
+          "question": "How many tens in 100?",
+          "visual": "💯",
+          "answer": "10",
+          "options": ["10", "1", "100", "0"]
+        },
+        {
+          "question": "6 tens and 6 ones make…",
+          "visual": "🔢",
+          "answer": "66",
+          "options": ["66", "60", "12", "606"]
+        },
+        {
+          "question": "8 tens and 0 ones make…",
+          "visual": "🔢",
+          "answer": "80",
+          "options": ["80", "8", "800", "18"]
+        },
+        {
+          "question": "9 tens and 9 ones make…",
+          "visual": "🔢",
+          "answer": "99",
+          "options": ["99", "90", "18", "100"]
+        },
+        {
+          "question": "In 72, the value of 7 is ___.",
+          "visual": "7️⃣2️⃣",
+          "answer": "70",
+          "options": ["70", "7", "2", "20"]
+        },
+        {
+          "question": "In 85, the value of 5 is ___.",
+          "visual": "8️⃣5️⃣",
+          "answer": "5",
+          "options": ["5", "50", "8", "80"]
+        },
+        {
+          "question": "Which number has 4 in the tens place and 8 in the ones place?",
+          "visual": "🔢",
+          "answer": "48",
+          "options": ["48", "84", "40", "12"]
+        },
+        {
+          "question": "Which number has 9 in the tens place and 1 in the ones place?",
+          "visual": "🔢",
+          "answer": "91",
+          "options": ["91", "19", "90", "10"]
+        },
+        {
+          "question": "50 + 0 = ?",
+          "visual": "5️⃣0️⃣",
+          "answer": "50",
+          "options": ["50", "5", "500", "0"]
         }
       ]
     },
     {
       "id": "math_number_names_50",
-      "title": "Number Names up to 50",
+      "title": "Number Names (1 to 100)",
       "type": "scienceMcq",
+      "generators": ["numberNames"],
       "questions": 10,
       "items": [
         {
@@ -1238,13 +2253,134 @@
           "visual": "🔢",
           "answer": "27",
           "options": ["27", "72", "17", "37"]
+        },
+        {
+          "question": "What is the number name for 56?",
+          "visual": "5️⃣6️⃣",
+          "answer": "Fifty-six",
+          "options": ["Fifty-six", "Sixty-five", "Forty-six", "Fifty"]
+        },
+        {
+          "question": "What is the number name for 60?",
+          "visual": "6️⃣0️⃣",
+          "answer": "Sixty",
+          "options": ["Sixty", "Sixteen", "Seventy", "Fifty"]
+        },
+        {
+          "question": "What is the number name for 64?",
+          "visual": "6️⃣4️⃣",
+          "answer": "Sixty-four",
+          "options": ["Sixty-four", "Forty-six", "Seventy-four", "Sixty"]
+        },
+        {
+          "question": "What is the number name for 70?",
+          "visual": "7️⃣0️⃣",
+          "answer": "Seventy",
+          "options": ["Seventy", "Seventeen", "Sixty", "Eighty"]
+        },
+        {
+          "question": "What is the number name for 75?",
+          "visual": "7️⃣5️⃣",
+          "answer": "Seventy-five",
+          "options": ["Seventy-five", "Fifty-seven", "Seventy", "Sixty-five"]
+        },
+        {
+          "question": "What is the number name for 80?",
+          "visual": "8️⃣0️⃣",
+          "answer": "Eighty",
+          "options": ["Eighty", "Eighteen", "Seventy", "Ninety"]
+        },
+        {
+          "question": "What is the number name for 83?",
+          "visual": "8️⃣3️⃣",
+          "answer": "Eighty-three",
+          "options": ["Eighty-three", "Thirty-eight", "Eighty", "Ninety-three"]
+        },
+        {
+          "question": "What is the number name for 90?",
+          "visual": "9️⃣0️⃣",
+          "answer": "Ninety",
+          "options": ["Ninety", "Nineteen", "Eighty", "Hundred"]
+        },
+        {
+          "question": "What is the number name for 97?",
+          "visual": "9️⃣7️⃣",
+          "answer": "Ninety-seven",
+          "options": ["Ninety-seven", "Seventy-nine", "Ninety", "Eighty-seven"]
+        },
+        {
+          "question": "What is the number name for 100?",
+          "visual": "💯",
+          "answer": "One hundred",
+          "options": ["One hundred", "Ten", "Ninety-nine", "One thousand"]
+        },
+        {
+          "question": "Which number is 'Sixty-two'?",
+          "visual": "🔢",
+          "answer": "62",
+          "options": ["62", "26", "72", "60"]
+        },
+        {
+          "question": "Which number is 'Seventy-eight'?",
+          "visual": "🔢",
+          "answer": "78",
+          "options": ["78", "87", "68", "70"]
+        },
+        {
+          "question": "Which number is 'Eighty-nine'?",
+          "visual": "🔢",
+          "answer": "89",
+          "options": ["89", "98", "79", "80"]
+        },
+        {
+          "question": "Which number is 'Ninety-four'?",
+          "visual": "🔢",
+          "answer": "94",
+          "options": ["94", "49", "84", "90"]
+        },
+        {
+          "question": "Which number is 'One hundred'?",
+          "visual": "💯",
+          "answer": "100",
+          "options": ["100", "10", "99", "1000"]
+        },
+        {
+          "question": "Which number is 'Fifty-one'?",
+          "visual": "🔢",
+          "answer": "51",
+          "options": ["51", "15", "61", "50"]
+        },
+        {
+          "question": "Which number is 'Seventy'?",
+          "visual": "🔢",
+          "answer": "70",
+          "options": ["70", "17", "7", "77"]
+        },
+        {
+          "question": "Which number is 'Ninety-nine'?",
+          "visual": "🔢",
+          "answer": "99",
+          "options": ["99", "90", "19", "100"]
+        },
+        {
+          "question": "What is the number name for 69?",
+          "visual": "6️⃣9️⃣",
+          "answer": "Sixty-nine",
+          "options": ["Sixty-nine", "Ninety-six", "Seventy-nine", "Sixty"]
+        },
+        {
+          "question": "What is the number name for 88?",
+          "visual": "8️⃣8️⃣",
+          "answer": "Eighty-eight",
+          "options": ["Eighty-eight", "Eighteen", "Ninety-eight", "Seventy-eight"]
         }
       ]
     },
     {
       "id": "math_counting_tens",
-      "title": "Counting in Tens",
+      "title": "Counting in Tens (10 to 100)",
       "type": "scienceMcq",
+      "generators": ["tens"],
       "questions": 10,
       "items": [
         {
@@ -1336,13 +2472,86 @@
           "visual": "🔢",
           "answer": "10",
           "options": ["10", "5", "0", "15"]
+        },
+        {
+          "question": "6 tens = ?",
+          "visual": "🔟",
+          "answer": "60",
+          "options": ["60", "6", "16", "66"]
+        },
+        {
+          "question": "7 tens = ?",
+          "visual": "🔟",
+          "answer": "70",
+          "options": ["70", "7", "17", "77"]
+        },
+        {
+          "question": "8 tens = ?",
+          "visual": "🔟",
+          "answer": "80",
+          "options": ["80", "8", "18", "88"]
+        },
+        {
+          "question": "9 tens = ?",
+          "visual": "🔟",
+          "answer": "90",
+          "options": ["90", "9", "19", "99"]
+        },
+        {
+          "question": "10 tens = ?",
+          "visual": "💯",
+          "answer": "100",
+          "options": ["100", "10", "1", "110"]
+        },
+        {
+          "question": "Count by 10s: 50, 60, 70, ___",
+          "visual": "🔢",
+          "answer": "80",
+          "options": ["80", "75", "90", "71"]
+        },
+        {
+          "question": "Count by 10s: 70, 80, 90, ___",
+          "visual": "💯",
+          "answer": "100",
+          "options": ["100", "95", "99", "85"]
+        },
+        {
+          "question": "Count by 10s: 60, ___, 80, 90",
+          "visual": "🔢",
+          "answer": "70",
+          "options": ["70", "65", "75", "85"]
+        },
+        {
+          "question": "How many tens are in 80?",
+          "visual": "8️⃣0️⃣",
+          "answer": "8",
+          "options": ["8", "80", "0", "18"]
+        },
+        {
+          "question": "How many tens are in 100?",
+          "visual": "💯",
+          "answer": "10",
+          "options": ["10", "100", "1", "0"]
+        },
+        {
+          "question": "60 ones = ___ tens",
+          "visual": "🔢",
+          "answer": "6 tens",
+          "options": ["6 tens", "60 tens", "16 tens", "10 tens"]
+        },
+        {
+          "question": "100 ones = ___ tens",
+          "visual": "💯",
+          "answer": "10 tens",
+          "options": ["10 tens", "100 tens", "1 ten", "20 tens"]
         }
       ]
     },
     {
       "id": "math_number_combinations",
-      "title": "Number Combinations (Make 5 & 10)",
+      "title": "Number Bonds (5, 10, 20, 50 & 100)",
       "type": "scienceMcq",
+      "generators": ["numberBonds"],
       "questions": 10,
       "items": [
         {
@@ -1464,13 +2673,104 @@
           "visual": "🔢",
           "answer": "5",
           "options": ["5", "4", "3", "6"]
+        },
+        {
+          "question": "10 + ___ = 20",
+          "visual": "🔢",
+          "answer": "10",
+          "options": ["10", "20", "5", "15"]
+        },
+        {
+          "question": "14 + ___ = 20",
+          "visual": "🔢",
+          "answer": "6",
+          "options": ["6", "4", "8", "16"]
+        },
+        {
+          "question": "25 + ___ = 50",
+          "visual": "🔢",
+          "answer": "25",
+          "options": ["25", "15", "35", "50"]
+        },
+        {
+          "question": "30 + ___ = 50",
+          "visual": "🔢",
+          "answer": "20",
+          "options": ["20", "30", "10", "40"]
+        },
+        {
+          "question": "50 + ___ = 100",
+          "visual": "💯",
+          "answer": "50",
+          "options": ["50", "40", "60", "100"]
+        },
+        {
+          "question": "60 + ___ = 100",
+          "visual": "💯",
+          "answer": "40",
+          "options": ["40", "50", "30", "60"]
+        },
+        {
+          "question": "70 + ___ = 100",
+          "visual": "💯",
+          "answer": "30",
+          "options": ["30", "20", "40", "70"]
+        },
+        {
+          "question": "80 + ___ = 100",
+          "visual": "💯",
+          "answer": "20",
+          "options": ["20", "10", "30", "80"]
+        },
+        {
+          "question": "90 + ___ = 100",
+          "visual": "💯",
+          "answer": "10",
+          "options": ["10", "20", "1", "9"]
+        },
+        {
+          "question": "25 + ___ = 100",
+          "visual": "💯",
+          "answer": "75",
+          "options": ["75", "65", "85", "50"]
+        },
+        {
+          "question": "75 + ___ = 100",
+          "visual": "💯",
+          "answer": "25",
+          "options": ["25", "35", "15", "20"]
+        },
+        {
+          "question": "40 + ___ = 100",
+          "visual": "💯",
+          "answer": "60",
+          "options": ["60", "50", "70", "40"]
+        },
+        {
+          "question": "95 + ___ = 100",
+          "visual": "💯",
+          "answer": "5",
+          "options": ["5", "10", "15", "4"]
+        },
+        {
+          "question": "85 + ___ = 100",
+          "visual": "💯",
+          "answer": "15",
+          "options": ["15", "25", "5", "10"]
+        },
+        {
+          "question": "Which pair makes 100?",
+          "visual": "💯",
+          "answer": "60 + 40",
+          "options": ["60 + 40", "60 + 30", "50 + 40", "70 + 20"]
         }
       ]
     },
     {
       "id": "math_add_three_numbers",
-      "title": "Adding Three Numbers",
+      "title": "Adding Three Numbers (up to 100)",
       "type": "scienceMcq",
+      "generators": ["addThree"],
       "questions": 10,
       "items": [
         {
@@ -1562,13 +2862,74 @@
           "visual": "➕",
           "answer": "6",
           "options": ["6", "5", "7", "4"]
+        },
+        {
+          "question": "10 + 20 + 30 = ?",
+          "visual": "➕",
+          "answer": "60",
+          "options": ["60", "50", "70", "40"]
+        },
+        {
+          "question": "20 + 30 + 50 = ?",
+          "visual": "💯",
+          "answer": "100",
+          "options": ["100", "90", "80", "70"]
+        },
+        {
+          "question": "25 + 25 + 50 = ?",
+          "visual": "💯",
+          "answer": "100",
+          "options": ["100", "75", "90", "80"]
+        },
+        {
+          "question": "10 + 40 + 20 = ?",
+          "visual": "➕",
+          "answer": "70",
+          "options": ["70", "60", "80", "50"]
+        },
+        {
+          "question": "30 + 30 + 30 = ?",
+          "visual": "➕",
+          "answer": "90",
+          "options": ["90", "60", "100", "80"]
+        },
+        {
+          "question": "15 + 5 + 20 = ?",
+          "visual": "➕",
+          "answer": "40",
+          "options": ["40", "30", "50", "35"]
+        },
+        {
+          "question": "20 + 20 + 40 = ?",
+          "visual": "➕",
+          "answer": "80",
+          "options": ["80", "60", "90", "70"]
+        },
+        {
+          "question": "12 + 8 + 30 = ?",
+          "visual": "➕",
+          "answer": "50",
+          "options": ["50", "40", "60", "48"]
+        },
+        {
+          "question": "40 + 40 + 20 = ?",
+          "visual": "💯",
+          "answer": "100",
+          "options": ["100", "80", "90", "70"]
+        },
+        {
+          "question": "25 + 15 + 10 = ?",
+          "visual": "➕",
+          "answer": "50",
+          "options": ["50", "40", "60", "45"]
         }
       ]
     },
     {
       "id": "math_one_more_less",
-      "title": "One More & One Less",
+      "title": "One More & One Less (1–100)",
       "type": "scienceMcq",
+      "generators": ["oneMoreLess"],
       "questions": 10,
       "items": [
         {
@@ -1660,13 +3021,104 @@
           "visual": "🔢",
           "answer": "after",
           "options": ["after", "before", "between", "equal"]
+        },
+        {
+          "question": "One more than 49 is ___.",
+          "visual": "4️⃣9️⃣",
+          "answer": "50",
+          "options": ["50", "48", "51", "40"]
+        },
+        {
+          "question": "One less than 50 is ___.",
+          "visual": "5️⃣0️⃣",
+          "answer": "49",
+          "options": ["49", "51", "40", "48"]
+        },
+        {
+          "question": "One more than 68 is ___.",
+          "visual": "6️⃣8️⃣",
+          "answer": "69",
+          "options": ["69", "67", "70", "68"]
+        },
+        {
+          "question": "One less than 70 is ___.",
+          "visual": "7️⃣0️⃣",
+          "answer": "69",
+          "options": ["69", "71", "60", "68"]
+        },
+        {
+          "question": "One more than 79 is ___.",
+          "visual": "7️⃣9️⃣",
+          "answer": "80",
+          "options": ["80", "78", "81", "70"]
+        },
+        {
+          "question": "One less than 85 is ___.",
+          "visual": "8️⃣5️⃣",
+          "answer": "84",
+          "options": ["84", "86", "85", "75"]
+        },
+        {
+          "question": "One more than 90 is ___.",
+          "visual": "9️⃣0️⃣",
+          "answer": "91",
+          "options": ["91", "89", "90", "100"]
+        },
+        {
+          "question": "One less than 91 is ___.",
+          "visual": "9️⃣1️⃣",
+          "answer": "90",
+          "options": ["90", "92", "89", "80"]
+        },
+        {
+          "question": "One more than 99 is ___.",
+          "visual": "9️⃣9️⃣",
+          "answer": "100",
+          "options": ["100", "98", "90", "101"]
+        },
+        {
+          "question": "One less than 100 is ___.",
+          "visual": "💯",
+          "answer": "99",
+          "options": ["99", "98", "101", "90"]
+        },
+        {
+          "question": "10 more than 45 is ___.",
+          "visual": "🔢",
+          "answer": "55",
+          "options": ["55", "35", "46", "65"]
+        },
+        {
+          "question": "10 less than 82 is ___.",
+          "visual": "🔢",
+          "answer": "72",
+          "options": ["72", "92", "81", "62"]
+        },
+        {
+          "question": "10 more than 90 is ___.",
+          "visual": "💯",
+          "answer": "100",
+          "options": ["100", "80", "91", "99"]
+        },
+        {
+          "question": "10 less than 100 is ___.",
+          "visual": "💯",
+          "answer": "90",
+          "options": ["90", "99", "80", "10"]
+        },
+        {
+          "question": "10 more than 63 is ___.",
+          "visual": "🔢",
+          "answer": "73",
+          "options": ["73", "53", "64", "83"]
         }
       ]
     },
     {
       "id": "math_count_forward_subtract",
-      "title": "Count Forward to Subtract",
+      "title": "Count Forward & Subtract (to 100)",
       "type": "scienceMcq",
+      "generators": ["countBack"],
       "questions": 10,
       "items": [
         {
@@ -1758,6 +3210,96 @@
           "visual": "🤡",
           "answer": "11",
           "options": ["11", "5", "8", "3"]
+        },
+        {
+          "question": "28 - 25 = ? (Count from 25 to 28)",
+          "visual": "🔢",
+          "answer": "3",
+          "options": ["3", "4", "2", "5"]
+        },
+        {
+          "question": "45 - 40 = ? (Count from 40 to 45)",
+          "visual": "🔢",
+          "answer": "5",
+          "options": ["5", "4", "6", "15"]
+        },
+        {
+          "question": "64 - 60 = ? (Count from 60 to 64)",
+          "visual": "🔢",
+          "answer": "4",
+          "options": ["4", "6", "3", "14"]
+        },
+        {
+          "question": "87 - 82 = ? (Count from 82 to 87)",
+          "visual": "🔢",
+          "answer": "5",
+          "options": ["5", "4", "6", "7"]
+        },
+        {
+          "question": "100 - 95 = ? (Count from 95 to 100)",
+          "visual": "💯",
+          "answer": "5",
+          "options": ["5", "4", "6", "10"]
+        },
+        {
+          "question": "100 - 10 = ?",
+          "visual": "💯",
+          "answer": "90",
+          "options": ["90", "80", "99", "10"]
+        },
+        {
+          "question": "100 - 20 = ?",
+          "visual": "💯",
+          "answer": "80",
+          "options": ["80", "70", "90", "20"]
+        },
+        {
+          "question": "100 - 50 = ?",
+          "visual": "💯",
+          "answer": "50",
+          "options": ["50", "40", "60", "100"]
+        },
+        {
+          "question": "90 - 30 = ?",
+          "visual": "➖",
+          "answer": "60",
+          "options": ["60", "50", "70", "30"]
+        },
+        {
+          "question": "80 - 40 = ?",
+          "visual": "➖",
+          "answer": "40",
+          "options": ["40", "50", "30", "20"]
+        },
+        {
+          "question": "75 - 5 = ?",
+          "visual": "➖",
+          "answer": "70",
+          "options": ["70", "65", "80", "75"]
+        },
+        {
+          "question": "68 - 8 = ?",
+          "visual": "➖",
+          "answer": "60",
+          "options": ["60", "58", "70", "66"]
+        },
+        {
+          "question": "54 - 20 = ?",
+          "visual": "➖",
+          "answer": "34",
+          "options": ["34", "24", "44", "74"]
+        },
+        {
+          "question": "96 - 30 = ?",
+          "visual": "➖",
+          "answer": "66",
+          "options": ["66", "56", "76", "36"]
+        },
+        {
+          "question": "100 - 1 = ?",
+          "visual": "💯",
+          "answer": "99",
+          "options": ["99", "98", "90", "101"]
         }
       ]
     },
@@ -1765,6 +3307,7 @@
       "id": "math_time_days",
       "title": "Time & Days of the Week",
       "type": "scienceMcq",
+      "generators": ["daysMonths", "clock"],
       "questions": 10,
       "items": [
         {
@@ -1856,6 +3399,710 @@
           "visual": "🎈",
           "answer": "Sunday",
           "options": ["Sunday", "Monday", "Tuesday", "Thursday"]
+        },
+        {
+          "question": "How many weeks in a month (about)?",
+          "visual": "📅",
+          "answer": "4",
+          "options": ["4", "2", "10", "12"]
+        },
+        {
+          "question": "Which month comes right after September?",
+          "visual": "🗓️",
+          "answer": "October",
+          "options": ["October", "August", "November", "December"]
+        },
+        {
+          "question": "Which month comes right before May?",
+          "visual": "🗓️",
+          "answer": "April",
+          "options": ["April", "June", "March", "July"]
+        },
+        {
+          "question": "At 6 o’clock, the short hand points to ___.",
+          "visual": "🕕",
+          "answer": "6",
+          "options": ["6", "12", "3", "9"]
+        },
+        {
+          "question": "At 10 o’clock, the long hand points to ___.",
+          "visual": "🕙",
+          "answer": "12",
+          "options": ["12", "10", "6", "3"]
+        },
+        {
+          "question": "Which comes first in the morning: wake up or sleep at night?",
+          "visual": "🌅",
+          "answer": "Wake up",
+          "options": ["Wake up", "Sleep at night", "Eat dinner", "See stars"]
+        },
+        {
+          "question": "Independence Day of India is in which month?",
+          "visual": "🇮🇳",
+          "answer": "August",
+          "options": ["August", "January", "October", "December"]
+        },
+        {
+          "question": "Children’s Day in India is in which month?",
+          "visual": "🎉",
+          "answer": "November",
+          "options": ["November", "January", "March", "June"]
+        },
+        {
+          "question": "How many days are in two weeks?",
+          "visual": "📅",
+          "answer": "14",
+          "options": ["14", "7", "21", "10"]
+        },
+        {
+          "question": "Which day comes between Tuesday and Thursday?",
+          "visual": "📅",
+          "answer": "Wednesday",
+          "options": ["Wednesday", "Monday", "Friday", "Sunday"]
+        }
+      ]
+    },
+    {
+      "id": "math_spatial_3d",
+      "title": "Shapes & Space (3D Solids & Positions)",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "A ball is shaped like a ___.",
+          "visual": "⚽",
+          "answer": "Sphere",
+          "options": ["Sphere", "Cube", "Cone", "Cylinder"]
+        },
+        {
+          "question": "A dice is shaped like a ___.",
+          "visual": "🎲",
+          "answer": "Cube",
+          "options": ["Cube", "Sphere", "Cone", "Cylinder"]
+        },
+        {
+          "question": "A birthday cap or ice-cream cone is shaped like a ___.",
+          "visual": "🍦",
+          "answer": "Cone",
+          "options": ["Cone", "Cube", "Sphere", "Cuboid"]
+        },
+        {
+          "question": "A chalk box or matchbox is shaped like a ___.",
+          "visual": "📦",
+          "answer": "Cuboid",
+          "options": ["Cuboid", "Sphere", "Cone", "Circle"]
+        },
+        {
+          "question": "A cold drink can or drum is shaped like a ___.",
+          "visual": "🥫",
+          "answer": "Cylinder",
+          "options": ["Cylinder", "Cube", "Cone", "Triangle"]
+        },
+        {
+          "question": "Which shape can ROLL easily?",
+          "visual": "⚽",
+          "answer": "Sphere",
+          "options": ["Sphere", "Cube", "Cuboid", "Square"]
+        },
+        {
+          "question": "Which shape only SLIDES and does not roll?",
+          "visual": "📦",
+          "answer": "Cube",
+          "options": ["Cube", "Sphere", "Ball", "Marble"]
+        },
+        {
+          "question": "A coin can both ___ and slide.",
+          "visual": "🪙",
+          "answer": "Roll",
+          "options": ["Roll", "Fly", "Jump", "Swim"]
+        },
+        {
+          "question": "The cat is sitting ___ the table.",
+          "visual": "🐱🪑",
+          "answer": "On",
+          "options": ["On", "Inside", "Between", "Far"]
+        },
+        {
+          "question": "Books are kept ___ the school bag.",
+          "visual": "🎒📚",
+          "answer": "Inside",
+          "options": ["Inside", "Above", "Far from", "Outside"]
+        },
+        {
+          "question": "The bird is flying ___ the tree.",
+          "visual": "🐦🌳",
+          "answer": "Above",
+          "options": ["Above", "Under", "Inside", "Bottom"]
+        },
+        {
+          "question": "Shoes are kept ___ the bed.",
+          "visual": "🛏️👟",
+          "answer": "Under",
+          "options": ["Under", "Above", "Inside", "Top"]
+        },
+        {
+          "question": "Which is at the TOP of a house?",
+          "visual": "🏠",
+          "answer": "Roof",
+          "options": ["Roof", "Floor", "Mat", "Doorstep"]
+        },
+        {
+          "question": "Which is at the BOTTOM of a tree?",
+          "visual": "🌳",
+          "answer": "Roots",
+          "options": ["Roots", "Leaves", "Top branch", "Flowers"]
+        },
+        {
+          "question": "How many corners does a circle have?",
+          "visual": "⭕",
+          "answer": "0",
+          "options": ["0", "3", "4", "2"]
+        },
+        {
+          "question": "How many flat faces does a cube have?",
+          "visual": "🎲",
+          "answer": "6",
+          "options": ["6", "4", "3", "2"]
+        },
+        {
+          "question": "A bangle looks like a ___.",
+          "visual": "⭕",
+          "answer": "Circle",
+          "options": ["Circle", "Square", "Triangle", "Cube"]
+        },
+        {
+          "question": "A postcard or book cover looks like a ___.",
+          "visual": "📖",
+          "answer": "Rectangle",
+          "options": ["Rectangle", "Circle", "Triangle", "Cone"]
+        },
+        {
+          "question": "A samosa or pizza slice looks like a ___.",
+          "visual": "🍕",
+          "answer": "Triangle",
+          "options": ["Triangle", "Square", "Circle", "Cylinder"]
+        },
+        {
+          "question": "A carrom board looks like a ___.",
+          "visual": "🟩",
+          "answer": "Square",
+          "options": ["Square", "Circle", "Cone", "Sphere"]
+        }
+      ]
+    },
+    {
+      "id": "math_money_100",
+      "title": "Indian Money (Coins & Notes to ₹100)",
+      "type": "scienceMcq",
+      "generators": ["money"],
+      "questions": 10,
+      "items": [
+        {
+          "question": "What is the symbol for Indian Rupee?",
+          "visual": "💰",
+          "answer": "₹",
+          "options": ["₹", "$", "€", "£"]
+        },
+        {
+          "question": "How many ₹10 notes make ₹50?",
+          "visual": "💵",
+          "answer": "5",
+          "options": ["5", "10", "2", "4"]
+        },
+        {
+          "question": "How many ₹50 notes make ₹100?",
+          "visual": "💵",
+          "answer": "2",
+          "options": ["2", "5", "10", "4"]
+        },
+        {
+          "question": "How many ₹20 notes make ₹100?",
+          "visual": "💵",
+          "answer": "5",
+          "options": ["5", "2", "4", "10"]
+        },
+        {
+          "question": "How many ₹10 notes make ₹100?",
+          "visual": "💵",
+          "answer": "10",
+          "options": ["10", "5", "20", "100"]
+        },
+        {
+          "question": "₹20 + ₹20 + ₹10 = ?",
+          "visual": "💰",
+          "answer": "₹50",
+          "options": ["₹50", "₹40", "₹60", "₹30"]
+        },
+        {
+          "question": "₹50 + ₹30 = ?",
+          "visual": "💰",
+          "answer": "₹80",
+          "options": ["₹80", "₹70", "₹90", "₹20"]
+        },
+        {
+          "question": "₹50 + ₹50 = ?",
+          "visual": "💯",
+          "answer": "₹100",
+          "options": ["₹100", "₹50", "₹90", "₹200"]
+        },
+        {
+          "question": "Two ₹5 coins and one ₹10 note make ___.",
+          "visual": "🪙",
+          "answer": "₹20",
+          "options": ["₹20", "₹15", "₹25", "₹10"]
+        },
+        {
+          "question": "Four ₹5 coins make ___.",
+          "visual": "🪙",
+          "answer": "₹20",
+          "options": ["₹20", "₹15", "₹25", "₹10"]
+        },
+        {
+          "question": "Ten ₹2 coins make ___.",
+          "visual": "🪙",
+          "answer": "₹20",
+          "options": ["₹20", "₹10", "₹12", "₹50"]
+        },
+        {
+          "question": "An ice cream costs ₹25. A juice costs ₹15. Total cost?",
+          "visual": "🍦",
+          "answer": "₹40",
+          "options": ["₹40", "₹30", "₹50", "₹10"]
+        },
+        {
+          "question": "You have ₹100. You spend ₹75 on books. Money left?",
+          "visual": "📚",
+          "answer": "₹25",
+          "options": ["₹25", "₹35", "₹15", "₹75"]
+        },
+        {
+          "question": "You have ₹50. You buy a pen for ₹12. Money left?",
+          "visual": "🖊️",
+          "answer": "₹38",
+          "options": ["₹38", "₹42", "₹62", "₹28"]
+        },
+        {
+          "question": "A toy car costs ₹85. Which note can pay for it?",
+          "visual": "🚗",
+          "answer": "₹100 note",
+          "options": ["₹100 note", "₹50 note", "₹20 note", "₹10 note"]
+        },
+        {
+          "question": "Which is worth more: ₹50 or five ₹5 coins?",
+          "visual": "⚖️",
+          "answer": "₹50",
+          "options": ["₹50", "Five ₹5 coins", "Both equal", "₹25"]
+        },
+        {
+          "question": "₹10 + ₹10 + ₹5 + ₹2 = ?",
+          "visual": "🪙",
+          "answer": "₹27",
+          "options": ["₹27", "₹25", "₹22", "₹30"]
+        },
+        {
+          "question": "How many paise make 1 Rupee (₹1)?",
+          "visual": "🪙",
+          "answer": "100 paise",
+          "options": ["100 paise", "50 paise", "10 paise", "25 paise"]
+        },
+        {
+          "question": "You want to buy a ₹90 bat. You have ₹60. How much more needed?",
+          "visual": "🏏",
+          "answer": "₹30",
+          "options": ["₹30", "₹40", "₹20", "₹150"]
+        },
+        {
+          "question": "₹45 + ₹55 = ?",
+          "visual": "💯",
+          "answer": "₹100",
+          "options": ["₹100", "₹90", "₹95", "₹80"]
+        }
+      ]
+    },
+    {
+      "id": "math_data_handling",
+      "title": "Data Handling (Pictographs & Tables)",
+      "type": "scienceMcq",
+      "generators": ["pictograph"],
+      "questions": 10,
+      "items": [
+        {
+          "question": "Fruits in basket: 🍎🍎🍎🍎  🍌🍌  🍊🍊🍊. Which fruit is MOST?",
+          "visual": "🍎🍌🍊",
+          "answer": "Apple",
+          "options": ["Apple", "Banana", "Orange", "All equal"]
+        },
+        {
+          "question": "Fruits in basket: 🍎🍎🍎🍎  🍌🍌  🍊🍊🍊. Which fruit is LEAST?",
+          "visual": "🍎🍌🍊",
+          "answer": "Banana",
+          "options": ["Banana", "Apple", "Orange", "All equal"]
+        },
+        {
+          "question": "Fruits in basket: 🍎🍎🍎🍎  🍌🍌  🍊🍊🍊. Total fruits?",
+          "visual": "🍎🍌🍊",
+          "answer": "9",
+          "options": ["9", "7", "8", "10"]
+        },
+        {
+          "question": "Toys: 🚗🚗🚗  🧸🧸🧸🧸🧸  ⚽⚽. How many teddy bears?",
+          "visual": "🧸",
+          "answer": "5",
+          "options": ["5", "3", "2", "10"]
+        },
+        {
+          "question": "Toys: 🚗🚗🚗  🧸🧸🧸🧸🧸  ⚽⚽. How many more teddies than balls?",
+          "visual": "🧸⚽",
+          "answer": "3",
+          "options": ["3", "2", "5", "7"]
+        },
+        {
+          "question": "Pets in class: Dogs=8, Cats=5, Birds=3. Total pets?",
+          "visual": "🐾",
+          "answer": "16",
+          "options": ["16", "13", "15", "18"]
+        },
+        {
+          "question": "Pets in class: Dogs=8, Cats=5, Birds=3. How many more dogs than birds?",
+          "visual": "🐶🐦",
+          "answer": "5",
+          "options": ["5", "3", "8", "11"]
+        },
+        {
+          "question": "Favourite colours: Red=12, Blue=18, Green=10. Most liked colour?",
+          "visual": "🎨",
+          "answer": "Blue",
+          "options": ["Blue", "Red", "Green", "Yellow"]
+        },
+        {
+          "question": "Favourite colours: Red=12, Blue=18, Green=10. Total children?",
+          "visual": "🎨",
+          "answer": "40",
+          "options": ["40", "30", "28", "50"]
+        },
+        {
+          "question": "Books read: Rhea=15, Aarav=20, Diya=12. Who read the MOST?",
+          "visual": "📚",
+          "answer": "Aarav",
+          "options": ["Aarav", "Rhea", "Diya", "All equal"]
+        },
+        {
+          "question": "Books read: Rhea=15, Aarav=20, Diya=12. Total books read?",
+          "visual": "📚",
+          "answer": "47",
+          "options": ["47", "35", "37", "50"]
+        },
+        {
+          "question": "Flowers: 🌹=20, 🌻=15, 🌷=25. Which flower is LEAST?",
+          "visual": "🌸",
+          "answer": "Sunflower",
+          "options": ["Sunflower", "Rose", "Tulip", "All equal"]
+        },
+        {
+          "question": "Flowers: 🌹=20, 🌻=15, 🌷=25. Total flowers?",
+          "visual": "🌸",
+          "answer": "60",
+          "options": ["60", "50", "55", "40"]
+        },
+        {
+          "question": "Runs scored: Over 1=14, Over 2=22, Over 3=10. Total runs?",
+          "visual": "🏏",
+          "answer": "46",
+          "options": ["46", "36", "44", "56"]
+        },
+        {
+          "question": "Stars earned: Mon=10, Tue=15, Wed=25, Thu=50. Total stars?",
+          "visual": "⭐",
+          "answer": "100",
+          "options": ["100", "90", "80", "75"]
+        },
+        {
+          "question": "Vehicles seen: Cars=30, Buses=10, Bikes=40. Most seen vehicle?",
+          "visual": "🚗",
+          "answer": "Bikes",
+          "options": ["Bikes", "Cars", "Buses", "Trains"]
+        },
+        {
+          "question": "Vehicles seen: Cars=30, Buses=10, Bikes=40. How many Cars and Buses together?",
+          "visual": "🚌",
+          "answer": "40",
+          "options": ["40", "30", "50", "80"]
+        },
+        {
+          "question": "In \"MATHEMATICS\", which letter appears the MOST?",
+          "visual": "🔤",
+          "answer": "M / A / T (2 times each)",
+          "options": ["M / A / T (2 times each)", "H (3 times)", "E (3 times)", "C (2 times)"]
+        },
+        {
+          "question": "In \"APPLE\", how many times does the letter P appear?",
+          "visual": "🍎",
+          "answer": "2",
+          "options": ["2", "1", "3", "0"]
+        },
+        {
+          "question": "In \"BANANA\", how many times does the letter A appear?",
+          "visual": "🍌",
+          "answer": "3",
+          "options": ["3", "2", "1", "4"]
+        }
+      ]
+    },
+    {
+      "id": "math_skip_counting_100",
+      "title": "Skip Counting (2s, 5s, 10s up to 100)",
+      "type": "scienceMcq",
+      "generators": ["skipCount"],
+      "questions": 10,
+      "items": [
+        {
+          "question": "Skip count by 2s: 22, 24, 26, ___",
+          "visual": "🐸",
+          "answer": "28",
+          "options": ["28", "27", "30", "29"]
+        },
+        {
+          "question": "Skip count by 2s: 44, 46, 48, ___",
+          "visual": "🐸",
+          "answer": "50",
+          "options": ["50", "49", "52", "51"]
+        },
+        {
+          "question": "Skip count by 2s: 66, 68, 70, ___",
+          "visual": "🐸",
+          "answer": "72",
+          "options": ["72", "71", "74", "75"]
+        },
+        {
+          "question": "Skip count by 2s: 94, 96, 98, ___",
+          "visual": "🐸",
+          "answer": "100",
+          "options": ["100", "99", "97", "92"]
+        },
+        {
+          "question": "Skip count by 5s: 35, 40, 45, ___",
+          "visual": "🦘",
+          "answer": "50",
+          "options": ["50", "46", "55", "48"]
+        },
+        {
+          "question": "Skip count by 5s: 55, 60, 65, ___",
+          "visual": "🦘",
+          "answer": "70",
+          "options": ["70", "66", "75", "68"]
+        },
+        {
+          "question": "Skip count by 5s: 70, 75, 80, ___",
+          "visual": "🦘",
+          "answer": "85",
+          "options": ["85", "82", "90", "81"]
+        },
+        {
+          "question": "Skip count by 5s: 85, 90, 95, ___",
+          "visual": "🦘",
+          "answer": "100",
+          "options": ["100", "96", "99", "105"]
+        },
+        {
+          "question": "Skip count by 10s: 20, 30, 40, ___",
+          "visual": "🐰",
+          "answer": "50",
+          "options": ["50", "45", "60", "41"]
+        },
+        {
+          "question": "Skip count by 10s: 50, 60, 70, ___",
+          "visual": "🐰",
+          "answer": "80",
+          "options": ["80", "75", "90", "71"]
+        },
+        {
+          "question": "Skip count by 10s: 70, 80, 90, ___",
+          "visual": "🐰",
+          "answer": "100",
+          "options": ["100", "95", "99", "110"]
+        },
+        {
+          "question": "Skip count backward by 10s: 100, 90, 80, ___",
+          "visual": "🔙",
+          "answer": "70",
+          "options": ["70", "75", "60", "95"]
+        },
+        {
+          "question": "Skip count backward by 10s: 60, 50, 40, ___",
+          "visual": "🔙",
+          "answer": "30",
+          "options": ["30", "35", "20", "45"]
+        },
+        {
+          "question": "Skip count backward by 5s: 100, 95, 90, ___",
+          "visual": "🔙",
+          "answer": "85",
+          "options": ["85", "80", "88", "92"]
+        },
+        {
+          "question": "Skip count backward by 2s: 100, 98, 96, ___",
+          "visual": "🔙",
+          "answer": "94",
+          "options": ["94", "95", "92", "90"]
+        },
+        {
+          "question": "Which number is missing: 10, 20, ___, 40, 50?",
+          "visual": "🔢",
+          "answer": "30",
+          "options": ["30", "25", "35", "21"]
+        },
+        {
+          "question": "Which number is missing: 50, 55, ___, 65, 70?",
+          "visual": "🔢",
+          "answer": "60",
+          "options": ["60", "58", "62", "56"]
+        },
+        {
+          "question": "Which number is missing: 78, 80, ___, 84, 86?",
+          "visual": "🔢",
+          "answer": "82",
+          "options": ["82", "81", "83", "85"]
+        },
+        {
+          "question": "How many jumps of 10 make 100?",
+          "visual": "💯",
+          "answer": "10",
+          "options": ["10", "5", "20", "100"]
+        },
+        {
+          "question": "How many jumps of 5 make 50?",
+          "visual": "🦘",
+          "answer": "10",
+          "options": ["10", "5", "15", "20"]
+        }
+      ]
+    },
+    {
+      "id": "math_two_digit_ops",
+      "title": "2-Digit Add & Subtract (up to 100)",
+      "type": "scienceMcq",
+      "generators": ["add2digit", "sub2digit"],
+      "questions": 10,
+      "items": [
+        {
+          "question": "24 + 13 = ?",
+          "visual": "➕",
+          "answer": "37",
+          "options": ["37", "36", "38", "27"]
+        },
+        {
+          "question": "35 + 24 = ?",
+          "visual": "➕",
+          "answer": "59",
+          "options": ["59", "58", "69", "49"]
+        },
+        {
+          "question": "42 + 36 = ?",
+          "visual": "➕",
+          "answer": "78",
+          "options": ["78", "68", "88", "76"]
+        },
+        {
+          "question": "51 + 48 = ?",
+          "visual": "➕",
+          "answer": "99",
+          "options": ["99", "89", "98", "100"]
+        },
+        {
+          "question": "60 + 40 = ?",
+          "visual": "💯",
+          "answer": "100",
+          "options": ["100", "90", "80", "20"]
+        },
+        {
+          "question": "75 + 25 = ?",
+          "visual": "💯",
+          "answer": "100",
+          "options": ["100", "90", "95", "50"]
+        },
+        {
+          "question": "47 + 8 = ?",
+          "visual": "➕",
+          "answer": "55",
+          "options": ["55", "54", "56", "45"]
+        },
+        {
+          "question": "68 + 7 = ?",
+          "visual": "➕",
+          "answer": "75",
+          "options": ["75", "74", "76", "65"]
+        },
+        {
+          "question": "84 + 9 = ?",
+          "visual": "➕",
+          "answer": "93",
+          "options": ["93", "92", "94", "83"]
+        },
+        {
+          "question": "56 - 23 = ?",
+          "visual": "➖",
+          "answer": "33",
+          "options": ["33", "32", "43", "23"]
+        },
+        {
+          "question": "78 - 35 = ?",
+          "visual": "➖",
+          "answer": "43",
+          "options": ["43", "42", "53", "33"]
+        },
+        {
+          "question": "89 - 44 = ?",
+          "visual": "➖",
+          "answer": "45",
+          "options": ["45", "44", "55", "35"]
+        },
+        {
+          "question": "97 - 62 = ?",
+          "visual": "➖",
+          "answer": "35",
+          "options": ["35", "34", "45", "25"]
+        },
+        {
+          "question": "100 - 30 = ?",
+          "visual": "💯",
+          "answer": "70",
+          "options": ["70", "60", "80", "30"]
+        },
+        {
+          "question": "100 - 45 = ?",
+          "visual": "💯",
+          "answer": "55",
+          "options": ["55", "45", "65", "50"]
+        },
+        {
+          "question": "90 - 25 = ?",
+          "visual": "➖",
+          "answer": "65",
+          "options": ["65", "75", "55", "70"]
+        },
+        {
+          "question": "64 - 9 = ?",
+          "visual": "➖",
+          "answer": "55",
+          "options": ["55", "54", "56", "65"]
+        },
+        {
+          "question": "82 - 7 = ?",
+          "visual": "➖",
+          "answer": "75",
+          "options": ["75", "74", "76", "85"]
+        },
+        {
+          "question": "49 + 30 = ?",
+          "visual": "➕",
+          "answer": "79",
+          "options": ["79", "69", "89", "19"]
+        },
+        {
+          "question": "83 - 50 = ?",
+          "visual": "➖",
+          "answer": "33",
+          "options": ["33", "23", "43", "53"]
         }
       ]
     }

@@ -591,6 +591,318 @@
           "options": ["Strong", "Sleepy", "Slow", "Sticky"]
         }
       ]
+    },
+    {
+      "id": "gk_world_nature",
+      "title": "Earth, Planets & Nature",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "How many planets are in our Solar System?",
+          "visual": "🪐",
+          "answer": "8",
+          "options": ["8", "5", "10", "12"]
+        },
+        {
+          "question": "Which planet do we live on?",
+          "visual": "🌍",
+          "answer": "Earth",
+          "options": ["Earth", "Mars", "Venus", "Jupiter"]
+        },
+        {
+          "question": "Which planet is called the Red Planet?",
+          "visual": "🔴",
+          "answer": "Mars",
+          "options": ["Mars", "Earth", "Saturn", "Neptune"]
+        },
+        {
+          "question": "Which planet has big beautiful rings around it?",
+          "visual": "🪐",
+          "answer": "Saturn",
+          "options": ["Saturn", "Earth", "Mercury", "Mars"]
+        },
+        {
+          "question": "Which is the biggest planet in our Solar System?",
+          "visual": "🪐",
+          "answer": "Jupiter",
+          "options": ["Jupiter", "Earth", "Mercury", "Mars"]
+        },
+        {
+          "question": "What is at the centre of our Solar System?",
+          "visual": "☀️",
+          "answer": "The Sun",
+          "options": ["The Sun", "The Moon", "Earth", "Mars"]
+        },
+        {
+          "question": "Which is the largest ocean on Earth?",
+          "visual": "🌊",
+          "answer": "Pacific Ocean",
+          "options": ["Pacific Ocean", "Indian Ocean", "Arctic Ocean", "Atlantic Ocean"]
+        },
+        {
+          "question": "Which ocean is named after India?",
+          "visual": "🇮🇳",
+          "answer": "Indian Ocean",
+          "options": ["Indian Ocean", "Pacific Ocean", "Atlantic Ocean", "Arctic Ocean"]
+        },
+        {
+          "question": "What is a very tall land form with a peak called?",
+          "visual": "⛰️",
+          "answer": "Mountain",
+          "options": ["Mountain", "Valley", "River", "Island"]
+        },
+        {
+          "question": "What is a piece of land surrounded by water on all sides?",
+          "visual": "🏝️",
+          "answer": "Island",
+          "options": ["Island", "Desert", "Mountain", "Forest"]
+        },
+        {
+          "question": "Which is the largest hot desert in India?",
+          "visual": "🐪",
+          "answer": "Thar Desert",
+          "options": ["Thar Desert", "Himalayas", "Ganga", "Deccan"]
+        },
+        {
+          "question": "Which is the tallest mountain range in India?",
+          "visual": "🏔️",
+          "answer": "The Himalayas",
+          "options": ["The Himalayas", "Nilgiris", "Vindhyas", "Aravallis"]
+        },
+        {
+          "question": "What gives us oxygen to breathe?",
+          "visual": "🌳",
+          "answer": "Trees & Plants",
+          "options": ["Trees & Plants", "Plastic", "Cars", "Bricks"]
+        },
+        {
+          "question": "Which is the fastest land animal?",
+          "visual": "🐆",
+          "answer": "Cheetah",
+          "options": ["Cheetah", "Elephant", "Turtle", "Cow"]
+        },
+        {
+          "question": "Which is the largest animal on land?",
+          "visual": "🐘",
+          "answer": "Elephant",
+          "options": ["Elephant", "Lion", "Giraffe", "Horse"]
+        }
+      ]
+    },
+    {
+      "id": "gk_sports_games",
+      "title": "Indoor & Outdoor Games",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "Which game is played inside a room on a board with black and white squares?",
+          "visual": "♟️",
+          "answer": "Chess",
+          "options": ["Chess", "Cricket", "Football", "Hockey"]
+        },
+        {
+          "question": "Which is an INDOOR board game with dice and 4 colours?",
+          "visual": "🎲",
+          "answer": "Ludo",
+          "options": ["Ludo", "Football", "Tennis", "Cycling"]
+        },
+        {
+          "question": "Which game uses a wooden board and striker with coins?",
+          "visual": "🎯",
+          "answer": "Carrom",
+          "options": ["Carrom", "Badminton", "Swimming", "Basketball"]
+        },
+        {
+          "question": "Which game is played with a bat and ball on a big field?",
+          "visual": "🏏",
+          "answer": "Cricket",
+          "options": ["Cricket", "Chess", "Ludo", "Carrom"]
+        },
+        {
+          "question": "Which game do players kick a ball into a goal net?",
+          "visual": "⚽",
+          "answer": "Football",
+          "options": ["Football", "Chess", "Cricket", "Table tennis"]
+        },
+        {
+          "question": "Which game uses a shuttlecock and rackets?",
+          "visual": "🏸",
+          "answer": "Badminton",
+          "options": ["Badminton", "Football", "Ludo", "Hockey"]
+        },
+        {
+          "question": "Which game is played with a stick and ball on grass or turf?",
+          "visual": "🏑",
+          "answer": "Hockey",
+          "options": ["Hockey", "Chess", "Carrom", "Boxing"]
+        },
+        {
+          "question": "How many players are in a cricket team on the field?",
+          "visual": "🏏",
+          "answer": "11",
+          "options": ["11", "5", "2", "20"]
+        },
+        {
+          "question": "Playing outdoor games keeps us ___.",
+          "visual": "🏃",
+          "answer": "Healthy and active",
+          "options": ["Healthy and active", "Sleepy", "Sick", "Lazy"]
+        },
+        {
+          "question": "Which game has snakes and ladders on a board?",
+          "visual": "🪜",
+          "answer": "Snakes & Ladders",
+          "options": ["Snakes & Ladders", "Football", "Cricket", "Swimming"]
+        },
+        {
+          "question": "Which game is played in water?",
+          "visual": "🏊",
+          "answer": "Swimming",
+          "options": ["Swimming", "Chess", "Cycling", "Badminton"]
+        },
+        {
+          "question": "Who teaches us games and exercises in school?",
+          "visual": "🏅",
+          "answer": "Sports / PT teacher",
+          "options": ["Sports / PT teacher", "Postman", "Cobbler", "Tailor"]
+        },
+        {
+          "question": "Before and after playing games, we should drink plenty of ___.",
+          "visual": "💧",
+          "answer": "Water",
+          "options": ["Water", "Ink", "Oil", "Soup only"]
+        },
+        {
+          "question": "Which Indian cricketer is known as the Master Blaster?",
+          "visual": "🏏",
+          "answer": "Sachin Tendulkar",
+          "options": ["Sachin Tendulkar", "Virat Kohli", "MS Dhoni", "Rohit Sharma"]
+        },
+        {
+          "question": "Playing together teaches us ___ spirit.",
+          "visual": "🤝",
+          "answer": "Team",
+          "options": ["Team", "Angry", "Selfish", "Sad"]
+        }
+      ]
+    },
+    {
+      "id": "gk_animal_babies_sounds",
+      "title": "Baby Animals & Sounds",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "A baby dog is called a ___.",
+          "visual": "🐶",
+          "answer": "Puppy",
+          "options": ["Puppy", "Kitten", "Calf", "Cub"]
+        },
+        {
+          "question": "A baby cat is called a ___.",
+          "visual": "🐱",
+          "answer": "Kitten",
+          "options": ["Kitten", "Puppy", "Foal", "Lamb"]
+        },
+        {
+          "question": "A baby cow is called a ___.",
+          "visual": "🐮",
+          "answer": "Calf",
+          "options": ["Calf", "Cub", "Chick", "Duckling"]
+        },
+        {
+          "question": "A baby lion is called a ___.",
+          "visual": "🦁",
+          "answer": "Cub",
+          "options": ["Cub", "Kitten", "Calf", "Foal"]
+        },
+        {
+          "question": "A baby hen is called a ___.",
+          "visual": "🐥",
+          "answer": "Chick",
+          "options": ["Chick", "Duckling", "Puppy", "Lamb"]
+        },
+        {
+          "question": "A baby duck is called a ___.",
+          "visual": "🦆",
+          "answer": "Duckling",
+          "options": ["Duckling", "Chick", "Calf", "Cub"]
+        },
+        {
+          "question": "A baby horse is called a ___.",
+          "visual": "🐴",
+          "answer": "Foal",
+          "options": ["Foal", "Puppy", "Lamb", "Kid"]
+        },
+        {
+          "question": "A baby sheep is called a ___.",
+          "visual": "🐑",
+          "answer": "Lamb",
+          "options": ["Lamb", "Cub", "Calf", "Kitten"]
+        },
+        {
+          "question": "A baby goat is called a ___.",
+          "visual": "🐐",
+          "answer": "Kid",
+          "options": ["Kid", "Lamb", "Foal", "Puppy"]
+        },
+        {
+          "question": "A baby frog is called a ___.",
+          "visual": "🐸",
+          "answer": "Tadpole",
+          "options": ["Tadpole", "Chick", "Cub", "Calf"]
+        },
+        {
+          "question": "What sound does a dog make?",
+          "visual": "🐶",
+          "answer": "Bark",
+          "options": ["Bark", "Meow", "Moo", "Roar"]
+        },
+        {
+          "question": "What sound does a cat make?",
+          "visual": "🐱",
+          "answer": "Meow",
+          "options": ["Meow", "Bark", "Neigh", "Trumpet"]
+        },
+        {
+          "question": "What sound does a cow make?",
+          "visual": "🐮",
+          "answer": "Moo",
+          "options": ["Moo", "Roar", "Quack", "Chirp"]
+        },
+        {
+          "question": "What sound does a lion make?",
+          "visual": "🦁",
+          "answer": "Roar",
+          "options": ["Roar", "Meow", "Moo", "Bleat"]
+        },
+        {
+          "question": "What sound does a duck make?",
+          "visual": "🦆",
+          "answer": "Quack",
+          "options": ["Quack", "Bark", "Roar", "Neigh"]
+        },
+        {
+          "question": "What sound does a horse make?",
+          "visual": "🐴",
+          "answer": "Neigh",
+          "options": ["Neigh", "Moo", "Quack", "Meow"]
+        },
+        {
+          "question": "What sound does an elephant make?",
+          "visual": "🐘",
+          "answer": "Trumpet",
+          "options": ["Trumpet", "Bark", "Chirp", "Meow"]
+        },
+        {
+          "question": "What sound does a bird make?",
+          "visual": "🐦",
+          "answer": "Chirp",
+          "options": ["Chirp", "Roar", "Moo", "Bark"]
+        }
+      ]
     }
   ]
 }

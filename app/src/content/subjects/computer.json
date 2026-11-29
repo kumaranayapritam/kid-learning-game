@@ -395,6 +395,202 @@
           "options": ["Pad", "Pan", "Pot", "Pin"]
         }
       ]
+    },
+    {
+      "id": "comp_lab_rules",
+      "title": "Computer Lab Rules & Care",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "We should enter the computer lab in a ___.",
+          "visual": "🚶",
+          "answer": "Queue / Line",
+          "options": ["Queue / Line", "Race", "Jump", "Run"]
+        },
+        {
+          "question": "We should keep our hands ___ before touching a computer.",
+          "visual": "🧼",
+          "answer": "Clean & dry",
+          "options": ["Clean & dry", "Wet", "Muddy", "Sticky"]
+        },
+        {
+          "question": "Should we eat or drink near a computer?",
+          "visual": "🥤",
+          "answer": "No, never",
+          "options": ["No, never", "Yes, always", "Only juice", "Only chips"]
+        },
+        {
+          "question": "We should cover the computer after use to keep out ___.",
+          "visual": "🛡️",
+          "answer": "Dust",
+          "options": ["Dust", "Light", "Music", "Words"]
+        },
+        {
+          "question": "We should press keyboard keys ___.",
+          "visual": "⌨️",
+          "answer": "Gently",
+          "options": ["Gently", "With a hammer", "Very hard", "With feet"]
+        },
+        {
+          "question": "We should NOT touch ___ when the computer is ON.",
+          "visual": "🔌",
+          "answer": "Wires & plugs",
+          "options": ["Wires & plugs", "Mouse", "Keyboard", "Space bar"]
+        },
+        {
+          "question": "How should we keep the volume in the computer lab?",
+          "visual": "🔊",
+          "answer": "Low & soft",
+          "options": ["Low & soft", "Very loud", "Broken", "Screaming"]
+        },
+        {
+          "question": "Before leaving, we should ___ the computer properly.",
+          "visual": "⏻",
+          "answer": "Shut down",
+          "options": ["Shut down", "Unplug directly", "Hit it", "Splash water"]
+        },
+        {
+          "question": "We should sit at a safe ___ from the monitor.",
+          "visual": "👀",
+          "answer": "Distance",
+          "options": ["Distance", "1 inch", "Lying down", "Standing on chair"]
+        },
+        {
+          "question": "Should we run inside the computer lab?",
+          "visual": "🚫",
+          "answer": "No, walk quietly",
+          "options": ["No, walk quietly", "Yes, run fast", "Jump on chairs", "Throw balls"]
+        },
+        {
+          "question": "To clean a monitor screen, use a ___ cloth.",
+          "visual": "🧽",
+          "answer": "Soft dry",
+          "options": ["Soft dry", "Wet soapy", "Rough stone", "Brush"]
+        },
+        {
+          "question": "Always ask your ___ before using a new computer.",
+          "visual": "👩‍🏫",
+          "answer": "Teacher or parent",
+          "options": ["Teacher or parent", "Stranger", "Dog", "Toy"]
+        },
+        {
+          "question": "We must remove our ___ before entering some school labs.",
+          "visual": "👟",
+          "answer": "Shoes",
+          "options": ["Shoes", "Shirts", "Glasses", "Uniform"]
+        },
+        {
+          "question": "Sharing computers politely with classmates is a ___ habit.",
+          "visual": "🤝",
+          "answer": "Good",
+          "options": ["Good", "Bad", "Rude", "Wrong"]
+        },
+        {
+          "question": "Do not pull the mouse ___ or bend wires.",
+          "visual": "🖱️",
+          "answer": "Cable / Wire",
+          "options": ["Cable / Wire", "Pad", "Button", "Pointer"]
+        }
+      ]
+    },
+    {
+      "id": "comp_places",
+      "title": "Places Where Computers Are Used",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "In schools, computers help teachers keep ___ and teach.",
+          "visual": "🏫",
+          "answer": "Marks & lessons",
+          "options": ["Marks & lessons", "Vegetables", "Clothes", "Shoes"]
+        },
+        {
+          "question": "At home, we use a computer to study and play ___.",
+          "visual": "🏠",
+          "answer": "Games",
+          "options": ["Games", "Cricket outside", "Swimming", "Cooking"]
+        },
+        {
+          "question": "In banks, computers are used to keep track of ___.",
+          "visual": "🏦",
+          "answer": "Money",
+          "options": ["Money", "Toys", "Trees", "Animals"]
+        },
+        {
+          "question": "In hospitals, doctors use computers to check ___.",
+          "visual": "🏥",
+          "answer": "Patients & reports",
+          "options": ["Patients & reports", "Tickets", "Cartoons", "Groceries"]
+        },
+        {
+          "question": "At railway stations and airports, computers help book ___.",
+          "visual": "✈️",
+          "answer": "Tickets",
+          "options": ["Tickets", "Books", "Pizzas", "Toys"]
+        },
+        {
+          "question": "In shops and malls, computers print ___.",
+          "visual": "🧾",
+          "answer": "Bills",
+          "options": ["Bills", "Letters", "Maps", "Posters only"]
+        },
+        {
+          "question": "In offices, people use computers to type ___ and emails.",
+          "visual": "💼",
+          "answer": "Documents",
+          "options": ["Documents", "Food", "Clothes", "Plants"]
+        },
+        {
+          "question": "In libraries, computers help find ___.",
+          "visual": "📚",
+          "answer": "Books",
+          "options": ["Books", "Fruits", "Shoes", "Cars"]
+        },
+        {
+          "question": "A small computer you can carry in a bag is a ___.",
+          "visual": "💻",
+          "answer": "Laptop",
+          "options": ["Laptop", "Desktop", "Printer", "Scanner"]
+        },
+        {
+          "question": "A computer you hold in your hand and tap with fingers is a ___.",
+          "visual": "📱",
+          "answer": "Tablet / Smartphone",
+          "options": ["Tablet / Smartphone", "Monitor", "CPU", "Printer"]
+        },
+        {
+          "question": "Which machine gives us cash from a bank card?",
+          "visual": "🏧",
+          "answer": "ATM",
+          "options": ["ATM", "Printer", "TV", "Fan"]
+        },
+        {
+          "question": "Who uses a computer to design houses and cars?",
+          "visual": "🏗️",
+          "answer": "Engineers",
+          "options": ["Engineers", "Farmers", "Bakers", "Swimmers"]
+        },
+        {
+          "question": "Computers make our work fast and ___.",
+          "visual": "⚡",
+          "answer": "Easy",
+          "options": ["Easy", "Slow", "Hard", "Messy"]
+        },
+        {
+          "question": "Can a computer feel tired or hungry?",
+          "visual": "🤖",
+          "answer": "No",
+          "options": ["No", "Yes", "Sometimes", "Always"]
+        },
+        {
+          "question": "A computer works on instructions given by ___.",
+          "visual": "🧑‍💻",
+          "answer": "Humans",
+          "options": ["Humans", "Birds", "Trees", "Clouds"]
+        }
+      ]
     }
   ]
 }

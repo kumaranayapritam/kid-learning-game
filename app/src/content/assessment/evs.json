@@ -1518,6 +1518,420 @@
           "correct": false
         }
       ]
+    },
+    {
+      "id": 67,
+      "question": "We wear light cotton clothes in ___.",
+      "options": [
+        {
+          "text": "Winter",
+          "correct": false
+        },
+        {
+          "text": "Rainy season",
+          "correct": false
+        },
+        {
+          "text": "Snow",
+          "correct": false
+        },
+        {
+          "text": "Summer",
+          "correct": true
+        }
+      ],
+      "topic": "Clothes We Wear"
+    },
+    {
+      "id": 68,
+      "question": "We get wool from ___.",
+      "options": [
+        {
+          "text": "Sheep",
+          "correct": true
+        },
+        {
+          "text": "Cow",
+          "correct": false
+        },
+        {
+          "text": "Hen",
+          "correct": false
+        },
+        {
+          "text": "Cotton plant",
+          "correct": false
+        }
+      ],
+      "topic": "Clothes We Wear"
+    },
+    {
+      "id": 69,
+      "question": "What keeps us dry in the rain?",
+      "options": [
+        {
+          "text": "Sweater",
+          "correct": false
+        },
+        {
+          "text": "Raincoat",
+          "correct": true
+        },
+        {
+          "text": "Woollen cap",
+          "correct": false
+        },
+        {
+          "text": "Socks",
+          "correct": false
+        }
+      ],
+      "topic": "Clothes We Wear"
+    },
+    {
+      "id": 70,
+      "question": "A house made of ice blocks is called an ___.",
+      "options": [
+        {
+          "text": "Tent",
+          "correct": false
+        },
+        {
+          "text": "Hut",
+          "correct": false
+        },
+        {
+          "text": "Igloo",
+          "correct": true
+        },
+        {
+          "text": "Bungalow",
+          "correct": false
+        }
+      ],
+      "topic": "Houses & Shelter"
+    },
+    {
+      "id": 71,
+      "question": "Where do we cook food in a house?",
+      "options": [
+        {
+          "text": "Bedroom",
+          "correct": false
+        },
+        {
+          "text": "Bathroom",
+          "correct": false
+        },
+        {
+          "text": "Garage",
+          "correct": false
+        },
+        {
+          "text": "Kitchen",
+          "correct": true
+        }
+      ],
+      "topic": "Houses & Shelter"
+    },
+    {
+      "id": 72,
+      "question": "A house made of mud and straw is a ___ house.",
+      "options": [
+        {
+          "text": "Kutcha",
+          "correct": true
+        },
+        {
+          "text": "Pucca",
+          "correct": false
+        },
+        {
+          "text": "Igloo",
+          "correct": false
+        },
+        {
+          "text": "Flat",
+          "correct": false
+        }
+      ],
+      "topic": "Houses & Shelter"
+    },
+    {
+      "id": 73,
+      "question": "Where do we go to buy stamps and post letters?",
+      "options": [
+        {
+          "text": "Hospital",
+          "correct": false
+        },
+        {
+          "text": "Post office",
+          "correct": true
+        },
+        {
+          "text": "Bank",
+          "correct": false
+        },
+        {
+          "text": "Park",
+          "correct": false
+        }
+      ],
+      "topic": "My Neighbourhood"
+    },
+    {
+      "id": 74,
+      "question": "Who puts out fires?",
+      "options": [
+        {
+          "text": "Doctor",
+          "correct": false
+        },
+        {
+          "text": "Postman",
+          "correct": false
+        },
+        {
+          "text": "Firefighter",
+          "correct": true
+        },
+        {
+          "text": "Tailor",
+          "correct": false
+        }
+      ],
+      "topic": "My Neighbourhood"
+    },
+    {
+      "id": 75,
+      "question": "Where do people keep money safe?",
+      "options": [
+        {
+          "text": "Park",
+          "correct": false
+        },
+        {
+          "text": "School",
+          "correct": false
+        },
+        {
+          "text": "Market",
+          "correct": false
+        },
+        {
+          "text": "Bank",
+          "correct": true
+        }
+      ],
+      "topic": "My Neighbourhood"
+    },
+    {
+      "id": 76,
+      "question": "Which vehicle runs on rails?",
+      "options": [
+        {
+          "text": "Train",
+          "correct": true
+        },
+        {
+          "text": "Bus",
+          "correct": false
+        },
+        {
+          "text": "Ship",
+          "correct": false
+        },
+        {
+          "text": "Aeroplane",
+          "correct": false
+        }
+      ],
+      "topic": "Transport"
+    },
+    {
+      "id": 77,
+      "question": "What does the RED traffic light tell us?",
+      "options": [
+        {
+          "text": "Go",
+          "correct": false
+        },
+        {
+          "text": "Stop",
+          "correct": true
+        },
+        {
+          "text": "Wait",
+          "correct": false
+        },
+        {
+          "text": "Run",
+          "correct": false
+        }
+      ],
+      "topic": "Transport"
+    },
+    {
+      "id": 78,
+      "question": "Which is an AIR transport?",
+      "options": [
+        {
+          "text": "Car",
+          "correct": false
+        },
+        {
+          "text": "Boat",
+          "correct": false
+        },
+        {
+          "text": "Helicopter",
+          "correct": true
+        },
+        {
+          "text": "Train",
+          "correct": false
+        }
+      ],
+      "topic": "Transport"
+    },
+    {
+      "id": 79,
+      "question": "The Sun rises in the ___.",
+      "options": [
+        {
+          "text": "West",
+          "correct": false
+        },
+        {
+          "text": "North",
+          "correct": false
+        },
+        {
+          "text": "South",
+          "correct": false
+        },
+        {
+          "text": "East",
+          "correct": true
+        }
+      ],
+      "topic": "Earth & Sky"
+    },
+    {
+      "id": 80,
+      "question": "How many colours are in a rainbow?",
+      "options": [
+        {
+          "text": "7",
+          "correct": true
+        },
+        {
+          "text": "5",
+          "correct": false
+        },
+        {
+          "text": "3",
+          "correct": false
+        },
+        {
+          "text": "10",
+          "correct": false
+        }
+      ],
+      "topic": "Earth & Sky"
+    },
+    {
+      "id": 81,
+      "question": "We live on planet ___.",
+      "options": [
+        {
+          "text": "Mars",
+          "correct": false
+        },
+        {
+          "text": "Earth",
+          "correct": true
+        },
+        {
+          "text": "Moon",
+          "correct": false
+        },
+        {
+          "text": "Sun",
+          "correct": false
+        }
+      ],
+      "topic": "Earth & Sky"
+    },
+    {
+      "id": 82,
+      "question": "Which of these is a LIVING thing?",
+      "options": [
+        {
+          "text": "Chair",
+          "correct": false
+        },
+        {
+          "text": "Stone",
+          "correct": false
+        },
+        {
+          "text": "Plant",
+          "correct": true
+        },
+        {
+          "text": "Pencil",
+          "correct": false
+        }
+      ],
+      "topic": "Living & Non-Living"
+    },
+    {
+      "id": 83,
+      "question": "Which part of a plant grows under the soil?",
+      "options": [
+        {
+          "text": "Leaves",
+          "correct": false
+        },
+        {
+          "text": "Flowers",
+          "correct": false
+        },
+        {
+          "text": "Fruits",
+          "correct": false
+        },
+        {
+          "text": "Roots",
+          "correct": true
+        }
+      ],
+      "topic": "Plants"
+    },
+    {
+      "id": 84,
+      "question": "Which sense organ helps us smell flowers?",
+      "options": [
+        {
+          "text": "Nose",
+          "correct": true
+        },
+        {
+          "text": "Eyes",
+          "correct": false
+        },
+        {
+          "text": "Ears",
+          "correct": false
+        },
+        {
+          "text": "Tongue",
+          "correct": false
+        }
+      ],
+      "topic": "Sense Organs"
     }
   ]
 }

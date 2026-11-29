@@ -66,9 +66,9 @@ function numberChoices(rng: Rng, answer: number, count = 4): WsChoice[] {
   ]);
 }
 
-/** '+1' and '+0' strategy sums, e.g. 7 + 1 = □ (answer is the number after). */
+/** '+1' and '+0' strategy sums up to 100, e.g. 47 + 1 = □ (the number after). */
 function makePlusRound(rng: Rng): WsRound {
-  const a = randomInt(rng, 1, 18);
+  const a = randomInt(rng, 1, 99);
   const b = rng() < 0.7 ? 1 : 0;
   const answer = a + b;
   const equation = el('div', 'ws-eq');
@@ -81,9 +81,9 @@ function makePlusRound(rng: Rng): WsRound {
   const slot = answerBox();
   equation.appendChild(slot.box);
   return {
-    chapter: 'Addition up to 20',
+    chapter: 'Addition up to 100',
     instruction: 'Solve mentally. Tap the number for the box.',
-    sideLabel: 'ADDITION UP TO 20',
+    sideLabel: 'ADDITION UP TO 100',
     build(body) {
       body.appendChild(equation);
       return (ok) => slot.fill(String(answer), ok);
@@ -94,9 +94,9 @@ function makePlusRound(rng: Rng): WsRound {
   };
 }
 
-/** '−1', '−0' and n−n strategy sums, e.g. 8 − 1 = □. */
+/** '−1', '−0' and n−n strategy sums up to 100, e.g. 58 − 1 = □. */
 function makeMinusRound(rng: Rng): WsRound {
-  const a = randomInt(rng, 2, 19);
+  const a = randomInt(rng, 2, 100);
   const kind = randomInt(rng, 0, 2);
   const b = kind === 0 ? 1 : kind === 1 ? 0 : a;
   const answer = a - b;
@@ -110,9 +110,9 @@ function makeMinusRound(rng: Rng): WsRound {
   const slot = answerBox();
   equation.appendChild(slot.box);
   return {
-    chapter: 'Subtraction within 20',
+    chapter: 'Subtraction within 100',
     instruction: 'Solve mentally. Tap the number for the box.',
-    sideLabel: 'SUBTRACTION WITHIN 20',
+    sideLabel: 'SUBTRACTION WITHIN 100',
     build(body) {
       body.appendChild(equation);
       return (ok) => slot.fill(String(answer), ok);
@@ -123,10 +123,10 @@ function makeMinusRound(rng: Rng): WsRound {
   };
 }
 
-/** Before / after / between strip of three boxes with one left empty. */
+/** Before / after / between strip of three boxes up to 100. */
 function makeBeforeAfterRound(rng: Rng): WsRound {
   const mode = pickRandom(rng, ['before', 'after', 'between'] as const);
-  const n = randomInt(rng, 2, 47);
+  const n = randomInt(rng, 2, 97);
   const trio = [n, n + 1, n + 2];
   const missing = mode === 'before' ? 0 : mode === 'after' ? 2 : 1;
   const answer = n + missing;
@@ -145,9 +145,9 @@ function makeBeforeAfterRound(rng: Rng): WsRound {
   });
 
   return {
-    chapter: 'Numbers up to 50: Before, After and Between',
+    chapter: 'Numbers up to 100: Before, After and Between',
     instruction: `Tap the number that comes ${mode}.`,
-    sideLabel: 'NUMBERS UP TO 50',
+    sideLabel: 'NUMBERS UP TO 100',
     build(body) {
       body.appendChild(strip);
       return (ok) => slot.fill(String(answer), ok);
@@ -158,19 +158,26 @@ function makeBeforeAfterRound(rng: Rng): WsRound {
   };
 }
 
-/** Hen-and-eggs counting with a Tens | Ones table, numbers 11–19. */
+/** Hen-and-eggs counting with a Tens | Ones table, numbers 10–99. */
 function makeTensOnesRound(rng: Rng): WsRound {
-  const ones = randomInt(rng, 1, 9);
-  const answer = 10 + ones;
+  const tens = randomInt(rng, 1, 9);
+  const ones = randomInt(rng, tens === 1 ? 1 : 0, 9);
+  const answer = tens * 10 + ones;
 
-  const scene = el('div', 'ws-eggs');
+  // Each tray holds 10 eggs; shrink the eggs when many trays are shown so
+  // up to 99 still fits a phone screen.
+  const scene = el('div', tens > 3 ? 'ws-eggs ws-eggs--many' : 'ws-eggs');
   scene.appendChild(el('span', 'ws-hen', '🐔'));
-  const group = el('span', 'ws-egg-group');
-  for (let i = 0; i < 10; i++) group.appendChild(el('span', 'ws-egg', '🥚'));
-  scene.appendChild(group);
-  const loose = el('span', 'ws-egg-loose');
-  for (let i = 0; i < ones; i++) loose.appendChild(el('span', 'ws-egg', '🥚'));
-  scene.appendChild(loose);
+  for (let t = 0; t < tens; t++) {
+    const group = el('span', 'ws-egg-group');
+    for (let i = 0; i < 10; i++) group.appendChild(el('span', 'ws-egg', '🥚'));
+    scene.appendChild(group);
+  }
+  if (ones > 0) {
+    const loose = el('span', 'ws-egg-loose');
+    for (let i = 0; i < ones; i++) loose.appendChild(el('span', 'ws-egg', '🥚'));
+    scene.appendChild(loose);
+  }
 
   const table = el('div', 'ws-to');
   table.append(el('span', 'ws-to-head', 'Tens'), el('span', 'ws-to-head', 'Ones'));
@@ -181,13 +188,13 @@ function makeTensOnesRound(rng: Rng): WsRound {
   table.append(tensCell.box, onesCell.box);
 
   return {
-    chapter: 'Building Numbers up to 20',
-    instruction: 'Count the eggs. Tap how many in all.',
-    sideLabel: 'NUMBERS UP TO 50',
+    chapter: 'Building Numbers up to 100',
+    instruction: 'Each tray has 10 eggs. Count the trays and the loose eggs. Tap how many in all.',
+    sideLabel: 'NUMBERS UP TO 100',
     build(body) {
       body.append(scene, table);
       return (ok) => {
-        tensCell.fill('1', ok);
+        tensCell.fill(String(tens), ok);
         onesCell.fill(String(ones), ok);
       };
     },
@@ -197,10 +204,10 @@ function makeTensOnesRound(rng: Rng): WsRound {
   };
 }
 
-/** Compare three fruits: tap the biggest or the smallest number. */
+/** Compare three fruits up to 100: tap the biggest or the smallest number. */
 function makeCompareRound(rng: Rng): WsRound {
   const values = new Set<number>();
-  while (values.size < 3) values.add(randomInt(rng, 10, 50));
+  while (values.size < 3) values.add(randomInt(rng, 10, 100));
   const nums = shuffle(rng, [...values]);
   const biggest = rng() < 0.5;
   const answer = biggest ? Math.max(...nums) : Math.min(...nums);
@@ -213,9 +220,9 @@ function makeCompareRound(rng: Rng): WsRound {
   }
 
   return {
-    chapter: 'Comparing Numbers up to 50',
+    chapter: 'Comparing Numbers up to 100',
     instruction: `Tap the ${biggest ? 'biggest' : 'smallest'} number.`,
-    sideLabel: 'NUMBERS UP TO 50',
+    sideLabel: 'NUMBERS UP TO 100',
     build(body) {
       body.appendChild(row);
       return () => {};
@@ -226,10 +233,10 @@ function makeCompareRound(rng: Rng): WsRound {
   };
 }
 
-/** Column addition of a 2-digit number and full tens, no carrying. */
+/** Column addition of a 2-digit number and full tens up to 100. */
 function makeAddTensRound(rng: Rng): WsRound {
-  const a = randomInt(rng, 11, 59);
-  const b = randomInt(rng, 1, Math.floor((99 - a) / 10)) * 10;
+  const a = randomInt(rng, 11, 89);
+  const b = randomInt(rng, 1, Math.floor((100 - a) / 10)) * 10;
   const answer = a + b;
 
   const column = el('div', 'ws-col');
@@ -246,7 +253,7 @@ function makeAddTensRound(rng: Rng): WsRound {
   column.appendChild(slot.box);
 
   return {
-    chapter: 'Adding 2-Digit Numbers',
+    chapter: 'Adding 2-Digit Numbers (up to 100)',
     instruction: 'Add. Tap the answer.',
     sideLabel: 'ADDING GREATER NUMBERS',
     build(body) {
@@ -259,6 +266,39 @@ function makeAddTensRound(rng: Rng): WsRound {
   };
 }
 
+/** Column subtraction of full tens from a 2-digit number (up to 100). */
+function makeSubTensRound(rng: Rng): WsRound {
+  const a = randomInt(rng, 25, 99);
+  const b = randomInt(rng, 1, Math.floor(a / 10) - 1) * 10;
+  const answer = a - b;
+
+  const column = el('div', 'ws-col');
+  column.append(
+    el('span', 'ws-col-op', ''),
+    el('span', 'ws-col-num', String(a)),
+    el('span', 'ws-col-op', '−'),
+    el('span', 'ws-col-num', String(b)),
+  );
+  const rule = el('span', 'ws-col-rule');
+  column.appendChild(rule);
+  const slot = answerBox();
+  slot.box.classList.add('ws-col-answer');
+  column.appendChild(slot.box);
+
+  return {
+    chapter: 'Subtracting 2-Digit Numbers (up to 100)',
+    instruction: 'Subtract. Tap the answer.',
+    sideLabel: 'SUBTRACTING GREATER NUMBERS',
+    build(body) {
+      body.appendChild(column);
+      return (ok) => slot.fill(String(answer), ok);
+    },
+    choices: numberChoices(rng, answer),
+    answerLabel: String(answer),
+    speak: `${a} minus ${b} equals?`,
+  };
+}
+
 const ROUND_MAKERS = [
   makePlusRound,
   makeTensOnesRound,
@@ -266,6 +306,7 @@ const ROUND_MAKERS = [
   makeMinusRound,
   makeCompareRound,
   makeAddTensRound,
+  makeSubTensRound,
 ];
 
 /**

@@ -3,22 +3,22 @@
   "questions": [
     {
       "id": 1,
-      "question": "Computer का हिंदी नाम क्या है?",
+      "question": "A computer is a ___.",
       "options": [
         {
-          "text": "मशीन",
-          "correct": false
-        },
-        {
-          "text": "संगणक",
+          "text": "Machine",
           "correct": true
         },
         {
-          "text": "यंत्र",
+          "text": "Animal",
           "correct": false
         },
         {
-          "text": "डिवाइस",
+          "text": "Plant",
+          "correct": false
+        },
+        {
+          "text": "Toy",
           "correct": false
         }
       ],
@@ -26,22 +26,22 @@
     },
     {
       "id": 2,
-      "question": "Keyboard से हम क्या करते हैं?",
+      "question": "What do we do with a keyboard?",
       "options": [
         {
-          "text": "देखते हैं",
+          "text": "Look",
           "correct": false
         },
         {
-          "text": "टाइप करते हैं",
+          "text": "Type",
           "correct": true
         },
         {
-          "text": "सुनते हैं",
+          "text": "Listen",
           "correct": false
         },
         {
-          "text": "खेलते हैं",
+          "text": "Play",
           "correct": false
         }
       ],
@@ -49,22 +49,22 @@
     },
     {
       "id": 3,
-      "question": "Mouse से हम क्या करते हैं?",
+      "question": "What do we do with a mouse?",
       "options": [
         {
-          "text": "लिखते हैं",
+          "text": "Write",
           "correct": false
         },
         {
-          "text": "क्लिक करते हैं",
+          "text": "Click",
           "correct": true
         },
         {
-          "text": "गाते हैं",
+          "text": "Sing",
           "correct": false
         },
         {
-          "text": "दौड़ते हैं",
+          "text": "Run",
           "correct": false
         }
       ],
@@ -72,22 +72,22 @@
     },
     {
       "id": 4,
-      "question": "Monitor क्या दिखाता है?",
+      "question": "What does a monitor show?",
       "options": [
         {
-          "text": "आवाज",
+          "text": "Sound",
           "correct": false
         },
         {
-          "text": "चित्र/टेक्स्ट",
+          "text": "Pictures and words",
           "correct": true
         },
         {
-          "text": "हवा",
+          "text": "Air",
           "correct": false
         },
         {
-          "text": "प्रकाश",
+          "text": "Smell",
           "correct": false
         }
       ],
@@ -95,22 +95,22 @@
     },
     {
       "id": 5,
-      "question": "Computer के कितने मुख्य भाग हैं?",
+      "question": "Which of these is NOT a part of a computer?",
       "options": [
         {
-          "text": "2",
-          "correct": false
-        },
-        {
-          "text": "3",
+          "text": "Pillow",
           "correct": true
         },
         {
-          "text": "4",
+          "text": "Mouse",
           "correct": false
         },
         {
-          "text": "5",
+          "text": "Keyboard",
+          "correct": false
+        },
+        {
+          "text": "Monitor",
           "correct": false
         }
       ],
@@ -118,7 +118,7 @@
     },
     {
       "id": 6,
-      "question": "Computer के साथ कौन सी चीज़ हटा सकते हैं?",
+      "question": "Which part do we move with our hand to point and click?",
       "options": [
         {
           "text": "CPU",
@@ -133,7 +133,7 @@
           "correct": true
         },
         {
-          "text": "Keyboard",
+          "text": "Speaker",
           "correct": false
         }
       ],
@@ -141,22 +141,22 @@
     },
     {
       "id": 7,
-      "question": "Cursor क्या है?",
+      "question": "What is a cursor?",
       "options": [
         {
-          "text": "एक फाइल",
+          "text": "A file",
           "correct": false
         },
         {
-          "text": "एक तीर का निशान",
+          "text": "An arrow mark on the screen",
           "correct": true
         },
         {
-          "text": "एक प्रोग्राम",
+          "text": "A program",
           "correct": false
         },
         {
-          "text": "एक खेल",
+          "text": "A game",
           "correct": false
         }
       ],
@@ -164,22 +164,22 @@
     },
     {
       "id": 8,
-      "question": "Desktop पर कौन सी चीज़ें होती हैं?",
+      "question": "What can we see on the desktop?",
       "options": [
         {
-          "text": "फाइलें",
+          "text": "Files",
           "correct": false
         },
         {
-          "text": "फोल्डर",
+          "text": "Folders",
           "correct": false
         },
         {
-          "text": "आइकन",
+          "text": "Icons",
           "correct": false
         },
         {
-          "text": "सब कुछ",
+          "text": "All of these",
           "correct": true
         }
       ],
@@ -187,22 +187,22 @@
     },
     {
       "id": 9,
-      "question": "Double Click करने से क्या होता है?",
+      "question": "What happens when we double-click an icon?",
       "options": [
         {
-          "text": "काट जाता है",
+          "text": "It gets cut",
           "correct": false
         },
         {
-          "text": "खुल जाता है",
+          "text": "It opens",
           "correct": true
         },
         {
-          "text": "बंद हो जाता है",
+          "text": "It shuts down",
           "correct": false
         },
         {
-          "text": "कोई नहीं",
+          "text": "Nothing",
           "correct": false
         }
       ],
@@ -210,14 +210,14 @@
     },
     {
       "id": 10,
-      "question": "Right Click से क्या मिलता है?",
+      "question": "What do we get when we right-click?",
       "options": [
         {
-          "text": "File Open",
+          "text": "File open",
           "correct": false
         },
         {
-          "text": "Menu",
+          "text": "A menu",
           "correct": true
         },
         {
@@ -233,14 +233,14 @@
     },
     {
       "id": 11,
-      "question": "CPU का पूरा नाम?",
+      "question": "What is the full form of CPU?",
       "options": [
         {
           "text": "Central Power Unit",
           "correct": false
         },
         {
-          "text": "Central Process Unit",
+          "text": "Central Processing Unit",
           "correct": true
         },
         {
@@ -256,7 +256,7 @@
     },
     {
       "id": 12,
-      "question": "RAM का फुल फॉर्म?",
+      "question": "What is the full form of RAM?",
       "options": [
         {
           "text": "Random Assess Memory",
@@ -279,14 +279,14 @@
     },
     {
       "id": 13,
-      "question": "Computer को ON करने के लिए क्या दबाते हैं?",
+      "question": "What do we press to switch ON the computer?",
       "options": [
         {
           "text": "Mouse",
           "correct": false
         },
         {
-          "text": "Power Button",
+          "text": "Power button",
           "correct": true
         },
         {
@@ -302,22 +302,22 @@
     },
     {
       "id": 14,
-      "question": "Folder क्या है?",
+      "question": "What is a folder?",
       "options": [
         {
-          "text": "एक खेल",
+          "text": "A game",
           "correct": false
         },
         {
-          "text": "फाइलों को रखने की जगह",
+          "text": "A place to keep files",
           "correct": true
         },
         {
-          "text": "एक बटन",
+          "text": "A button",
           "correct": false
         },
         {
-          "text": "एक प्रोग्राम",
+          "text": "A program",
           "correct": false
         }
       ],
@@ -325,22 +325,22 @@
     },
     {
       "id": 15,
-      "question": "File क्या है?",
+      "question": "What is a file?",
       "options": [
         {
-          "text": "एक खेल",
+          "text": "A game",
           "correct": false
         },
         {
-          "text": "जानकारी को सहेजने की चीज़",
+          "text": "Something that saves our work",
           "correct": true
         },
         {
-          "text": "एक फोल्डर",
+          "text": "A folder",
           "correct": false
         },
         {
-          "text": "एक आइकन",
+          "text": "An icon",
           "correct": false
         }
       ],
@@ -348,22 +348,22 @@
     },
     {
       "id": 16,
-      "question": "Internet क्या है?",
+      "question": "What is the Internet?",
       "options": [
         {
-          "text": "एक खेल",
+          "text": "A game",
           "correct": false
         },
         {
-          "text": "आपस में जुड़े कंप्यूटर",
+          "text": "Computers joined together",
           "correct": true
         },
         {
-          "text": "एक प्रोग्राम",
+          "text": "A program",
           "correct": false
         },
         {
-          "text": "एक गीत",
+          "text": "A song",
           "correct": false
         }
       ],
@@ -371,22 +371,22 @@
     },
     {
       "id": 17,
-      "question": "Email का उपयोग?",
+      "question": "What do we use email for?",
       "options": [
         {
-          "text": "खेलने के लिए",
+          "text": "To play",
           "correct": false
         },
         {
-          "text": "संदेश भेजने के लिए",
+          "text": "To send messages",
           "correct": true
         },
         {
-          "text": "दौड़ने के लिए",
+          "text": "To run",
           "correct": false
         },
         {
-          "text": "गाने के लिए",
+          "text": "To sing",
           "correct": false
         }
       ],
@@ -394,22 +394,22 @@
     },
     {
       "id": 18,
-      "question": "Search Engine क्या है?",
+      "question": "What is a search engine?",
       "options": [
         {
-          "text": "एक खेल",
+          "text": "A game",
           "correct": false
         },
         {
-          "text": "जानकारी खोजने की चीज़",
+          "text": "A tool to find information",
           "correct": true
         },
         {
-          "text": "एक बटन",
+          "text": "A button",
           "correct": false
         },
         {
-          "text": "एक फाइल",
+          "text": "A file",
           "correct": false
         }
       ],
@@ -417,22 +417,22 @@
     },
     {
       "id": 19,
-      "question": "Printer से हम क्या करते हैं?",
+      "question": "What do we do with a printer?",
       "options": [
         {
-          "text": "देखते हैं",
+          "text": "Watch",
           "correct": false
         },
         {
-          "text": "कागज पर प्रिंट करते हैं",
+          "text": "Print on paper",
           "correct": true
         },
         {
-          "text": "गाते हैं",
+          "text": "Sing",
           "correct": false
         },
         {
-          "text": "खेलते हैं",
+          "text": "Play",
           "correct": false
         }
       ],
@@ -440,22 +440,22 @@
     },
     {
       "id": 20,
-      "question": "Speaker से क्या निकलता है?",
+      "question": "What comes out of a speaker?",
       "options": [
         {
-          "text": "प्रकाश",
+          "text": "Light",
           "correct": false
         },
         {
-          "text": "आवाज़",
+          "text": "Sound",
           "correct": true
         },
         {
-          "text": "पानी",
+          "text": "Water",
           "correct": false
         },
         {
-          "text": "धुआं",
+          "text": "Smoke",
           "correct": false
         }
       ],
@@ -463,22 +463,22 @@
     },
     {
       "id": 21,
-      "question": "Microphone में क्या करते हैं?",
+      "question": "What do we do into a microphone?",
       "options": [
         {
-          "text": "टाइप करते हैं",
+          "text": "Type",
           "correct": false
         },
         {
-          "text": "क्लिक करते हैं",
+          "text": "Click",
           "correct": false
         },
         {
-          "text": "बोलते हैं",
+          "text": "Speak",
           "correct": true
         },
         {
-          "text": "लिखते हैं",
+          "text": "Write",
           "correct": false
         }
       ],
@@ -486,22 +486,22 @@
     },
     {
       "id": 22,
-      "question": "Webcam क्या देता है?",
+      "question": "What does a webcam give us?",
       "options": [
         {
-          "text": "आवाज़",
+          "text": "Sound",
           "correct": false
         },
         {
-          "text": "वीडियो",
+          "text": "Video",
           "correct": true
         },
         {
-          "text": "टेक्स्ट",
+          "text": "Text",
           "correct": false
         },
         {
-          "text": "संगीत",
+          "text": "Music",
           "correct": false
         }
       ],
@@ -509,22 +509,22 @@
     },
     {
       "id": 23,
-      "question": "CD क्या है?",
+      "question": "What is a CD?",
       "options": [
         {
-          "text": "एक कलम",
+          "text": "A pen",
           "correct": false
         },
         {
-          "text": "डेटा स्टोर करने की डिस्क",
+          "text": "A disc that stores data",
           "correct": true
         },
         {
-          "text": "एक कुर्सी",
+          "text": "A chair",
           "correct": false
         },
         {
-          "text": "एक खेल",
+          "text": "A game",
           "correct": false
         }
       ],
@@ -532,22 +532,22 @@
     },
     {
       "id": 24,
-      "question": "Memory में क्या स्टोर होता है?",
+      "question": "What is stored in a computer’s memory?",
       "options": [
         {
-          "text": "किताबें",
+          "text": "Books",
           "correct": false
         },
         {
-          "text": "डेटा/जानकारी",
+          "text": "Data and information",
           "correct": true
         },
         {
-          "text": "खिलौने",
+          "text": "Toys",
           "correct": false
         },
         {
-          "text": "कपड़े",
+          "text": "Clothes",
           "correct": false
         }
       ],
@@ -555,22 +555,22 @@
     },
     {
       "id": 25,
-      "question": "Screen पर क्या दिखता है?",
+      "question": "What do we see on the screen?",
       "options": [
         {
-          "text": "आवाज़",
+          "text": "Sound",
           "correct": false
         },
         {
-          "text": "चित्र",
+          "text": "Pictures",
           "correct": true
         },
         {
-          "text": "महक",
+          "text": "Smell",
           "correct": false
         },
         {
-          "text": "स्वाद",
+          "text": "Taste",
           "correct": false
         }
       ],
@@ -578,22 +578,22 @@
     },
     {
       "id": 26,
-      "question": "USB का उपयोग?",
+      "question": "What do we use a USB for?",
       "options": [
         {
-          "text": "खेलने के लिए",
+          "text": "To play",
           "correct": false
         },
         {
-          "text": "डेटा ट्रांसफर करने के लिए",
+          "text": "To move data",
           "correct": true
         },
         {
-          "text": "सोने के लिए",
+          "text": "To sleep",
           "correct": false
         },
         {
-          "text": "गाने के लिए",
+          "text": "To sing",
           "correct": false
         }
       ],
@@ -601,22 +601,22 @@
     },
     {
       "id": 27,
-      "question": "Password क्या है?",
+      "question": "What is a password?",
       "options": [
         {
-          "text": "एक खेल",
+          "text": "A game",
           "correct": false
         },
         {
-          "text": "कंप्यूटर की सुरक्षा के लिए कोड",
+          "text": "A secret code that keeps the computer safe",
           "correct": true
         },
         {
-          "text": "एक गीत",
+          "text": "A song",
           "correct": false
         },
         {
-          "text": "एक पुस्तक",
+          "text": "A book",
           "correct": false
         }
       ],
@@ -624,22 +624,22 @@
     },
     {
       "id": 28,
-      "question": "Virus क्या है?",
+      "question": "What is a computer virus?",
       "options": [
         {
-          "text": "एक खेल",
+          "text": "A game",
           "correct": false
         },
         {
-          "text": "कंप्यूटर को नुकसान पहुंचाने वाला प्रोग्राम",
+          "text": "A program that harms the computer",
           "correct": true
         },
         {
-          "text": "एक फल",
+          "text": "A fruit",
           "correct": false
         },
         {
-          "text": "एक जानवर",
+          "text": "An animal",
           "correct": false
         }
       ],
@@ -647,22 +647,22 @@
     },
     {
       "id": 29,
-      "question": "Bluetooth क्या है?",
+      "question": "What is Bluetooth?",
       "options": [
         {
-          "text": "एक रंग",
+          "text": "A colour",
           "correct": false
         },
         {
-          "text": "वायरलेस तकनीक",
+          "text": "A way to connect without wires",
           "correct": true
         },
         {
-          "text": "एक खेल",
+          "text": "A game",
           "correct": false
         },
         {
-          "text": "एक किताब",
+          "text": "A book",
           "correct": false
         }
       ],
@@ -670,22 +670,22 @@
     },
     {
       "id": 30,
-      "question": "WiFi क्या है?",
+      "question": "What is Wi-Fi?",
       "options": [
         {
-          "text": "एक जानवर",
+          "text": "An animal",
           "correct": false
         },
         {
-          "text": "इंटरनेट कनेक्शन",
+          "text": "An Internet connection without wires",
           "correct": true
         },
         {
-          "text": "एक खेल",
+          "text": "A game",
           "correct": false
         },
         {
-          "text": "एक पक्षी",
+          "text": "A bird",
           "correct": false
         }
       ],
@@ -693,22 +693,22 @@
     },
     {
       "id": 31,
-      "question": "Database क्या है?",
+      "question": "What is a database?",
       "options": [
         {
-          "text": "एक खेल",
+          "text": "A game",
           "correct": false
         },
         {
-          "text": "जानकारी को संग्रहित करने की जगह",
+          "text": "A place to store information",
           "correct": true
         },
         {
-          "text": "एक गीत",
+          "text": "A song",
           "correct": false
         },
         {
-          "text": "एक कलम",
+          "text": "A pen",
           "correct": false
         }
       ],
@@ -716,22 +716,22 @@
     },
     {
       "id": 32,
-      "question": "Application क्या है?",
+      "question": "What is an application (app)?",
       "options": [
         {
-          "text": "एक खेल",
+          "text": "A game only",
           "correct": false
         },
         {
-          "text": "एक प्रोग्राम या सॉफ्टवेयर",
+          "text": "A program or software",
           "correct": true
         },
         {
-          "text": "एक फल",
+          "text": "A fruit",
           "correct": false
         },
         {
-          "text": "एक कपड़ा",
+          "text": "A piece of cloth",
           "correct": false
         }
       ],
@@ -739,22 +739,22 @@
     },
     {
       "id": 33,
-      "question": "Software क्या है?",
+      "question": "What is software?",
       "options": [
         {
-          "text": "कठोर चीजें",
+          "text": "Hard things",
           "correct": false
         },
         {
-          "text": "कंप्यूटर प्रोग्राम",
+          "text": "Computer programs",
           "correct": true
         },
         {
-          "text": "कंप्यूटर भाग",
+          "text": "Computer parts",
           "correct": false
         },
         {
-          "text": "कंप्यूटर तार",
+          "text": "Computer wires",
           "correct": false
         }
       ],
@@ -762,22 +762,22 @@
     },
     {
       "id": 34,
-      "question": "Hardware क्या है?",
+      "question": "What is hardware?",
       "options": [
         {
-          "text": "कंप्यूटर प्रोग्राम",
+          "text": "Computer programs",
           "correct": false
         },
         {
-          "text": "कंप्यूटर के भौतिक भाग",
+          "text": "The parts of a computer we can touch",
           "correct": true
         },
         {
-          "text": "डेटा",
+          "text": "Data",
           "correct": false
         },
         {
-          "text": "जानकारी",
+          "text": "Information",
           "correct": false
         }
       ],
@@ -785,22 +785,22 @@
     },
     {
       "id": 35,
-      "question": "Update करने से क्या होता है?",
+      "question": "What happens when we update the computer?",
       "options": [
         {
-          "text": "कंप्यूटर खराब हो जाता है",
+          "text": "It breaks",
           "correct": false
         },
         {
-          "text": "नई सुविधाएँ आती हैं",
+          "text": "It gets new features",
           "correct": true
         },
         {
-          "text": "कंप्यूटर धीमा हो जाता है",
+          "text": "It becomes slow",
           "correct": false
         },
         {
-          "text": "कोई नहीं",
+          "text": "Nothing",
           "correct": false
         }
       ],
@@ -808,22 +808,22 @@
     },
     {
       "id": 36,
-      "question": "Backup क्या है?",
+      "question": "What is a backup?",
       "options": [
         {
-          "text": "आगे की ओर जाना",
+          "text": "Going forward",
           "correct": false
         },
         {
-          "text": "डेटा की प्रति रखना",
+          "text": "Keeping a copy of our data",
           "correct": true
         },
         {
-          "text": "कंप्यूटर शुरू करना",
+          "text": "Starting the computer",
           "correct": false
         },
         {
-          "text": "कंप्यूटर बंद करना",
+          "text": "Shutting down the computer",
           "correct": false
         }
       ],
@@ -831,22 +831,22 @@
     },
     {
       "id": 37,
-      "question": "Restart का अर्थ?",
+      "question": "What does Restart mean?",
       "options": [
         {
-          "text": "बंद करना",
+          "text": "Switch off",
           "correct": false
         },
         {
-          "text": "फिर से शुरू करना",
+          "text": "Start again",
           "correct": true
         },
         {
-          "text": "हटाना",
+          "text": "Remove",
           "correct": false
         },
         {
-          "text": "खराब करना",
+          "text": "Break",
           "correct": false
         }
       ],
@@ -854,22 +854,22 @@
     },
     {
       "id": 38,
-      "question": "Shutdown का अर्थ?",
+      "question": "What does Shut down mean?",
       "options": [
         {
-          "text": "खोलना",
+          "text": "Open",
           "correct": false
         },
         {
-          "text": "बंद करना",
+          "text": "Switch off",
           "correct": true
         },
         {
-          "text": "फिर से शुरू करना",
+          "text": "Start again",
           "correct": false
         },
         {
-          "text": "हटाना",
+          "text": "Remove",
           "correct": false
         }
       ],
@@ -877,22 +877,22 @@
     },
     {
       "id": 39,
-      "question": "Save का अर्थ?",
+      "question": "What does Save mean?",
       "options": [
         {
-          "text": "मिटाना",
+          "text": "Erase",
           "correct": false
         },
         {
-          "text": "सहेजना",
+          "text": "Keep our work",
           "correct": true
         },
         {
-          "text": "खोलना",
+          "text": "Open",
           "correct": false
         },
         {
-          "text": "बंद करना",
+          "text": "Close",
           "correct": false
         }
       ],
@@ -900,22 +900,22 @@
     },
     {
       "id": 40,
-      "question": "Delete का अर्थ?",
+      "question": "What does Delete mean?",
       "options": [
         {
-          "text": "सहेजना",
+          "text": "Keep our work",
           "correct": false
         },
         {
-          "text": "मिटाना",
+          "text": "Erase",
           "correct": true
         },
         {
-          "text": "खोलना",
+          "text": "Open",
           "correct": false
         },
         {
-          "text": "बंद करना",
+          "text": "Close",
           "correct": false
         }
       ],
@@ -923,22 +923,22 @@
     },
     {
       "id": 41,
-      "question": "Open का अर्थ?",
+      "question": "What does Open mean?",
       "options": [
         {
-          "text": "मिटाना",
+          "text": "Erase",
           "correct": false
         },
         {
-          "text": "खोलना",
+          "text": "Open a file to see it",
           "correct": true
         },
         {
-          "text": "सहेजना",
+          "text": "Keep our work",
           "correct": false
         },
         {
-          "text": "बंद करना",
+          "text": "Close",
           "correct": false
         }
       ],
@@ -946,22 +946,22 @@
     },
     {
       "id": 42,
-      "question": "Close का अर्थ?",
+      "question": "What does Close mean?",
       "options": [
         {
-          "text": "खोलना",
+          "text": "Open",
           "correct": false
         },
         {
-          "text": "बंद करना",
+          "text": "Shut a file or window",
           "correct": true
         },
         {
-          "text": "मिटाना",
+          "text": "Erase",
           "correct": false
         },
         {
-          "text": "सहेजना",
+          "text": "Keep our work",
           "correct": false
         }
       ],
@@ -1541,6 +1541,305 @@
           "correct": false
         }
       ]
+    },
+    {
+      "id": 68,
+      "question": "We should enter the computer room in a ___.",
+      "options": [
+        {
+          "text": "Quiet line",
+          "correct": true
+        },
+        {
+          "text": "Race",
+          "correct": false
+        },
+        {
+          "text": "Jump",
+          "correct": false
+        },
+        {
+          "text": "Shout",
+          "correct": false
+        }
+      ],
+      "topic": "Computer Habits"
+    },
+    {
+      "id": 69,
+      "question": "Should we eat or drink near a computer?",
+      "options": [
+        {
+          "text": "Yes, always",
+          "correct": false
+        },
+        {
+          "text": "No, never",
+          "correct": true
+        },
+        {
+          "text": "Only juice",
+          "correct": false
+        },
+        {
+          "text": "Only snacks",
+          "correct": false
+        }
+      ],
+      "topic": "Computer Habits"
+    },
+    {
+      "id": 70,
+      "question": "We should press keyboard keys ___.",
+      "options": [
+        {
+          "text": "With a stick",
+          "correct": false
+        },
+        {
+          "text": "Very hard",
+          "correct": false
+        },
+        {
+          "text": "Gently",
+          "correct": true
+        },
+        {
+          "text": "With feet",
+          "correct": false
+        }
+      ],
+      "topic": "Computer Habits"
+    },
+    {
+      "id": 71,
+      "question": "We cover the computer after use to keep away ___.",
+      "options": [
+        {
+          "text": "Light",
+          "correct": false
+        },
+        {
+          "text": "Music",
+          "correct": false
+        },
+        {
+          "text": "Words",
+          "correct": false
+        },
+        {
+          "text": "Dust",
+          "correct": true
+        }
+      ],
+      "topic": "Computer Habits"
+    },
+    {
+      "id": 72,
+      "question": "Which key is the longest key on the keyboard?",
+      "options": [
+        {
+          "text": "Spacebar",
+          "correct": true
+        },
+        {
+          "text": "Enter",
+          "correct": false
+        },
+        {
+          "text": "Shift",
+          "correct": false
+        },
+        {
+          "text": "Backspace",
+          "correct": false
+        }
+      ],
+      "topic": "Keyboard Skills"
+    },
+    {
+      "id": 73,
+      "question": "Which key moves the cursor to a new line?",
+      "options": [
+        {
+          "text": "Spacebar",
+          "correct": false
+        },
+        {
+          "text": "Enter",
+          "correct": true
+        },
+        {
+          "text": "Esc",
+          "correct": false
+        },
+        {
+          "text": "Caps Lock",
+          "correct": false
+        }
+      ],
+      "topic": "Keyboard Skills"
+    },
+    {
+      "id": 74,
+      "question": "Which key erases letters to the left of the cursor?",
+      "options": [
+        {
+          "text": "Enter",
+          "correct": false
+        },
+        {
+          "text": "Spacebar",
+          "correct": false
+        },
+        {
+          "text": "Backspace",
+          "correct": true
+        },
+        {
+          "text": "Tab",
+          "correct": false
+        }
+      ],
+      "topic": "Keyboard Skills"
+    },
+    {
+      "id": 75,
+      "question": "Which part looks like a television screen?",
+      "options": [
+        {
+          "text": "Mouse",
+          "correct": false
+        },
+        {
+          "text": "CPU",
+          "correct": false
+        },
+        {
+          "text": "Speaker",
+          "correct": false
+        },
+        {
+          "text": "Monitor",
+          "correct": true
+        }
+      ],
+      "topic": "Computer Devices"
+    },
+    {
+      "id": 76,
+      "question": "Which part is called the brain of the computer?",
+      "options": [
+        {
+          "text": "CPU",
+          "correct": true
+        },
+        {
+          "text": "Monitor",
+          "correct": false
+        },
+        {
+          "text": "Keyboard",
+          "correct": false
+        },
+        {
+          "text": "Printer",
+          "correct": false
+        }
+      ],
+      "topic": "Computer Devices"
+    },
+    {
+      "id": 77,
+      "question": "Which device prints our work on paper?",
+      "options": [
+        {
+          "text": "Mouse",
+          "correct": false
+        },
+        {
+          "text": "Printer",
+          "correct": true
+        },
+        {
+          "text": "Keyboard",
+          "correct": false
+        },
+        {
+          "text": "Webcam",
+          "correct": false
+        }
+      ],
+      "topic": "Computer Devices"
+    },
+    {
+      "id": 78,
+      "question": "At railway stations, computers help us book ___.",
+      "options": [
+        {
+          "text": "Fruits",
+          "correct": false
+        },
+        {
+          "text": "Books",
+          "correct": false
+        },
+        {
+          "text": "Tickets",
+          "correct": true
+        },
+        {
+          "text": "Toys",
+          "correct": false
+        }
+      ],
+      "topic": "Computer Uses"
+    },
+    {
+      "id": 79,
+      "question": "In banks, computers help keep records of ___.",
+      "options": [
+        {
+          "text": "Animals",
+          "correct": false
+        },
+        {
+          "text": "Games",
+          "correct": false
+        },
+        {
+          "text": "Clothes",
+          "correct": false
+        },
+        {
+          "text": "Money",
+          "correct": true
+        }
+      ],
+      "topic": "Computer Uses"
+    },
+    {
+      "id": 80,
+      "question": "Can a computer work without electricity or battery?",
+      "options": [
+        {
+          "text": "No",
+          "correct": true
+        },
+        {
+          "text": "Yes",
+          "correct": false
+        },
+        {
+          "text": "Always",
+          "correct": false
+        },
+        {
+          "text": "At night only",
+          "correct": false
+        }
+      ],
+      "topic": "Computer Uses"
     }
   ]
 }

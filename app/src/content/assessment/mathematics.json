@@ -2277,6 +2277,1179 @@
           "correct": false
         }
       ]
+    },
+    {
+      "id": 100,
+      "question": "What comes just after 59?",
+      "options": [
+        {
+          "text": "60",
+          "correct": true
+        },
+        {
+          "text": "58",
+          "correct": false
+        },
+        {
+          "text": "61",
+          "correct": false
+        },
+        {
+          "text": "50",
+          "correct": false
+        }
+      ],
+      "topic": "Numbers 1 to 100"
+    },
+    {
+      "id": 101,
+      "question": "What comes just before 100?",
+      "options": [
+        {
+          "text": "98",
+          "correct": false
+        },
+        {
+          "text": "99",
+          "correct": true
+        },
+        {
+          "text": "101",
+          "correct": false
+        },
+        {
+          "text": "90",
+          "correct": false
+        }
+      ],
+      "topic": "Numbers 1 to 100"
+    },
+    {
+      "id": 102,
+      "question": "Which number comes between 78 and 80?",
+      "options": [
+        {
+          "text": "77",
+          "correct": false
+        },
+        {
+          "text": "81",
+          "correct": false
+        },
+        {
+          "text": "79",
+          "correct": true
+        },
+        {
+          "text": "69",
+          "correct": false
+        }
+      ],
+      "topic": "Numbers 1 to 100"
+    },
+    {
+      "id": 103,
+      "question": "Which is the greatest 2-digit number?",
+      "options": [
+        {
+          "text": "100",
+          "correct": false
+        },
+        {
+          "text": "90",
+          "correct": false
+        },
+        {
+          "text": "98",
+          "correct": false
+        },
+        {
+          "text": "99",
+          "correct": true
+        }
+      ],
+      "topic": "Numbers 1 to 100"
+    },
+    {
+      "id": 104,
+      "question": "What is the number name for 84?",
+      "options": [
+        {
+          "text": "Eighty-four",
+          "correct": true
+        },
+        {
+          "text": "Forty-eight",
+          "correct": false
+        },
+        {
+          "text": "Eighty",
+          "correct": false
+        },
+        {
+          "text": "Seventy-four",
+          "correct": false
+        }
+      ],
+      "topic": "Numbers 1 to 100"
+    },
+    {
+      "id": 105,
+      "question": "What is the number name for 100?",
+      "options": [
+        {
+          "text": "Ten",
+          "correct": false
+        },
+        {
+          "text": "One hundred",
+          "correct": true
+        },
+        {
+          "text": "Ninety-nine",
+          "correct": false
+        },
+        {
+          "text": "One thousand",
+          "correct": false
+        }
+      ],
+      "topic": "Numbers 1 to 100"
+    },
+    {
+      "id": 106,
+      "question": "How many tens are in 100?",
+      "options": [
+        {
+          "text": "1",
+          "correct": false
+        },
+        {
+          "text": "100",
+          "correct": false
+        },
+        {
+          "text": "10",
+          "correct": true
+        },
+        {
+          "text": "0",
+          "correct": false
+        }
+      ],
+      "topic": "Tens and Ones"
+    },
+    {
+      "id": 107,
+      "question": "7 tens and 6 ones make ___.",
+      "options": [
+        {
+          "text": "67",
+          "correct": false
+        },
+        {
+          "text": "13",
+          "correct": false
+        },
+        {
+          "text": "706",
+          "correct": false
+        },
+        {
+          "text": "76",
+          "correct": true
+        }
+      ],
+      "topic": "Tens and Ones"
+    },
+    {
+      "id": 108,
+      "question": "90 + 8 = ?",
+      "options": [
+        {
+          "text": "98",
+          "correct": true
+        },
+        {
+          "text": "89",
+          "correct": false
+        },
+        {
+          "text": "908",
+          "correct": false
+        },
+        {
+          "text": "17",
+          "correct": false
+        }
+      ],
+      "topic": "Tens and Ones"
+    },
+    {
+      "id": 109,
+      "question": "What is the expanded form of 64?",
+      "options": [
+        {
+          "text": "40 + 6",
+          "correct": false
+        },
+        {
+          "text": "60 + 4",
+          "correct": true
+        },
+        {
+          "text": "6 + 4",
+          "correct": false
+        },
+        {
+          "text": "60 + 40",
+          "correct": false
+        }
+      ],
+      "topic": "Tens and Ones"
+    },
+    {
+      "id": 110,
+      "question": "In 85, what is the tens digit?",
+      "options": [
+        {
+          "text": "5",
+          "correct": false
+        },
+        {
+          "text": "80",
+          "correct": false
+        },
+        {
+          "text": "8",
+          "correct": true
+        },
+        {
+          "text": "13",
+          "correct": false
+        }
+      ],
+      "topic": "Tens and Ones"
+    },
+    {
+      "id": 111,
+      "question": "Which sign fits: 67 ___ 76?",
+      "options": [
+        {
+          "text": ">",
+          "correct": false
+        },
+        {
+          "text": "=",
+          "correct": false
+        },
+        {
+          "text": "+",
+          "correct": false
+        },
+        {
+          "text": "<",
+          "correct": true
+        }
+      ],
+      "topic": "Comparing Numbers"
+    },
+    {
+      "id": 112,
+      "question": "Which sign fits: 92 ___ 29?",
+      "options": [
+        {
+          "text": ">",
+          "correct": true
+        },
+        {
+          "text": "<",
+          "correct": false
+        },
+        {
+          "text": "=",
+          "correct": false
+        },
+        {
+          "text": "-",
+          "correct": false
+        }
+      ],
+      "topic": "Comparing Numbers"
+    },
+    {
+      "id": 113,
+      "question": "Which is the smallest: 48, 84, 39, 93?",
+      "options": [
+        {
+          "text": "48",
+          "correct": false
+        },
+        {
+          "text": "39",
+          "correct": true
+        },
+        {
+          "text": "84",
+          "correct": false
+        },
+        {
+          "text": "93",
+          "correct": false
+        }
+      ],
+      "topic": "Comparing Numbers"
+    },
+    {
+      "id": 114,
+      "question": "Which is the greatest: 55, 100, 89, 76?",
+      "options": [
+        {
+          "text": "89",
+          "correct": false
+        },
+        {
+          "text": "76",
+          "correct": false
+        },
+        {
+          "text": "100",
+          "correct": true
+        },
+        {
+          "text": "55",
+          "correct": false
+        }
+      ],
+      "topic": "Comparing Numbers"
+    },
+    {
+      "id": 115,
+      "question": "Arrange in ascending order: 70, 30, 90, 50. First is:",
+      "options": [
+        {
+          "text": "50",
+          "correct": false
+        },
+        {
+          "text": "70",
+          "correct": false
+        },
+        {
+          "text": "90",
+          "correct": false
+        },
+        {
+          "text": "30",
+          "correct": true
+        }
+      ],
+      "topic": "Number Order"
+    },
+    {
+      "id": 116,
+      "question": "Arrange in descending order: 25, 85, 45, 65. First is:",
+      "options": [
+        {
+          "text": "85",
+          "correct": true
+        },
+        {
+          "text": "65",
+          "correct": false
+        },
+        {
+          "text": "45",
+          "correct": false
+        },
+        {
+          "text": "25",
+          "correct": false
+        }
+      ],
+      "topic": "Number Order"
+    },
+    {
+      "id": 117,
+      "question": "Which is an EVEN number: 33, 57, 68, 91?",
+      "options": [
+        {
+          "text": "33",
+          "correct": false
+        },
+        {
+          "text": "68",
+          "correct": true
+        },
+        {
+          "text": "57",
+          "correct": false
+        },
+        {
+          "text": "91",
+          "correct": false
+        }
+      ],
+      "topic": "Even and Odd"
+    },
+    {
+      "id": 118,
+      "question": "Which is an ODD number: 24, 40, 75, 82?",
+      "options": [
+        {
+          "text": "24",
+          "correct": false
+        },
+        {
+          "text": "40",
+          "correct": false
+        },
+        {
+          "text": "75",
+          "correct": true
+        },
+        {
+          "text": "82",
+          "correct": false
+        }
+      ],
+      "topic": "Even and Odd"
+    },
+    {
+      "id": 119,
+      "question": "34 + 20 = ?",
+      "options": [
+        {
+          "text": "44",
+          "correct": false
+        },
+        {
+          "text": "64",
+          "correct": false
+        },
+        {
+          "text": "24",
+          "correct": false
+        },
+        {
+          "text": "54",
+          "correct": true
+        }
+      ],
+      "topic": "2-Digit Addition"
+    },
+    {
+      "id": 120,
+      "question": "42 + 35 = ?",
+      "options": [
+        {
+          "text": "77",
+          "correct": true
+        },
+        {
+          "text": "67",
+          "correct": false
+        },
+        {
+          "text": "87",
+          "correct": false
+        },
+        {
+          "text": "75",
+          "correct": false
+        }
+      ],
+      "topic": "2-Digit Addition"
+    },
+    {
+      "id": 121,
+      "question": "60 + 40 = ?",
+      "options": [
+        {
+          "text": "90",
+          "correct": false
+        },
+        {
+          "text": "100",
+          "correct": true
+        },
+        {
+          "text": "80",
+          "correct": false
+        },
+        {
+          "text": "20",
+          "correct": false
+        }
+      ],
+      "topic": "2-Digit Addition"
+    },
+    {
+      "id": 122,
+      "question": "55 + 45 = ?",
+      "options": [
+        {
+          "text": "90",
+          "correct": false
+        },
+        {
+          "text": "95",
+          "correct": false
+        },
+        {
+          "text": "100",
+          "correct": true
+        },
+        {
+          "text": "50",
+          "correct": false
+        }
+      ],
+      "topic": "2-Digit Addition"
+    },
+    {
+      "id": 123,
+      "question": "68 + 7 = ?",
+      "options": [
+        {
+          "text": "74",
+          "correct": false
+        },
+        {
+          "text": "76",
+          "correct": false
+        },
+        {
+          "text": "65",
+          "correct": false
+        },
+        {
+          "text": "75",
+          "correct": true
+        }
+      ],
+      "topic": "2-Digit Addition"
+    },
+    {
+      "id": 124,
+      "question": "80 - 30 = ?",
+      "options": [
+        {
+          "text": "50",
+          "correct": true
+        },
+        {
+          "text": "40",
+          "correct": false
+        },
+        {
+          "text": "60",
+          "correct": false
+        },
+        {
+          "text": "110",
+          "correct": false
+        }
+      ],
+      "topic": "2-Digit Subtraction"
+    },
+    {
+      "id": 125,
+      "question": "100 - 25 = ?",
+      "options": [
+        {
+          "text": "65",
+          "correct": false
+        },
+        {
+          "text": "75",
+          "correct": true
+        },
+        {
+          "text": "85",
+          "correct": false
+        },
+        {
+          "text": "25",
+          "correct": false
+        }
+      ],
+      "topic": "2-Digit Subtraction"
+    },
+    {
+      "id": 126,
+      "question": "76 - 24 = ?",
+      "options": [
+        {
+          "text": "42",
+          "correct": false
+        },
+        {
+          "text": "62",
+          "correct": false
+        },
+        {
+          "text": "52",
+          "correct": true
+        },
+        {
+          "text": "100",
+          "correct": false
+        }
+      ],
+      "topic": "2-Digit Subtraction"
+    },
+    {
+      "id": 127,
+      "question": "95 - 40 = ?",
+      "options": [
+        {
+          "text": "45",
+          "correct": false
+        },
+        {
+          "text": "65",
+          "correct": false
+        },
+        {
+          "text": "35",
+          "correct": false
+        },
+        {
+          "text": "55",
+          "correct": true
+        }
+      ],
+      "topic": "2-Digit Subtraction"
+    },
+    {
+      "id": 128,
+      "question": "64 - 9 = ?",
+      "options": [
+        {
+          "text": "55",
+          "correct": true
+        },
+        {
+          "text": "54",
+          "correct": false
+        },
+        {
+          "text": "56",
+          "correct": false
+        },
+        {
+          "text": "65",
+          "correct": false
+        }
+      ],
+      "topic": "2-Digit Subtraction"
+    },
+    {
+      "id": 129,
+      "question": "Count by 10s: 60, 70, 80, ___",
+      "options": [
+        {
+          "text": "85",
+          "correct": false
+        },
+        {
+          "text": "90",
+          "correct": true
+        },
+        {
+          "text": "100",
+          "correct": false
+        },
+        {
+          "text": "75",
+          "correct": false
+        }
+      ],
+      "topic": "Skip Counting"
+    },
+    {
+      "id": 130,
+      "question": "Count by 5s: 85, 90, 95, ___",
+      "options": [
+        {
+          "text": "96",
+          "correct": false
+        },
+        {
+          "text": "99",
+          "correct": false
+        },
+        {
+          "text": "100",
+          "correct": true
+        },
+        {
+          "text": "105",
+          "correct": false
+        }
+      ],
+      "topic": "Skip Counting"
+    },
+    {
+      "id": 131,
+      "question": "Count by 2s: 46, 48, 50, ___",
+      "options": [
+        {
+          "text": "51",
+          "correct": false
+        },
+        {
+          "text": "54",
+          "correct": false
+        },
+        {
+          "text": "49",
+          "correct": false
+        },
+        {
+          "text": "52",
+          "correct": true
+        }
+      ],
+      "topic": "Skip Counting"
+    },
+    {
+      "id": 132,
+      "question": "Complete the pattern: 100, 90, 80, ___",
+      "options": [
+        {
+          "text": "70",
+          "correct": true
+        },
+        {
+          "text": "75",
+          "correct": false
+        },
+        {
+          "text": "60",
+          "correct": false
+        },
+        {
+          "text": "85",
+          "correct": false
+        }
+      ],
+      "topic": "Patterns"
+    },
+    {
+      "id": 133,
+      "question": "Complete the pattern: 11, 22, 33, ___",
+      "options": [
+        {
+          "text": "34",
+          "correct": false
+        },
+        {
+          "text": "44",
+          "correct": true
+        },
+        {
+          "text": "55",
+          "correct": false
+        },
+        {
+          "text": "40",
+          "correct": false
+        }
+      ],
+      "topic": "Patterns"
+    },
+    {
+      "id": 134,
+      "question": "A ball has the shape of a ___.",
+      "options": [
+        {
+          "text": "Cube",
+          "correct": false
+        },
+        {
+          "text": "Cone",
+          "correct": false
+        },
+        {
+          "text": "Sphere",
+          "correct": true
+        },
+        {
+          "text": "Cylinder",
+          "correct": false
+        }
+      ],
+      "topic": "Shapes & 3D Solids"
+    },
+    {
+      "id": 135,
+      "question": "A dice has the shape of a ___.",
+      "options": [
+        {
+          "text": "Sphere",
+          "correct": false
+        },
+        {
+          "text": "Cone",
+          "correct": false
+        },
+        {
+          "text": "Cylinder",
+          "correct": false
+        },
+        {
+          "text": "Cube",
+          "correct": true
+        }
+      ],
+      "topic": "Shapes & 3D Solids"
+    },
+    {
+      "id": 136,
+      "question": "An ice-cream cone is shaped like a ___.",
+      "options": [
+        {
+          "text": "Cone",
+          "correct": true
+        },
+        {
+          "text": "Cube",
+          "correct": false
+        },
+        {
+          "text": "Sphere",
+          "correct": false
+        },
+        {
+          "text": "Cuboid",
+          "correct": false
+        }
+      ],
+      "topic": "Shapes & 3D Solids"
+    },
+    {
+      "id": 137,
+      "question": "A cold-drink can is shaped like a ___.",
+      "options": [
+        {
+          "text": "Cube",
+          "correct": false
+        },
+        {
+          "text": "Cylinder",
+          "correct": true
+        },
+        {
+          "text": "Cone",
+          "correct": false
+        },
+        {
+          "text": "Triangle",
+          "correct": false
+        }
+      ],
+      "topic": "Shapes & 3D Solids"
+    },
+    {
+      "id": 138,
+      "question": "Which shape can ROLL easily?",
+      "options": [
+        {
+          "text": "Cube",
+          "correct": false
+        },
+        {
+          "text": "Cuboid",
+          "correct": false
+        },
+        {
+          "text": "Sphere",
+          "correct": true
+        },
+        {
+          "text": "Square",
+          "correct": false
+        }
+      ],
+      "topic": "Shapes & 3D Solids"
+    },
+    {
+      "id": 139,
+      "question": "When the short hand is at 4 and long hand is at 12, the time is ___.",
+      "options": [
+        {
+          "text": "12 o'clock",
+          "correct": false
+        },
+        {
+          "text": "6 o'clock",
+          "correct": false
+        },
+        {
+          "text": "8 o'clock",
+          "correct": false
+        },
+        {
+          "text": "4 o'clock",
+          "correct": true
+        }
+      ],
+      "topic": "Telling Time"
+    },
+    {
+      "id": 140,
+      "question": "How many months are there in a year?",
+      "options": [
+        {
+          "text": "12",
+          "correct": true
+        },
+        {
+          "text": "7",
+          "correct": false
+        },
+        {
+          "text": "10",
+          "correct": false
+        },
+        {
+          "text": "24",
+          "correct": false
+        }
+      ],
+      "topic": "Telling Time"
+    },
+    {
+      "id": 141,
+      "question": "Which day comes after Thursday?",
+      "options": [
+        {
+          "text": "Wednesday",
+          "correct": false
+        },
+        {
+          "text": "Friday",
+          "correct": true
+        },
+        {
+          "text": "Saturday",
+          "correct": false
+        },
+        {
+          "text": "Tuesday",
+          "correct": false
+        }
+      ],
+      "topic": "Telling Time"
+    },
+    {
+      "id": 142,
+      "question": "Two ₹50 notes make ___.",
+      "options": [
+        {
+          "text": "₹50",
+          "correct": false
+        },
+        {
+          "text": "₹70",
+          "correct": false
+        },
+        {
+          "text": "₹100",
+          "correct": true
+        },
+        {
+          "text": "₹20",
+          "correct": false
+        }
+      ],
+      "topic": "Money"
+    },
+    {
+      "id": 143,
+      "question": "You have ₹100 and spend ₹65. How much money is left?",
+      "options": [
+        {
+          "text": "₹45",
+          "correct": false
+        },
+        {
+          "text": "₹25",
+          "correct": false
+        },
+        {
+          "text": "₹165",
+          "correct": false
+        },
+        {
+          "text": "₹35",
+          "correct": true
+        }
+      ],
+      "topic": "Money"
+    },
+    {
+      "id": 144,
+      "question": "How many ₹10 notes make ₹100?",
+      "options": [
+        {
+          "text": "10",
+          "correct": true
+        },
+        {
+          "text": "5",
+          "correct": false
+        },
+        {
+          "text": "20",
+          "correct": false
+        },
+        {
+          "text": "100",
+          "correct": false
+        }
+      ],
+      "topic": "Money"
+    },
+    {
+      "id": 145,
+      "question": "Measuring a desk using your open hand uses ___.",
+      "options": [
+        {
+          "text": "Footspan",
+          "correct": false
+        },
+        {
+          "text": "Handspan",
+          "correct": true
+        },
+        {
+          "text": "Kilogram",
+          "correct": false
+        },
+        {
+          "text": "Litre",
+          "correct": false
+        }
+      ],
+      "topic": "Measurement"
+    },
+    {
+      "id": 146,
+      "question": "Which holds more water: a spoon, a cup, or a bucket?",
+      "options": [
+        {
+          "text": "Cup",
+          "correct": false
+        },
+        {
+          "text": "Spoon",
+          "correct": false
+        },
+        {
+          "text": "Bucket",
+          "correct": true
+        },
+        {
+          "text": "All equal",
+          "correct": false
+        }
+      ],
+      "topic": "Measurement"
+    },
+    {
+      "id": 147,
+      "question": "In a class: 30 like mangoes, 20 like apples, 10 like bananas. How many children in total?",
+      "options": [
+        {
+          "text": "50",
+          "correct": false
+        },
+        {
+          "text": "40",
+          "correct": false
+        },
+        {
+          "text": "30",
+          "correct": false
+        },
+        {
+          "text": "60",
+          "correct": true
+        }
+      ],
+      "topic": "Data Handling"
+    },
+    {
+      "id": 148,
+      "question": "Toys: 12 cars, 18 dolls, 9 balls. Which toy is the MOST?",
+      "options": [
+        {
+          "text": "Dolls",
+          "correct": true
+        },
+        {
+          "text": "Cars",
+          "correct": false
+        },
+        {
+          "text": "Balls",
+          "correct": false
+        },
+        {
+          "text": "All equal",
+          "correct": false
+        }
+      ],
+      "topic": "Data Handling"
+    },
+    {
+      "id": 149,
+      "question": "A storybook has 100 pages. Tina read 45 pages. How many pages are left?",
+      "options": [
+        {
+          "text": "45",
+          "correct": false
+        },
+        {
+          "text": "55",
+          "correct": true
+        },
+        {
+          "text": "65",
+          "correct": false
+        },
+        {
+          "text": "50",
+          "correct": false
+        }
+      ],
+      "topic": "Word Problems"
+    },
+    {
+      "id": 150,
+      "question": "There are 38 boys and 42 girls in a hall. How many children in all?",
+      "options": [
+        {
+          "text": "70",
+          "correct": false
+        },
+        {
+          "text": "90",
+          "correct": false
+        },
+        {
+          "text": "80",
+          "correct": true
+        },
+        {
+          "text": "4",
+          "correct": false
+        }
+      ],
+      "topic": "Word Problems"
     }
   ]
 }

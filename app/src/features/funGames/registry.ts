@@ -69,7 +69,7 @@ const SUBJECT_GAMES: FunGameDef[] = [
   createQuickMathGame({
     id: 'quick_math',
     title: '➕ Quick Maths',
-    description: 'Solve sums up to 20 as fast as you can!',
+    description: 'Solve sums up to 100 as fast as you can!',
   }),
   createHindiAksharGame({
     id: 'hindi_akshar',

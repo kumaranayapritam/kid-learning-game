@@ -22,7 +22,7 @@ export const ISLANDS: IslandDef[] = [
   {
     id: 'math',
     title: 'Math',
-    subtitle: 'Count, add, subtract, shapes',
+    subtitle: 'Count 1–100, add, subtract, shapes',
     emoji: '➕',
     gradient: 'linear-gradient(140deg, #17b890, #36c3a2)',
     to: '/subject/math',
@@ -85,7 +85,7 @@ export const ISLANDS: IslandDef[] = [
   {
     id: 'mental_math',
     title: 'Mental Math',
-    subtitle: 'Quick thinking & calculations',
+    subtitle: 'Quick calculations up to 100',
     emoji: '🧠',
     gradient: 'linear-gradient(140deg, #8e2de2, #4a00e0)',
     to: '/subject/mental_math',

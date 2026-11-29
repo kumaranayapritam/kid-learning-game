@@ -44,6 +44,8 @@ export function createQuizRoundsGame(
       let round = 0;
       let score = 0;
       let answered = false;
+      const playedRounds = new Set<string>();
+      const roundKey = (r: QuizRound) => `${r.prompt}||${r.visual}`;
 
       const finish = () => {
         const perfect = opts.rounds * POINTS_PER_ROUND;
@@ -64,7 +66,13 @@ export function createQuizRoundsGame(
         ctx.onScore(`Score: ${score}`);
         ctx.onFeedback('', 'neutral');
 
-        const data = opts.makeRound(ctx.rng, round);
+        // Re-roll rounds already played this game so a child never gets the
+        // same question twice in one run (bounded: tiny pools still work).
+        let data = opts.makeRound(ctx.rng, round);
+        for (let tries = 0; tries < 15 && playedRounds.has(roundKey(data)); tries += 1) {
+          data = opts.makeRound(ctx.rng, round);
+        }
+        playedRounds.add(roundKey(data));
         ctx.onPrompt(data.prompt);
         if (data.speak) ctx.speak(data.speak.text, data.speak.lang);
 

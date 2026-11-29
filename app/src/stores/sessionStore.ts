@@ -7,16 +7,12 @@ import { POINTS_PER_CORRECT, scoreToStars } from '../features/lesson/engine/scor
 import type { Question } from '../features/lesson/engine/types';
 import type { Rng } from '../services/rng';
 import { defaultRng, pickRandom } from '../services/rng';
+import { useSeenStore } from './seenStore';
+import { useUserStore } from './userStore';
 
-/**
- * Anti-repeat history per module, keyed by content fingerprint. Session
- * (page-lifetime) scoped, exactly like v1's state.moduleSeenHistory.
- */
-const moduleSeenHistory = new Map<string, Set<string>>();
-
-/** Forget which questions were seen (used on logout and in tests). */
+/** Forget which questions were seen, for every child (used in tests). */
 export function clearSeenHistory(): void {
-  moduleSeenHistory.clear();
+  useSeenStore.getState().clearAll();
 }
 
 export interface LessonFeedback {
@@ -65,12 +61,12 @@ export const useSessionStore = create<SessionState>()((set, get) => ({
     if (!module) return false;
 
     const bank = createQuestionBank(module, rng);
-    let seen = moduleSeenHistory.get(module.id);
-    if (!seen) {
-      seen = new Set();
-      moduleSeenHistory.set(module.id, seen);
-    }
-    const questions = pickQuestionsForSession(bank, seen, module.questions, rng);
+    // Per-child, persisted history: reopening the app keeps rotating content.
+    const profileId = useUserStore.getState().currentProfileId;
+    const seenStore = useSeenStore.getState();
+    const history = seenStore.getHistory(profileId, module.id);
+    const questions = pickQuestionsForSession(bank, history, module.questions, rng);
+    seenStore.setHistory(profileId, module.id, history);
 
     set({
       subjectId,

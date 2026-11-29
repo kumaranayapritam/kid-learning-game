@@ -21,6 +21,11 @@ interface QuestionBase {
    * modules like mental_quick_add).
    */
   dedupeKey?: string;
+  /**
+   * True for questions built fresh by a procedural generator (unlimited
+   * supply). The session picker balances these against authored ones.
+   */
+  procedural?: boolean;
 }
 
 export interface McqQuestion extends QuestionBase {

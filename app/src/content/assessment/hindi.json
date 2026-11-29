@@ -1311,6 +1311,374 @@
           "correct": false
         }
       ]
+    },
+    {
+      "id": 58,
+      "question": "\"पचास\" कितना होता है?",
+      "options": [
+        {
+          "text": "15",
+          "correct": false
+        },
+        {
+          "text": "40",
+          "correct": false
+        },
+        {
+          "text": "50",
+          "correct": true
+        },
+        {
+          "text": "60",
+          "correct": false
+        }
+      ],
+      "topic": "Hindi - Numbers"
+    },
+    {
+      "id": 59,
+      "question": "\"सौ\" कितना होता है?",
+      "options": [
+        {
+          "text": "10",
+          "correct": false
+        },
+        {
+          "text": "50",
+          "correct": false
+        },
+        {
+          "text": "90",
+          "correct": false
+        },
+        {
+          "text": "100",
+          "correct": true
+        }
+      ],
+      "topic": "Hindi - Numbers"
+    },
+    {
+      "id": 60,
+      "question": "\"तीस\" कितना होता है?",
+      "options": [
+        {
+          "text": "30",
+          "correct": true
+        },
+        {
+          "text": "13",
+          "correct": false
+        },
+        {
+          "text": "20",
+          "correct": false
+        },
+        {
+          "text": "40",
+          "correct": false
+        }
+      ],
+      "topic": "Hindi - Numbers"
+    },
+    {
+      "id": 61,
+      "question": "25 को हिन्दी में क्या कहते हैं?",
+      "options": [
+        {
+          "text": "पंद्रह",
+          "correct": false
+        },
+        {
+          "text": "पच्चीस",
+          "correct": true
+        },
+        {
+          "text": "बीस",
+          "correct": false
+        },
+        {
+          "text": "पैंतीस",
+          "correct": false
+        }
+      ],
+      "topic": "Hindi - Numbers"
+    },
+    {
+      "id": 62,
+      "question": "\"मीठा आम\" में विशेषण शब्द कौन-सा है?",
+      "options": [
+        {
+          "text": "आम",
+          "correct": false
+        },
+        {
+          "text": "फल",
+          "correct": false
+        },
+        {
+          "text": "मीठा",
+          "correct": true
+        },
+        {
+          "text": "पेड़",
+          "correct": false
+        }
+      ],
+      "topic": "Hindi - Grammar"
+    },
+    {
+      "id": 63,
+      "question": "\"मैं स्कूल जाता हूँ\" में सर्वनाम कौन-सा है?",
+      "options": [
+        {
+          "text": "स्कूल",
+          "correct": false
+        },
+        {
+          "text": "जाता",
+          "correct": false
+        },
+        {
+          "text": "हूँ",
+          "correct": false
+        },
+        {
+          "text": "मैं",
+          "correct": true
+        }
+      ],
+      "topic": "Hindi - Grammar"
+    },
+    {
+      "id": 64,
+      "question": "\"लड़का\" का स्त्रीलिंग क्या है?",
+      "options": [
+        {
+          "text": "लड़की",
+          "correct": true
+        },
+        {
+          "text": "लड़के",
+          "correct": false
+        },
+        {
+          "text": "बच्चा",
+          "correct": false
+        },
+        {
+          "text": "आदमी",
+          "correct": false
+        }
+      ],
+      "topic": "Hindi - Grammar"
+    },
+    {
+      "id": 65,
+      "question": "\"तितली\" का बहुवचन क्या है?",
+      "options": [
+        {
+          "text": "तितली",
+          "correct": false
+        },
+        {
+          "text": "तितलियाँ",
+          "correct": true
+        },
+        {
+          "text": "तितला",
+          "correct": false
+        },
+        {
+          "text": "फूल",
+          "correct": false
+        }
+      ],
+      "topic": "Hindi - Grammar"
+    },
+    {
+      "id": 66,
+      "question": "\"दिन\" का विलोम शब्द क्या है?",
+      "options": [
+        {
+          "text": "सुबह",
+          "correct": false
+        },
+        {
+          "text": "शाम",
+          "correct": false
+        },
+        {
+          "text": "रात",
+          "correct": true
+        },
+        {
+          "text": "धूप",
+          "correct": false
+        }
+      ],
+      "topic": "Hindi - Opposites"
+    },
+    {
+      "id": 67,
+      "question": "\"बड़ा\" का विलोम शब्द क्या है?",
+      "options": [
+        {
+          "text": "लंबा",
+          "correct": false
+        },
+        {
+          "text": "मोटा",
+          "correct": false
+        },
+        {
+          "text": "अच्छा",
+          "correct": false
+        },
+        {
+          "text": "छोटा",
+          "correct": true
+        }
+      ],
+      "topic": "Hindi - Opposites"
+    },
+    {
+      "id": 68,
+      "question": "फलों का राजा किसे कहते हैं?",
+      "options": [
+        {
+          "text": "आम",
+          "correct": true
+        },
+        {
+          "text": "सेब",
+          "correct": false
+        },
+        {
+          "text": "केला",
+          "correct": false
+        },
+        {
+          "text": "आलू",
+          "correct": false
+        }
+      ],
+      "topic": "Hindi - Fruits & Veg"
+    },
+    {
+      "id": 69,
+      "question": "इनमें से कौन-सी सब्ज़ी है?",
+      "options": [
+        {
+          "text": "सेब",
+          "correct": false
+        },
+        {
+          "text": "आलू",
+          "correct": true
+        },
+        {
+          "text": "केला",
+          "correct": false
+        },
+        {
+          "text": "अंगूर",
+          "correct": false
+        }
+      ],
+      "topic": "Hindi - Fruits & Veg"
+    },
+    {
+      "id": 70,
+      "question": "हमारा राष्ट्रीय पक्षी कौन-सा है?",
+      "options": [
+        {
+          "text": "कौआ",
+          "correct": false
+        },
+        {
+          "text": "तोता",
+          "correct": false
+        },
+        {
+          "text": "मोर",
+          "correct": true
+        },
+        {
+          "text": "कबूतर",
+          "correct": false
+        }
+      ],
+      "topic": "Hindi - Animals"
+    },
+    {
+      "id": 71,
+      "question": "जंगल का राजा किसे कहते हैं?",
+      "options": [
+        {
+          "text": "बंदर",
+          "correct": false
+        },
+        {
+          "text": "खरगोश",
+          "correct": false
+        },
+        {
+          "text": "गाय",
+          "correct": false
+        },
+        {
+          "text": "शेर",
+          "correct": true
+        }
+      ],
+      "topic": "Hindi - Animals"
+    },
+    {
+      "id": 72,
+      "question": "एक सप्ताह में कितने दिन होते हैं?",
+      "options": [
+        {
+          "text": "7",
+          "correct": true
+        },
+        {
+          "text": "5",
+          "correct": false
+        },
+        {
+          "text": "10",
+          "correct": false
+        },
+        {
+          "text": "12",
+          "correct": false
+        }
+      ],
+      "topic": "Hindi - General Knowledge"
+    },
+    {
+      "id": 73,
+      "question": "एक वर्ष में कितने महीने होते हैं?",
+      "options": [
+        {
+          "text": "7",
+          "correct": false
+        },
+        {
+          "text": "12",
+          "correct": true
+        },
+        {
+          "text": "10",
+          "correct": false
+        },
+        {
+          "text": "24",
+          "correct": false
+        }
+      ],
+      "topic": "Hindi - General Knowledge"
     }
   ]
 }

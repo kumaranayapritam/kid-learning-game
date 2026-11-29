@@ -486,7 +486,7 @@
     },
     {
       "id": 22,
-      "question": "The cat can?",
+      "question": "Pick the action word: The cat can ___.",
       "options": [
         {
           "text": "Jump",
@@ -2001,6 +2001,466 @@
           "correct": false
         }
       ]
+    },
+    {
+      "id": 88,
+      "question": "Rohan is my friend. ___ plays cricket.",
+      "options": [
+        {
+          "text": "He",
+          "correct": true
+        },
+        {
+          "text": "She",
+          "correct": false
+        },
+        {
+          "text": "It",
+          "correct": false
+        },
+        {
+          "text": "We",
+          "correct": false
+        }
+      ],
+      "topic": "Grammar: Pronouns"
+    },
+    {
+      "id": 89,
+      "question": "Meera is singing. ___ has a sweet voice.",
+      "options": [
+        {
+          "text": "He",
+          "correct": false
+        },
+        {
+          "text": "She",
+          "correct": true
+        },
+        {
+          "text": "It",
+          "correct": false
+        },
+        {
+          "text": "They",
+          "correct": false
+        }
+      ],
+      "topic": "Grammar: Pronouns"
+    },
+    {
+      "id": 90,
+      "question": "Look at the puppy. ___ is sleeping.",
+      "options": [
+        {
+          "text": "He",
+          "correct": false
+        },
+        {
+          "text": "She",
+          "correct": false
+        },
+        {
+          "text": "It",
+          "correct": true
+        },
+        {
+          "text": "We",
+          "correct": false
+        }
+      ],
+      "topic": "Grammar: Pronouns"
+    },
+    {
+      "id": 91,
+      "question": "Aarav and I are classmates. ___ sit together.",
+      "options": [
+        {
+          "text": "He",
+          "correct": false
+        },
+        {
+          "text": "It",
+          "correct": false
+        },
+        {
+          "text": "She",
+          "correct": false
+        },
+        {
+          "text": "We",
+          "correct": true
+        }
+      ],
+      "topic": "Grammar: Pronouns"
+    },
+    {
+      "id": 92,
+      "question": "The birds are in the nest. ___ are chirping.",
+      "options": [
+        {
+          "text": "They",
+          "correct": true
+        },
+        {
+          "text": "It",
+          "correct": false
+        },
+        {
+          "text": "He",
+          "correct": false
+        },
+        {
+          "text": "She",
+          "correct": false
+        }
+      ],
+      "topic": "Grammar: Pronouns"
+    },
+    {
+      "id": 93,
+      "question": "___ is a book in my hand right here.",
+      "options": [
+        {
+          "text": "That",
+          "correct": false
+        },
+        {
+          "text": "This",
+          "correct": true
+        },
+        {
+          "text": "Those",
+          "correct": false
+        },
+        {
+          "text": "They",
+          "correct": false
+        }
+      ],
+      "topic": "Grammar: This / That"
+    },
+    {
+      "id": 94,
+      "question": "___ are stars far up in the sky.",
+      "options": [
+        {
+          "text": "These",
+          "correct": false
+        },
+        {
+          "text": "This",
+          "correct": false
+        },
+        {
+          "text": "Those",
+          "correct": true
+        },
+        {
+          "text": "That",
+          "correct": false
+        }
+      ],
+      "topic": "Grammar: This / That"
+    },
+    {
+      "id": 95,
+      "question": "___ are my crayons on my desk.",
+      "options": [
+        {
+          "text": "Those",
+          "correct": false
+        },
+        {
+          "text": "This",
+          "correct": false
+        },
+        {
+          "text": "That",
+          "correct": false
+        },
+        {
+          "text": "These",
+          "correct": true
+        }
+      ],
+      "topic": "Grammar: This / That"
+    },
+    {
+      "id": 96,
+      "question": "I ___ a student of Class 1.",
+      "options": [
+        {
+          "text": "am",
+          "correct": true
+        },
+        {
+          "text": "is",
+          "correct": false
+        },
+        {
+          "text": "are",
+          "correct": false
+        },
+        {
+          "text": "has",
+          "correct": false
+        }
+      ],
+      "topic": "Grammar: Is / Am / Are"
+    },
+    {
+      "id": 97,
+      "question": "They ___ playing in the park.",
+      "options": [
+        {
+          "text": "is",
+          "correct": false
+        },
+        {
+          "text": "are",
+          "correct": true
+        },
+        {
+          "text": "am",
+          "correct": false
+        },
+        {
+          "text": "has",
+          "correct": false
+        }
+      ],
+      "topic": "Grammar: Is / Am / Are"
+    },
+    {
+      "id": 98,
+      "question": "An elephant ___ a long trunk.",
+      "options": [
+        {
+          "text": "have",
+          "correct": false
+        },
+        {
+          "text": "are",
+          "correct": false
+        },
+        {
+          "text": "has",
+          "correct": true
+        },
+        {
+          "text": "am",
+          "correct": false
+        }
+      ],
+      "topic": "Grammar: Has / Have"
+    },
+    {
+      "id": 99,
+      "question": "We ___ two eyes and two ears.",
+      "options": [
+        {
+          "text": "has",
+          "correct": false
+        },
+        {
+          "text": "is",
+          "correct": false
+        },
+        {
+          "text": "am",
+          "correct": false
+        },
+        {
+          "text": "have",
+          "correct": true
+        }
+      ],
+      "topic": "Grammar: Has / Have"
+    },
+    {
+      "id": 100,
+      "question": "Which mark goes at the end: \"Where is my bag___\"",
+      "options": [
+        {
+          "text": "?",
+          "correct": true
+        },
+        {
+          "text": ".",
+          "correct": false
+        },
+        {
+          "text": ",",
+          "correct": false
+        },
+        {
+          "text": "!",
+          "correct": false
+        }
+      ],
+      "topic": "Punctuation"
+    },
+    {
+      "id": 101,
+      "question": "Which mark goes at the end: \"I love my family___\"",
+      "options": [
+        {
+          "text": "?",
+          "correct": false
+        },
+        {
+          "text": ".",
+          "correct": true
+        },
+        {
+          "text": ",",
+          "correct": false
+        },
+        {
+          "text": "!",
+          "correct": false
+        }
+      ],
+      "topic": "Punctuation"
+    },
+    {
+      "id": 102,
+      "question": "Every sentence starts with a ___ letter.",
+      "options": [
+        {
+          "text": "Small",
+          "correct": false
+        },
+        {
+          "text": "Number",
+          "correct": false
+        },
+        {
+          "text": "Capital",
+          "correct": true
+        },
+        {
+          "text": "Silent",
+          "correct": false
+        }
+      ],
+      "topic": "Punctuation"
+    },
+    {
+      "id": 103,
+      "question": "Use ___ before \"umbrella\".",
+      "options": [
+        {
+          "text": "a",
+          "correct": false
+        },
+        {
+          "text": "the",
+          "correct": false
+        },
+        {
+          "text": "no article",
+          "correct": false
+        },
+        {
+          "text": "an",
+          "correct": true
+        }
+      ],
+      "topic": "Grammar: Articles"
+    },
+    {
+      "id": 104,
+      "question": "Use ___ before \"sun\" (there is only one).",
+      "options": [
+        {
+          "text": "the",
+          "correct": true
+        },
+        {
+          "text": "a",
+          "correct": false
+        },
+        {
+          "text": "an",
+          "correct": false
+        },
+        {
+          "text": "no article",
+          "correct": false
+        }
+      ],
+      "topic": "Grammar: Articles"
+    },
+    {
+      "id": 105,
+      "question": "Read: \"Sam has a blue kite. It flies high in the sky.\" What colour is the kite?",
+      "options": [
+        {
+          "text": "Red",
+          "correct": false
+        },
+        {
+          "text": "Blue",
+          "correct": true
+        },
+        {
+          "text": "Yellow",
+          "correct": false
+        },
+        {
+          "text": "Green",
+          "correct": false
+        }
+      ],
+      "topic": "Prose Comprehension"
+    },
+    {
+      "id": 106,
+      "question": "Read: \"Ria drinks warm milk every morning.\" When does Ria drink milk?",
+      "options": [
+        {
+          "text": "Night",
+          "correct": false
+        },
+        {
+          "text": "Afternoon",
+          "correct": false
+        },
+        {
+          "text": "Morning",
+          "correct": true
+        },
+        {
+          "text": "Midnight",
+          "correct": false
+        }
+      ],
+      "topic": "Prose Comprehension"
+    },
+    {
+      "id": 107,
+      "question": "In \"A sweet mango\", which word describes the mango?",
+      "options": [
+        {
+          "text": "mango",
+          "correct": false
+        },
+        {
+          "text": "a",
+          "correct": false
+        },
+        {
+          "text": "none",
+          "correct": false
+        },
+        {
+          "text": "sweet",
+          "correct": true
+        }
+      ],
+      "topic": "Grammar: Adjectives"
     }
   ]
 }

@@ -2,14 +2,42 @@ import type { LessonModule } from '../../../../content/schema';
 import type { Rng } from '../../../../services/rng';
 import { shuffle } from '../../../../services/rng';
 import type { Question } from '../types';
+import { generateProceduralItems, proceduralKey } from './procedural';
 import { makeQuestionId } from './support';
 
 type ScienceMcqModule = Extract<LessonModule, { type: 'scienceMcq' }>;
 type RhymeCompleteModule = Extract<LessonModule, { type: 'rhymeComplete' }>;
 type HindiPoemModule = Extract<LessonModule, { type: 'hindiPoem' }>;
 
-/** Generic authored-MCQ generator (science, GK, computer, mental math, …). */
+/** Fresh generated questions added per session for modules with generators. */
+export const PROCEDURAL_PER_SESSION = 60;
+
+/**
+ * Generic authored-MCQ generator (science, GK, computer, mental math, …).
+ * Modules that list `generators` also get a fresh batch of procedurally
+ * generated questions every session (unlimited variety for number topics).
+ */
 export function generateScienceMcqBank(module: ScienceMcqModule, rng: Rng): Question[] {
+  const authored = generateAuthoredMcqs(module, rng);
+  if (!module.generators?.length) return authored;
+  const exclude = new Set(module.items.map((i) => i.question));
+  const generated = generateProceduralItems(module.generators, rng, PROCEDURAL_PER_SESSION, exclude);
+  return [
+    ...authored,
+    ...generated.map((item, gi) => ({
+      id: makeQuestionId(module.id, 'gen', gi),
+      kind: 'mcq' as const,
+      prompt: item.question,
+      visual: item.visual,
+      answer: item.answer,
+      options: item.options,
+      dedupeKey: proceduralKey(item),
+      procedural: true,
+    })),
+  ];
+}
+
+function generateAuthoredMcqs(module: ScienceMcqModule, rng: Rng): Question[] {
   return module.items.map((item, ii) => ({
     id: makeQuestionId(module.id, ii),
     kind: 'mcq' as const,

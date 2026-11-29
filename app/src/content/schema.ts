@@ -53,6 +53,8 @@ export const lessonModuleSchema = z.discriminatedUnion('type', [
     ...moduleBase,
     type: z.literal('counting'),
     questions: z.number().int().positive(),
+    minCount: z.number().int().positive().optional(),
+    maxCount: z.number().int().positive().optional(),
     items: z.array(z.string().min(1)).min(1),
   }),
   z.strictObject({
@@ -160,6 +162,11 @@ export const lessonModuleSchema = z.discriminatedUnion('type', [
     ...moduleBase,
     type: z.literal('scienceMcq'),
     questions: z.number().int().positive(),
+    /**
+     * Names of procedural generators (features/lesson/engine/generators/
+     * procedural.ts) mixed in with the authored items every session.
+     */
+    generators: z.array(z.string().min(1)).min(1).optional(),
     items: z
       .array(
         z.strictObject({

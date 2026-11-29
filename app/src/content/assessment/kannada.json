@@ -1288,6 +1288,351 @@
           "correct": false
         }
       ]
+    },
+    {
+      "id": 57,
+      "question": "What is \"ಇಪ್ಪತ್ತು\" (ippattu)?",
+      "options": [
+        {
+          "text": "10",
+          "correct": false
+        },
+        {
+          "text": "20",
+          "correct": true
+        },
+        {
+          "text": "30",
+          "correct": false
+        },
+        {
+          "text": "2",
+          "correct": false
+        }
+      ],
+      "topic": "Kannada - Numbers"
+    },
+    {
+      "id": 58,
+      "question": "What is \"ಐವತ್ತು\" (aivattu)?",
+      "options": [
+        {
+          "text": "15",
+          "correct": false
+        },
+        {
+          "text": "40",
+          "correct": false
+        },
+        {
+          "text": "50",
+          "correct": true
+        },
+        {
+          "text": "60",
+          "correct": false
+        }
+      ],
+      "topic": "Kannada - Numbers"
+    },
+    {
+      "id": 59,
+      "question": "What is \"ನೂರು\" (nooru)?",
+      "options": [
+        {
+          "text": "10",
+          "correct": false
+        },
+        {
+          "text": "50",
+          "correct": false
+        },
+        {
+          "text": "90",
+          "correct": false
+        },
+        {
+          "text": "100",
+          "correct": true
+        }
+      ],
+      "topic": "Kannada - Numbers"
+    },
+    {
+      "id": 60,
+      "question": "What is \"ಮೂವತ್ತು\" (moovattu)?",
+      "options": [
+        {
+          "text": "30",
+          "correct": true
+        },
+        {
+          "text": "20",
+          "correct": false
+        },
+        {
+          "text": "40",
+          "correct": false
+        },
+        {
+          "text": "13",
+          "correct": false
+        }
+      ],
+      "topic": "Kannada - Numbers"
+    },
+    {
+      "id": 61,
+      "question": "What is \"ಹತ್ತು\" (hattu)?",
+      "options": [
+        {
+          "text": "1",
+          "correct": false
+        },
+        {
+          "text": "10",
+          "correct": true
+        },
+        {
+          "text": "20",
+          "correct": false
+        },
+        {
+          "text": "100",
+          "correct": false
+        }
+      ],
+      "topic": "Kannada - Numbers"
+    },
+    {
+      "id": 62,
+      "question": "What is \"ಆನೆ\" (aane) in English?",
+      "options": [
+        {
+          "text": "Lion",
+          "correct": false
+        },
+        {
+          "text": "Tiger",
+          "correct": false
+        },
+        {
+          "text": "Elephant",
+          "correct": true
+        },
+        {
+          "text": "Dog",
+          "correct": false
+        }
+      ],
+      "topic": "Kannada - Animals"
+    },
+    {
+      "id": 63,
+      "question": "What is \"ಹುಲಿ\" (huli) in English?",
+      "options": [
+        {
+          "text": "Lion",
+          "correct": false
+        },
+        {
+          "text": "Bear",
+          "correct": false
+        },
+        {
+          "text": "Deer",
+          "correct": false
+        },
+        {
+          "text": "Tiger",
+          "correct": true
+        }
+      ],
+      "topic": "Kannada - Animals"
+    },
+    {
+      "id": 64,
+      "question": "What is \"ಕೋತಿ\" (koti) in English?",
+      "options": [
+        {
+          "text": "Monkey",
+          "correct": true
+        },
+        {
+          "text": "Cat",
+          "correct": false
+        },
+        {
+          "text": "Cow",
+          "correct": false
+        },
+        {
+          "text": "Horse",
+          "correct": false
+        }
+      ],
+      "topic": "Kannada - Animals"
+    },
+    {
+      "id": 65,
+      "question": "What is \"ಹಸು\" (hasu) in English?",
+      "options": [
+        {
+          "text": "Goat",
+          "correct": false
+        },
+        {
+          "text": "Cow",
+          "correct": true
+        },
+        {
+          "text": "Sheep",
+          "correct": false
+        },
+        {
+          "text": "Dog",
+          "correct": false
+        }
+      ],
+      "topic": "Kannada - Animals"
+    },
+    {
+      "id": 66,
+      "question": "What is \"ಕೆಂಪು\" (kempu)?",
+      "options": [
+        {
+          "text": "Blue",
+          "correct": false
+        },
+        {
+          "text": "Green",
+          "correct": false
+        },
+        {
+          "text": "Red",
+          "correct": true
+        },
+        {
+          "text": "Yellow",
+          "correct": false
+        }
+      ],
+      "topic": "Kannada - Colors"
+    },
+    {
+      "id": 67,
+      "question": "What is \"ಹಳದಿ\" (haladi)?",
+      "options": [
+        {
+          "text": "Red",
+          "correct": false
+        },
+        {
+          "text": "Black",
+          "correct": false
+        },
+        {
+          "text": "White",
+          "correct": false
+        },
+        {
+          "text": "Yellow",
+          "correct": true
+        }
+      ],
+      "topic": "Kannada - Colors"
+    },
+    {
+      "id": 68,
+      "question": "What is \"ಹಸಿರು\" (hasiru)?",
+      "options": [
+        {
+          "text": "Green",
+          "correct": true
+        },
+        {
+          "text": "Blue",
+          "correct": false
+        },
+        {
+          "text": "Orange",
+          "correct": false
+        },
+        {
+          "text": "Pink",
+          "correct": false
+        }
+      ],
+      "topic": "Kannada - Colors"
+    },
+    {
+      "id": 69,
+      "question": "What is \"ಅಮ್ಮ\" (amma) in English?",
+      "options": [
+        {
+          "text": "Father",
+          "correct": false
+        },
+        {
+          "text": "Mother",
+          "correct": true
+        },
+        {
+          "text": "Sister",
+          "correct": false
+        },
+        {
+          "text": "Brother",
+          "correct": false
+        }
+      ],
+      "topic": "Kannada - Family"
+    },
+    {
+      "id": 70,
+      "question": "What is \"ಅಪ್ಪ\" (appa) in English?",
+      "options": [
+        {
+          "text": "Mother",
+          "correct": false
+        },
+        {
+          "text": "Uncle",
+          "correct": false
+        },
+        {
+          "text": "Father",
+          "correct": true
+        },
+        {
+          "text": "Grandfather",
+          "correct": false
+        }
+      ],
+      "topic": "Kannada - Family"
+    },
+    {
+      "id": 71,
+      "question": "Opposite of \"ದೊಡ್ಡ\" (big) in Kannada is ___.",
+      "options": [
+        {
+          "text": "ಉದ್ದ (tall)",
+          "correct": false
+        },
+        {
+          "text": "ಹೊಸ (new)",
+          "correct": false
+        },
+        {
+          "text": "ಒಳ್ಳೆಯ (good)",
+          "correct": false
+        },
+        {
+          "text": "ಚಿಕ್ಕ (small)",
+          "correct": true
+        }
+      ],
+      "topic": "Kannada - Opposites"
     }
   ]
 }

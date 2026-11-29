@@ -704,6 +704,18 @@
   line-height: 1;
 }
 
+.ws-eggs--many {
+  gap: 6px;
+}
+
+.ws-eggs--many .ws-egg {
+  font-size: 0.75rem;
+}
+
+.ws-eggs--many .ws-egg-group {
+  padding: 3px 4px;
+}
+
 .ws-to {
   display: inline-grid;
   grid-template-columns: repeat(2, 64px);

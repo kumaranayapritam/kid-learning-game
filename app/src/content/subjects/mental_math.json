@@ -2,12 +2,13 @@
   "id": "mental_math",
   "name": "Mental Math",
   "icon": "🧠",
-  "description": "Quick thinking, mental calculations, and number sense.",
+  "description": "Quick thinking, mental calculations (1–100), and number sense.",
   "modules": [
     {
       "id": "mental_quick_add",
-      "title": "Quick Addition (Single Digit)",
+      "title": "Quick Addition (1 to 100)",
       "type": "scienceMcq",
+      "generators": ["quickAdd"],
       "questions": 10,
       "items": [
         {
@@ -114,13 +115,84 @@
           "answer": "4",
           "options": ["4", "3", "5", "6"],
           "image": "images/words/1F420.svg"
+        },
+        {
+          "question": "20 + 30 = ?",
+          "visual": "🔢",
+          "answer": "50",
+          "options": ["50", "40", "60", "23"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "40 + 50 = ?",
+          "visual": "🔢",
+          "answer": "90",
+          "options": ["90", "80", "100", "70"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "60 + 40 = ?",
+          "visual": "🔢",
+          "answer": "100",
+          "options": ["100", "90", "80", "70"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "35 + 5 = ?",
+          "visual": "🔢",
+          "answer": "40",
+          "options": ["40", "39", "45", "30"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "48 + 2 = ?",
+          "visual": "🔢",
+          "answer": "50",
+          "options": ["50", "49", "52", "46"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "64 + 10 = ?",
+          "visual": "🔢",
+          "answer": "74",
+          "options": ["74", "65", "84", "54"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "77 + 20 = ?",
+          "visual": "🔢",
+          "answer": "97",
+          "options": ["97", "87", "99", "57"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "82 + 8 = ?",
+          "visual": "🔢",
+          "answer": "90",
+          "options": ["90", "88", "92", "89"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "91 + 9 = ?",
+          "visual": "🔢",
+          "answer": "100",
+          "options": ["100", "99", "90", "98"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "53 + 30 = ?",
+          "visual": "🔢",
+          "answer": "83",
+          "options": ["83", "73", "93", "56"],
+          "image": "images/words/1F522.svg"
         }
       ]
     },
     {
       "id": "mental_quick_subtract",
-      "title": "Quick Subtraction (Single Digit)",
+      "title": "Quick Subtraction (1 to 100)",
       "type": "scienceMcq",
+      "generators": ["quickSub"],
       "questions": 10,
       "items": [
         {
@@ -227,13 +299,84 @@
           "answer": "3",
           "options": ["3", "2", "4", "5"],
           "image": "images/words/1F36D.svg"
+        },
+        {
+          "question": "50 - 10 = ?",
+          "visual": "🔢",
+          "answer": "40",
+          "options": ["40", "30", "60", "45"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "80 - 30 = ?",
+          "visual": "🔢",
+          "answer": "50",
+          "options": ["50", "40", "60", "70"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "100 - 20 = ?",
+          "visual": "🔢",
+          "answer": "80",
+          "options": ["80", "70", "90", "60"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "100 - 50 = ?",
+          "visual": "🔢",
+          "answer": "50",
+          "options": ["50", "40", "60", "10"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "45 - 5 = ?",
+          "visual": "🔢",
+          "answer": "40",
+          "options": ["40", "35", "50", "41"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "67 - 7 = ?",
+          "visual": "🔢",
+          "answer": "60",
+          "options": ["60", "50", "70", "61"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "74 - 10 = ?",
+          "visual": "🔢",
+          "answer": "64",
+          "options": ["64", "54", "84", "73"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "95 - 30 = ?",
+          "visual": "🔢",
+          "answer": "65",
+          "options": ["65", "55", "75", "60"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "88 - 8 = ?",
+          "visual": "🔢",
+          "answer": "80",
+          "options": ["80", "70", "89", "78"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "100 - 1 = ?",
+          "visual": "🔢",
+          "answer": "99",
+          "options": ["99", "98", "90", "101"],
+          "image": "images/words/1F522.svg"
         }
       ]
     },
     {
       "id": "mental_number_bonds_10",
-      "title": "Number Bonds to 10",
+      "title": "Number Bonds (10, 20 & 100)",
       "type": "scienceMcq",
+      "generators": ["numberBonds"],
       "questions": 10,
       "items": [
         {
@@ -340,13 +483,84 @@
           "answer": "1",
           "options": ["1", "2", "0", "3"],
           "image": "images/words/1F9E9.svg"
+        },
+        {
+          "question": "12 + ___ = 20",
+          "visual": "🧩",
+          "answer": "8",
+          "options": ["8", "6", "10", "9"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "15 + ___ = 20",
+          "visual": "🧩",
+          "answer": "5",
+          "options": ["5", "4", "6", "10"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "20 + ___ = 50",
+          "visual": "🧩",
+          "answer": "30",
+          "options": ["30", "20", "40", "10"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "50 + ___ = 100",
+          "visual": "🧩",
+          "answer": "50",
+          "options": ["50", "40", "60", "10"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "60 + ___ = 100",
+          "visual": "🧩",
+          "answer": "40",
+          "options": ["40", "30", "50", "60"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "70 + ___ = 100",
+          "visual": "🧩",
+          "answer": "30",
+          "options": ["30", "20", "40", "70"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "80 + ___ = 100",
+          "visual": "🧩",
+          "answer": "20",
+          "options": ["20", "10", "30", "80"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "90 + ___ = 100",
+          "visual": "🧩",
+          "answer": "10",
+          "options": ["10", "20", "1", "9"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "40 + ___ = 100",
+          "visual": "🧩",
+          "answer": "60",
+          "options": ["60", "50", "70", "40"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "25 + ___ = 100",
+          "visual": "🧩",
+          "answer": "75",
+          "options": ["75", "65", "85", "50"],
+          "image": "images/words/1F9EE.svg"
         }
       ]
     },
     {
       "id": "mental_doubling",
-      "title": "Doubling Numbers",
+      "title": "Doubling Numbers (up to 100)",
       "type": "scienceMcq",
+      "generators": ["doubling"],
       "questions": 10,
       "items": [
         {
@@ -453,13 +667,98 @@
           "answer": "12",
           "options": ["12", "11", "13", "10"],
           "image": "images/words/1F450.svg"
+        },
+        {
+          "question": "Double of 12 = ?",
+          "visual": "🎲",
+          "answer": "24",
+          "options": ["24", "22", "26", "14"],
+          "image": "images/words/1F3B2.svg"
+        },
+        {
+          "question": "Double of 15 = ?",
+          "visual": "🎲",
+          "answer": "30",
+          "options": ["30", "25", "35", "20"],
+          "image": "images/words/1F3B2.svg"
+        },
+        {
+          "question": "Double of 20 = ?",
+          "visual": "🎲",
+          "answer": "40",
+          "options": ["40", "30", "50", "20"],
+          "image": "images/words/1F3B2.svg"
+        },
+        {
+          "question": "Double of 25 = ?",
+          "visual": "🎲",
+          "answer": "50",
+          "options": ["50", "45", "55", "40"],
+          "image": "images/words/1F3B2.svg"
+        },
+        {
+          "question": "Double of 30 = ?",
+          "visual": "🎲",
+          "answer": "60",
+          "options": ["60", "50", "70", "33"],
+          "image": "images/words/1F3B2.svg"
+        },
+        {
+          "question": "Double of 35 = ?",
+          "visual": "🎲",
+          "answer": "70",
+          "options": ["70", "65", "75", "60"],
+          "image": "images/words/1F3B2.svg"
+        },
+        {
+          "question": "Double of 40 = ?",
+          "visual": "🎲",
+          "answer": "80",
+          "options": ["80", "70", "90", "60"],
+          "image": "images/words/1F3B2.svg"
+        },
+        {
+          "question": "Double of 45 = ?",
+          "visual": "🎲",
+          "answer": "90",
+          "options": ["90", "85", "95", "80"],
+          "image": "images/words/1F3B2.svg"
+        },
+        {
+          "question": "Double of 50 = ?",
+          "visual": "🎲",
+          "answer": "100",
+          "options": ["100", "90", "80", "55"],
+          "image": "images/words/1F3B2.svg"
+        },
+        {
+          "question": "25 + 25 = ?",
+          "visual": "🎲",
+          "answer": "50",
+          "options": ["50", "45", "55", "40"],
+          "image": "images/words/1F3B2.svg"
+        },
+        {
+          "question": "40 + 40 = ?",
+          "visual": "🎲",
+          "answer": "80",
+          "options": ["80", "70", "90", "60"],
+          "image": "images/words/1F3B2.svg"
+        },
+        {
+          "question": "50 + 50 = ?",
+          "visual": "🎲",
+          "answer": "100",
+          "options": ["100", "90", "80", "110"],
+          "image": "images/words/1F3B2.svg"
         }
       ]
     },
     {
       "id": "mental_one_more_less",
-      "title": "One More / One Less",
+      "title": "One More / One Less (1–100)",
       "type": "scienceMcq",
+      "generators": ["oneMoreLess"],
       "questions": 10,
       "items": [
         {
@@ -565,6 +864,76 @@
           "visual": "🎠",
           "answer": "19",
           "options": ["19", "17", "20", "18"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "One more than 29 = ?",
+          "visual": "🎠",
+          "answer": "30",
+          "options": ["30", "28", "31", "20"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "One less than 40 = ?",
+          "visual": "🎠",
+          "answer": "39",
+          "options": ["39", "41", "38", "30"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "One more than 59 = ?",
+          "visual": "🎠",
+          "answer": "60",
+          "options": ["60", "58", "61", "50"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "One less than 70 = ?",
+          "visual": "🎠",
+          "answer": "69",
+          "options": ["69", "71", "68", "60"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "One more than 89 = ?",
+          "visual": "🎠",
+          "answer": "90",
+          "options": ["90", "88", "91", "80"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "One less than 100 = ?",
+          "visual": "🎠",
+          "answer": "99",
+          "options": ["99", "98", "101", "90"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "One more than 99 = ?",
+          "visual": "🎠",
+          "answer": "100",
+          "options": ["100", "98", "90", "101"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "10 more than 55 = ?",
+          "visual": "🎠",
+          "answer": "65",
+          "options": ["65", "45", "56", "75"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "10 less than 84 = ?",
+          "visual": "🎠",
+          "answer": "74",
+          "options": ["74", "94", "83", "64"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "10 more than 90 = ?",
+          "visual": "🎠",
+          "answer": "100",
+          "options": ["100", "80", "91", "99"],
           "image": "images/words/1F3A0.svg"
         }
       ]
@@ -909,8 +1278,9 @@
     },
     {
       "id": "mental_skip_counting",
-      "title": "Skip Counting (2s, 5s, 10s)",
+      "title": "Skip Counting (2s, 5s, 10s to 100)",
       "type": "scienceMcq",
+      "generators": ["skipCount"],
       "questions": 10,
       "items": [
         {
@@ -1017,13 +1387,70 @@
           "answer": "12",
           "options": ["12", "11", "13", "9"],
           "image": "images/words/1F430.svg"
+        },
+        {
+          "question": "Count by 2: 46, 48, 50, ___",
+          "visual": "🐸",
+          "answer": "52",
+          "options": ["52", "51", "54", "49"],
+          "image": "images/words/1F438.svg"
+        },
+        {
+          "question": "Count by 2: 94, 96, 98, ___",
+          "visual": "🐸",
+          "answer": "100",
+          "options": ["100", "99", "97", "92"],
+          "image": "images/words/1F438.svg"
+        },
+        {
+          "question": "Count by 5: 65, 70, 75, ___",
+          "visual": "🐸",
+          "answer": "80",
+          "options": ["80", "78", "85", "76"],
+          "image": "images/words/1F438.svg"
+        },
+        {
+          "question": "Count by 5: 85, 90, 95, ___",
+          "visual": "🐸",
+          "answer": "100",
+          "options": ["100", "96", "99", "105"],
+          "image": "images/words/1F438.svg"
+        },
+        {
+          "question": "Count by 10: 60, 70, 80, ___",
+          "visual": "🐸",
+          "answer": "90",
+          "options": ["90", "85", "100", "75"],
+          "image": "images/words/1F438.svg"
+        },
+        {
+          "question": "Count by 10: 70, 80, 90, ___",
+          "visual": "🐸",
+          "answer": "100",
+          "options": ["100", "95", "99", "85"],
+          "image": "images/words/1F438.svg"
+        },
+        {
+          "question": "Backward by 10: 100, 90, 80, ___",
+          "visual": "🐸",
+          "answer": "70",
+          "options": ["70", "75", "60", "85"],
+          "image": "images/words/1F438.svg"
+        },
+        {
+          "question": "Backward by 5: 90, 85, 80, ___",
+          "visual": "🐸",
+          "answer": "75",
+          "options": ["75", "70", "78", "82"],
+          "image": "images/words/1F438.svg"
         }
       ]
     },
     {
       "id": "mental_comparison",
-      "title": "Quick Comparison",
+      "title": "Quick Comparison (1–100)",
       "type": "scienceMcq",
+      "generators": ["compare", "biggestSmallest"],
       "questions": 10,
       "items": [
         {
@@ -1130,13 +1557,70 @@
           "answer": "Equal",
           "options": ["Equal", "Bigger", "Smaller", "Different"],
           "image": "images/words/1F418.svg"
+        },
+        {
+          "question": "Which is bigger: 38 or 83?",
+          "visual": "⚖",
+          "answer": "83",
+          "options": ["83", "38", "Same", "Both"],
+          "image": "images/words/2696.svg"
+        },
+        {
+          "question": "Which is smaller: 64 or 46?",
+          "visual": "⚖",
+          "answer": "46",
+          "options": ["46", "64", "Same", "Both"],
+          "image": "images/words/2696.svg"
+        },
+        {
+          "question": "Which is bigger: 99 or 100?",
+          "visual": "⚖",
+          "answer": "100",
+          "options": ["100", "99", "Same", "Both"],
+          "image": "images/words/2696.svg"
+        },
+        {
+          "question": "Which is smaller: 72 or 27?",
+          "visual": "⚖",
+          "answer": "27",
+          "options": ["27", "72", "Same", "Both"],
+          "image": "images/words/2696.svg"
+        },
+        {
+          "question": "56 is ___ than 65",
+          "visual": "⚖",
+          "answer": "Smaller",
+          "options": ["Smaller", "Bigger", "Equal", "Same"],
+          "image": "images/words/2696.svg"
+        },
+        {
+          "question": "91 is ___ than 19",
+          "visual": "⚖",
+          "answer": "Bigger",
+          "options": ["Bigger", "Smaller", "Equal", "Same"],
+          "image": "images/words/2696.svg"
+        },
+        {
+          "question": "100 is ___ than 90",
+          "visual": "⚖",
+          "answer": "Bigger",
+          "options": ["Bigger", "Smaller", "Equal", "Same"],
+          "image": "images/words/2696.svg"
+        },
+        {
+          "question": "80 is ___ to 8 tens",
+          "visual": "⚖",
+          "answer": "Equal",
+          "options": ["Equal", "Bigger", "Smaller", "Different"],
+          "image": "images/words/2696.svg"
         }
       ]
     },
     {
       "id": "mental_missing_numbers",
-      "title": "Missing Numbers in Pattern",
+      "title": "Missing Numbers in Pattern (1–100)",
       "type": "scienceMcq",
+      "generators": ["numberPattern"],
       "questions": 10,
       "items": [
         {
@@ -1243,13 +1727,70 @@
           "answer": "20",
           "options": ["20", "19", "21", "18"],
           "image": "images/words/1F682.svg"
+        },
+        {
+          "question": "48, 49, ___, 51, 52",
+          "visual": "🚂",
+          "answer": "50",
+          "options": ["50", "49", "51", "48"],
+          "image": "images/words/1F682.svg"
+        },
+        {
+          "question": "67, 68, ___, 70, 71",
+          "visual": "🚂",
+          "answer": "69",
+          "options": ["69", "68", "70", "66"],
+          "image": "images/words/1F682.svg"
+        },
+        {
+          "question": "88, 89, 90, ___, 92",
+          "visual": "🚂",
+          "answer": "91",
+          "options": ["91", "90", "92", "89"],
+          "image": "images/words/1F682.svg"
+        },
+        {
+          "question": "97, 98, ___, 100",
+          "visual": "🚂",
+          "answer": "99",
+          "options": ["99", "98", "100", "97"],
+          "image": "images/words/1F682.svg"
+        },
+        {
+          "question": "30, 40, ___, 60, 70",
+          "visual": "🚂",
+          "answer": "50",
+          "options": ["50", "45", "55", "40"],
+          "image": "images/words/1F682.svg"
+        },
+        {
+          "question": "70, 80, ___, 100",
+          "visual": "🚂",
+          "answer": "90",
+          "options": ["90", "85", "95", "89"],
+          "image": "images/words/1F682.svg"
+        },
+        {
+          "question": "55, 60, ___, 70, 75",
+          "visual": "🚂",
+          "answer": "65",
+          "options": ["65", "62", "68", "60"],
+          "image": "images/words/1F682.svg"
+        },
+        {
+          "question": "100, 99, ___, 97",
+          "visual": "🚂",
+          "answer": "98",
+          "options": ["98", "99", "97", "96"],
+          "image": "images/words/1F682.svg"
         }
       ]
     },
     {
       "id": "mm_number_names",
-      "title": "Number Names",
+      "title": "Number Names (1 to 100)",
       "type": "scienceMcq",
+      "generators": ["numberNames"],
       "questions": 10,
       "items": [
         {
@@ -1356,13 +1897,84 @@
           "answer": "13",
           "options": ["13", "30", "3", "31"],
           "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "Which number is \"thirty-four\"?",
+          "visual": "🔢",
+          "answer": "34",
+          "options": ["34", "43", "24", "30"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "Which number is \"fifty-eight\"?",
+          "visual": "🔢",
+          "answer": "58",
+          "options": ["58", "85", "48", "50"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "Which number is \"sixty-seven\"?",
+          "visual": "🔢",
+          "answer": "67",
+          "options": ["67", "76", "57", "60"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "Which number is \"seventy-nine\"?",
+          "visual": "🔢",
+          "answer": "79",
+          "options": ["79", "97", "69", "70"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "Which number is \"eighty-five\"?",
+          "visual": "🔢",
+          "answer": "85",
+          "options": ["85", "58", "75", "80"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "Which number is \"ninety-two\"?",
+          "visual": "🔢",
+          "answer": "92",
+          "options": ["92", "29", "82", "90"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "Which number is \"one hundred\"?",
+          "visual": "🔢",
+          "answer": "100",
+          "options": ["100", "10", "99", "1000"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "40 in words is ___.",
+          "visual": "🔢",
+          "answer": "Forty",
+          "options": ["Forty", "Fourteen", "Four", "Fifty"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "70 in words is ___.",
+          "visual": "🔢",
+          "answer": "Seventy",
+          "options": ["Seventy", "Seventeen", "Sixty", "Eighty"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "100 in words is ___.",
+          "visual": "🔢",
+          "answer": "One hundred",
+          "options": ["One hundred", "Ten", "Ninety", "Thousand"],
+          "image": "images/words/1F522.svg"
         }
       ]
     },
     {
       "id": "mm_before_after_between",
-      "title": "Before, After and Between (up to 50)",
+      "title": "Before, After and Between (up to 100)",
       "type": "scienceMcq",
+      "generators": ["beforeAfterBetween"],
       "questions": 10,
       "items": [
         {
@@ -1469,13 +2081,84 @@
           "answer": "45",
           "options": ["45", "43", "47", "44"],
           "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "What number comes after 59?",
+          "visual": "🎠",
+          "answer": "60",
+          "options": ["60", "58", "61", "50"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "What number comes after 79?",
+          "visual": "🎠",
+          "answer": "80",
+          "options": ["80", "78", "81", "89"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "What number comes after 99?",
+          "visual": "🎠",
+          "answer": "100",
+          "options": ["100", "98", "90", "101"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "What number comes before 60?",
+          "visual": "🎠",
+          "answer": "59",
+          "options": ["59", "61", "58", "50"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "What number comes before 80?",
+          "visual": "🎠",
+          "answer": "79",
+          "options": ["79", "81", "78", "70"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "What number comes before 100?",
+          "visual": "🎠",
+          "answer": "99",
+          "options": ["99", "98", "90", "101"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "Which number comes between 64 and 66?",
+          "visual": "🎠",
+          "answer": "65",
+          "options": ["65", "63", "67", "64"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "Which number comes between 88 and 90?",
+          "visual": "🎠",
+          "answer": "89",
+          "options": ["89", "87", "91", "88"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "Which number comes between 98 and 100?",
+          "visual": "🎠",
+          "answer": "99",
+          "options": ["99", "97", "101", "98"],
+          "image": "images/words/1F3A0.svg"
+        },
+        {
+          "question": "What number comes after 84?",
+          "visual": "🎠",
+          "answer": "85",
+          "options": ["85", "83", "86", "94"],
+          "image": "images/words/1F3A0.svg"
         }
       ]
     },
     {
       "id": "mm_tens_ones",
-      "title": "Tens and Ones",
+      "title": "Tens and Ones (1 to 100)",
       "type": "scienceMcq",
+      "generators": ["placeValue"],
       "questions": 10,
       "items": [
         {
@@ -1582,13 +2265,84 @@
           "answer": "5",
           "options": ["5", "1", "15", "10"],
           "image": "images/words/1F9FA.svg"
+        },
+        {
+          "question": "3 tens and 7 ones make ___",
+          "visual": "🧮",
+          "answer": "37",
+          "options": ["37", "73", "10", "30"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "5 tens and 4 ones make ___",
+          "visual": "🧮",
+          "answer": "54",
+          "options": ["54", "45", "9", "50"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "7 tens and 9 ones make ___",
+          "visual": "🧮",
+          "answer": "79",
+          "options": ["79", "97", "16", "70"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "8 tens and 2 ones make ___",
+          "visual": "🧮",
+          "answer": "82",
+          "options": ["82", "28", "10", "80"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "9 tens and 6 ones make ___",
+          "visual": "🧮",
+          "answer": "96",
+          "options": ["96", "69", "15", "90"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "10 tens make ___",
+          "visual": "🧮",
+          "answer": "100",
+          "options": ["100", "10", "1", "110"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "How many tens are in 64?",
+          "visual": "🧮",
+          "answer": "6",
+          "options": ["6", "4", "64", "60"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "How many ones are in 89?",
+          "visual": "🧮",
+          "answer": "9",
+          "options": ["9", "8", "89", "90"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "70 + 8 = ?",
+          "visual": "🧮",
+          "answer": "78",
+          "options": ["78", "87", "708", "15"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "90 + 10 = ?",
+          "visual": "🧮",
+          "answer": "100",
+          "options": ["100", "90", "91", "80"],
+          "image": "images/words/1F9EE.svg"
         }
       ]
     },
     {
       "id": "mm_add_2digit",
-      "title": "Add 2-Digit Numbers",
+      "title": "Add 2-Digit Numbers (up to 100)",
       "type": "scienceMcq",
+      "generators": ["add2digit"],
       "questions": 10,
       "items": [
         {
@@ -1695,6 +2449,297 @@
           "answer": "67",
           "options": ["67", "66", "68", "57"],
           "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "50 + 50 = ?",
+          "visual": "🧮",
+          "answer": "100",
+          "options": ["100", "90", "80", "55"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "70 + 30 = ?",
+          "visual": "🧮",
+          "answer": "100",
+          "options": ["100", "90", "80", "60"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "65 + 24 = ?",
+          "visual": "🧮",
+          "answer": "89",
+          "options": ["89", "88", "99", "79"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "48 + 51 = ?",
+          "visual": "🧮",
+          "answer": "99",
+          "options": ["99", "89", "98", "100"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "72 + 18 = ?",
+          "visual": "🧮",
+          "answer": "90",
+          "options": ["90", "80", "89", "92"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "55 + 45 = ?",
+          "visual": "🧮",
+          "answer": "100",
+          "options": ["100", "90", "95", "85"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "38 + 21 = ?",
+          "visual": "🧮",
+          "answer": "59",
+          "options": ["59", "58", "69", "49"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "63 + 25 = ?",
+          "visual": "🧮",
+          "answer": "88",
+          "options": ["88", "87", "98", "78"],
+          "image": "images/words/1F9EE.svg"
+        }
+      ]
+    },
+    {
+      "id": "mm_sub_2digit",
+      "title": "Subtract 2-Digit Numbers (up to 100)",
+      "type": "scienceMcq",
+      "generators": ["sub2digit"],
+      "questions": 10,
+      "items": [
+        {
+          "question": "45 - 10 = ?",
+          "visual": "🧮",
+          "answer": "35",
+          "options": ["35", "25", "45", "55"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "68 - 20 = ?",
+          "visual": "🧮",
+          "answer": "48",
+          "options": ["48", "38", "58", "88"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "79 - 30 = ?",
+          "visual": "🧮",
+          "answer": "49",
+          "options": ["49", "39", "59", "29"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "94 - 40 = ?",
+          "visual": "🧮",
+          "answer": "54",
+          "options": ["54", "44", "64", "34"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "100 - 10 = ?",
+          "visual": "🧮",
+          "answer": "90",
+          "options": ["90", "80", "99", "10"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "100 - 30 = ?",
+          "visual": "🧮",
+          "answer": "70",
+          "options": ["70", "60", "80", "30"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "100 - 50 = ?",
+          "visual": "🧮",
+          "answer": "50",
+          "options": ["50", "40", "60", "100"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "100 - 25 = ?",
+          "visual": "🧮",
+          "answer": "75",
+          "options": ["75", "65", "85", "25"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "86 - 24 = ?",
+          "visual": "🧮",
+          "answer": "62",
+          "options": ["62", "52", "72", "64"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "97 - 53 = ?",
+          "visual": "🧮",
+          "answer": "44",
+          "options": ["44", "43", "54", "34"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "75 - 32 = ?",
+          "visual": "🧮",
+          "answer": "43",
+          "options": ["43", "42", "53", "33"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "64 - 41 = ?",
+          "visual": "🧮",
+          "answer": "23",
+          "options": ["23", "22", "33", "13"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "58 - 26 = ?",
+          "visual": "🧮",
+          "answer": "32",
+          "options": ["32", "22", "42", "34"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "99 - 66 = ?",
+          "visual": "🧮",
+          "answer": "33",
+          "options": ["33", "23", "43", "36"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "80 - 35 = ?",
+          "visual": "🧮",
+          "answer": "45",
+          "options": ["45", "55", "35", "40"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "60 - 15 = ?",
+          "visual": "🧮",
+          "answer": "45",
+          "options": ["45", "55", "35", "50"],
+          "image": "images/words/1F9EE.svg"
+        }
+      ]
+    },
+    {
+      "id": "mm_mental_word_100",
+      "title": "Quick Mental Word Problems (to 100)",
+      "type": "scienceMcq",
+      "generators": ["wordProblem"],
+      "questions": 10,
+      "items": [
+        {
+          "question": "Add 40 and 60 in your head.",
+          "visual": "🧠",
+          "answer": "100",
+          "options": ["100", "90", "80", "20"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "Subtract 20 from 90.",
+          "visual": "🧠",
+          "answer": "70",
+          "options": ["70", "60", "80", "110"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "You have 50 marbles and find 30 more. Total?",
+          "visual": "🔮",
+          "answer": "80",
+          "options": ["80", "70", "20", "90"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "A century means how many?",
+          "visual": "🏏",
+          "answer": "100",
+          "options": ["100", "50", "10", "20"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "A half-century means how many?",
+          "visual": "🏏",
+          "answer": "50",
+          "options": ["50", "100", "25", "10"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "Rohan has 75 runs. How many more for a century (100)?",
+          "visual": "🏏",
+          "answer": "25",
+          "options": ["25", "35", "15", "30"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "100 minus 40 equals ___.",
+          "visual": "🧠",
+          "answer": "60",
+          "options": ["60", "50", "70", "40"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "What is 8 tens minus 3 tens?",
+          "visual": "🧠",
+          "answer": "50",
+          "options": ["50", "5", "40", "60"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "What is 6 tens plus 4 tens?",
+          "visual": "🧠",
+          "answer": "100",
+          "options": ["100", "10", "64", "20"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "Price is ₹35. You give ₹50. Change back?",
+          "visual": "💰",
+          "answer": "₹15",
+          "options": ["₹15", "₹25", "₹10", "₹20"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "Price is ₹60. You give ₹100. Change back?",
+          "visual": "💰",
+          "answer": "₹40",
+          "options": ["₹40", "₹30", "₹50", "₹60"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "Which number is 5 more than 75?",
+          "visual": "🧠",
+          "answer": "80",
+          "options": ["80", "70", "85", "79"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "Which number is 5 less than 100?",
+          "visual": "🧠",
+          "answer": "95",
+          "options": ["95", "90", "85", "99"],
+          "image": "images/words/1F522.svg"
+        },
+        {
+          "question": "Add 25 + 25 + 25.",
+          "visual": "🧠",
+          "answer": "75",
+          "options": ["75", "50", "100", "65"],
+          "image": "images/words/1F9EE.svg"
+        },
+        {
+          "question": "Double of 30 plus 10 = ?",
+          "visual": "🎲",
+          "answer": "70",
+          "options": ["70", "60", "80", "40"],
+          "image": "images/words/1F3B2.svg"
         }
       ]
     }

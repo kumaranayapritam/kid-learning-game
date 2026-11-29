@@ -56,8 +56,10 @@ export function createBalloonQuizGame(def: {
         ctx.onScore(`Score: ${score}`);
         ctx.onFeedback('', 'neutral');
 
+        const maxNum = round <= 3 ? 20 : round <= 6 ? 50 : 100;
+        const minNum = round <= 3 ? 1 : round <= 6 ? 15 : 30;
         const numSet = new Set<number>();
-        while (numSet.size < 6) numSet.add(randomInt(ctx.rng, 1, 20));
+        while (numSet.size < 6) numSet.add(randomInt(ctx.rng, minNum, maxNum));
         const nums = [...numSet];
         target = pickRandom(ctx.rng, nums);
 
