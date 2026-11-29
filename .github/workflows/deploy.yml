@@ -1,11 +1,15 @@
-
 name: Deploy to GitHub Pages
 
-# Manual trigger until the Pages cutover (see DEPLOYMENT.md):
-# 1. Repo Settings → Pages → Source: "GitHub Actions"
-# 2. Run this workflow from the Actions tab
-# 3. After verified cutover, change `on:` to push→main for auto-deploys.
+# Cutover is done (v2 is live). Every push to main that touches the app
+# deploys automatically; the manual button stays for re-deploys.
+# The job re-runs lint, typecheck, tests and build, so a broken commit
+# never reaches the live site.
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - '.github/workflows/deploy.yml'
   workflow_dispatch:
 
 permissions:

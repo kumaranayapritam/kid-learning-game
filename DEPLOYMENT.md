@@ -16,6 +16,16 @@ Same origin + path — that is what keeps every child's localStorage progress.
   deletes the legacy keys** (rollback stays possible).
 - Rollback: Settings → Pages → Source back to "Deploy from a branch".
 
+## Current status
+
+Cutover is done: Pages serves the v2 app from the GitHub Actions
+workflow. **Every push to `main` that changes `app/**` deploys
+automatically** (the workflow re-runs lint, typecheck, tests and build
+first, so a failing commit never goes live). Use Actions → "Deploy to
+GitHub Pages" → Run workflow only to re-deploy by hand.
+
+Still open from step 6 below: deleting the legacy v1 root files.
+
 ## Cutover checklist (do in order)
 
 1. **Before flipping** — keep a v1 reference client:
