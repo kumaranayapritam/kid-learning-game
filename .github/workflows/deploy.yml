@@ -43,9 +43,12 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      # Keep these three on matching majors: deploy-pages@v4 could no
+      # longer find artifacts from upload-pages-artifact@v3 (Nov 2026).
+      # v4+ of upload-pages-artifact skips dotfiles; dist has none.
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: app/dist
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
