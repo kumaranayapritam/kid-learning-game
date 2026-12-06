@@ -8,6 +8,7 @@
       "id": "sci_body",
       "title": "My Body",
       "type": "scienceMcq",
+      "generators": ["evsBody"],
       "questions": 10,
       "items": [
         {
@@ -136,6 +137,7 @@
       "id": "sci_animals",
       "title": "Animals Around Us",
       "type": "scienceMcq",
+      "generators": ["evsAnimalFacts", "evsAnimalBabiesSounds"],
       "questions": 10,
       "items": [
         {
@@ -264,6 +266,7 @@
       "id": "sci_plants",
       "title": "Plants & Flowers",
       "type": "scienceMcq",
+      "generators": ["evsPlants"],
       "questions": 10,
       "items": [
         {
@@ -392,6 +395,7 @@
       "id": "sci_food",
       "title": "Food & Nutrition",
       "type": "scienceMcq",
+      "generators": ["evsFood"],
       "questions": 10,
       "items": [
         {
@@ -520,6 +524,7 @@
       "id": "sci_sense_organs",
       "title": "Our Sense Organs",
       "type": "scienceMcq",
+      "generators": ["evsBody"],
       "questions": 10,
       "items": [
         {
@@ -814,6 +819,7 @@
       "id": "sci_weather_seasons",
       "title": "Weather & Seasons",
       "type": "scienceMcq",
+      "generators": ["evsSeasons"],
       "questions": 10,
       "items": [
         {
@@ -1108,6 +1114,7 @@
       "id": "sci_living_nonliving",
       "title": "Living & Non-Living Things",
       "type": "scienceMcq",
+      "generators": ["evsLiving"],
       "questions": 10,
       "items": [
         {
@@ -1206,6 +1213,7 @@
       "id": "sci_safety",
       "title": "Safety Rules & Good Habits",
       "type": "scienceMcq",
+      "generators": ["evsHabits"],
       "questions": 10,
       "items": [
         {
@@ -1304,6 +1312,7 @@
       "id": "sci_my_body",
       "title": "My Body & Senses",
       "type": "scienceMcq",
+      "generators": ["evsBody"],
       "questions": 10,
       "items": [
         {
@@ -1402,6 +1411,7 @@
       "id": "sci_clothes",
       "title": "Clothes We Wear",
       "type": "scienceMcq",
+      "generators": ["evsSeasons"],
       "questions": 10,
       "items": [
         {
@@ -1500,6 +1510,7 @@
       "id": "sci_houses",
       "title": "Houses & Rooms in a Home",
       "type": "scienceMcq",
+      "generators": ["evsHouses"],
       "questions": 10,
       "items": [
         {
@@ -1598,6 +1609,7 @@
       "id": "sci_neighbourhood",
       "title": "My Neighbourhood & Places",
       "type": "scienceMcq",
+      "generators": ["evsHelpers"],
       "questions": 10,
       "items": [
         {
@@ -1696,6 +1708,7 @@
       "id": "sci_transport_comm",
       "title": "Transport & Communication",
       "type": "scienceMcq",
+      "generators": ["evsTransport"],
       "questions": 10,
       "items": [
         {

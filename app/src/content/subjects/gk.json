@@ -204,6 +204,7 @@
       "id": "gk_helpers",
       "title": "Community Helpers",
       "type": "scienceMcq",
+      "generators": ["evsHelpers"],
       "questions": 10,
       "items": [
         {
@@ -302,6 +303,7 @@
       "id": "gk_festivals",
       "title": "Festivals of India",
       "type": "scienceMcq",
+      "generators": ["gkFestivals"],
       "questions": 10,
       "items": [
         {
@@ -400,6 +402,7 @@
       "id": "gk_animal_homes",
       "title": "Animals & Their Homes",
       "type": "scienceMcq",
+      "generators": ["evsAnimalHomes"],
       "questions": 10,
       "items": [
         {
@@ -498,6 +501,7 @@
       "id": "gk_good_habits",
       "title": "Good Habits & Manners",
       "type": "scienceMcq",
+      "generators": ["evsHabits"],
       "questions": 10,
       "items": [
         {
@@ -694,6 +698,7 @@
       "id": "gk_sports_games",
       "title": "Indoor & Outdoor Games",
       "type": "scienceMcq",
+      "generators": ["gkSports"],
       "questions": 10,
       "items": [
         {
@@ -792,6 +797,7 @@
       "id": "gk_animal_babies_sounds",
       "title": "Baby Animals & Sounds",
       "type": "scienceMcq",
+      "generators": ["evsAnimalBabiesSounds"],
       "questions": 10,
       "items": [
         {

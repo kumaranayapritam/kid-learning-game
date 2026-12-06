@@ -1,24 +1,23 @@
 import type { Rng } from '../../../../services/rng';
 import { pickRandom, randomInt, shuffle } from '../../../../services/rng';
+import { EVS_GENERATORS } from './evsGenerators';
+import { finalize, type Gen, type GeneratedItem } from './genKit';
+import { LANGUAGE_GENERATORS } from './languageGenerators';
+
+export type { GeneratedItem } from './genKit';
 
 /**
- * Procedural question generators for CBSE Class 1 maths (numbers to 100).
+ * Procedural question generators. Maths topics (numbers to 100) live in
+ * this file; English/Hindi/Kannada ones in `languageGenerators`, and
+ * EVS/GK/computer ones in `evsGenerators`.
  *
  * Authored MCQ modules list generator names in their JSON (`generators`);
  * every session then mixes the authored items with freshly generated ones,
- * so number topics effectively never run out of new questions.
+ * so topics effectively never run out of new questions.
  *
  * Every generator computes its answer and builds options that always
  * contain the answer exactly once (see `finalize`).
  */
-export interface GeneratedItem {
-  question: string;
-  visual: string;
-  answer: string;
-  options: string[];
-}
-
-type Gen = (rng: Rng) => GeneratedItem;
 
 // ── helpers ──────────────────────────────────────────────────────────────────
 
@@ -53,16 +52,6 @@ export function numberToWords(n: number): string {
   const t = Math.floor(n / 10);
   const o = n % 10;
   return o === 0 ? TENS[t]! : `${TENS[t]}-${ONES[o]}`;
-}
-
-/** Shuffled options with the answer exactly once and no duplicates. */
-function finalize(rng: Rng, answer: string, distractors: readonly string[], size = 4): string[] {
-  const set = new Set<string>([answer]);
-  for (const d of shuffle(rng, distractors)) {
-    if (set.size >= size) break;
-    set.add(d);
-  }
-  return shuffle(rng, [...set]);
 }
 
 /** Natural numeric distractors: ±1, ±2, ±10, digit swap — kept in [min, max]. */
@@ -637,16 +626,23 @@ export const PROCEDURAL_GENERATORS: Readonly<Record<string, Gen>> = {
   add2digit,
   sub2digit,
   doubling,
+  ...LANGUAGE_GENERATORS,
+  ...EVS_GENERATORS,
 };
 
 /**
- * Content identity of a generated item. Includes the (sorted) options:
- * some generators share one wording ("Which number is the BIGGEST?") and
- * differ only in the numbers offered.
+ * Content identity of a generated item. Fact generators set `key` (the
+ * wording already identifies the fact). Otherwise it includes the sorted
+ * options: some generators share one wording ("Which number is the
+ * BIGGEST?") and differ only in the numbers offered.
  */
 export function proceduralKey(item: GeneratedItem): string {
+  if (item.key) return item.key;
   return `${item.question}||${item.visual}||${item.answer}||${[...item.options].sort().join(',')}`;
 }
+
+/** Most items one batch may share the exact same wording and visual. */
+export const MAX_PER_WORDING = 2;
 
 /**
  * Up to `count` unique generated items from the named generators (round-
@@ -666,10 +662,17 @@ export function generateProceduralItems(
   if (gens.length === 0) return [];
   const out: GeneratedItem[] = [];
   const seen = new Set<string>();
+  const perWording = new Map<string, number>();
   for (let attempt = 0; out.length < count && attempt < count * 8; attempt += 1) {
     const item = gens[attempt % gens.length]!(rng);
     const key = proceduralKey(item);
     if (seen.has(key) || exclude.has(item.question)) continue;
+    // Fixed-wording generators ("Which one is a GOOD habit?") differ only in
+    // their options; cap each wording so one session never feels repetitive.
+    const wording = `${item.question}||${item.visual}`;
+    const uses = perWording.get(wording) ?? 0;
+    if (uses >= MAX_PER_WORDING) continue;
+    perWording.set(wording, uses + 1);
     seen.add(key);
     out.push(item);
   }

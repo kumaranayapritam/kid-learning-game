@@ -8,6 +8,7 @@
       "id": "comp_parts",
       "title": "Parts of a Computer",
       "type": "scienceMcq",
+      "generators": ["compParts"],
       "questions": 10,
       "items": [
         {
@@ -106,6 +107,7 @@
       "id": "comp_devices",
       "title": "Input & Output Devices",
       "type": "scienceMcq",
+      "generators": ["compMachines"],
       "questions": 10,
       "items": [
         {
@@ -204,6 +206,7 @@
       "id": "comp_uses",
       "title": "Uses of Computer",
       "type": "scienceMcq",
+      "generators": ["compUses"],
       "questions": 10,
       "items": [
         {
@@ -302,6 +305,7 @@
       "id": "comp_keyboard_mouse",
       "title": "Keyboard & Mouse Skills",
       "type": "scienceMcq",
+      "generators": ["compKeys"],
       "questions": 10,
       "items": [
         {
@@ -400,6 +404,7 @@
       "id": "comp_lab_rules",
       "title": "Computer Lab Rules & Care",
       "type": "scienceMcq",
+      "generators": ["compLabRules"],
       "questions": 10,
       "items": [
         {
@@ -498,6 +503,7 @@
       "id": "comp_places",
       "title": "Places Where Computers Are Used",
       "type": "scienceMcq",
+      "generators": ["compUses"],
       "questions": 10,
       "items": [
         {

@@ -1774,6 +1774,7 @@
       "id": "kan_prani_padagalu",
       "title": "ಪ್ರಾಣಿ ಪದಗಳು (Animal Words)",
       "type": "scienceMcq",
+      "generators": ["kanAnimals"],
       "questions": 10,
       "items": [
         {
@@ -1866,6 +1867,7 @@
       "id": "kan_numbers_100",
       "title": "Kannada Numbers (10 to 100)",
       "type": "scienceMcq",
+      "generators": ["kanNumbers"],
       "questions": 10,
       "items": [
         {

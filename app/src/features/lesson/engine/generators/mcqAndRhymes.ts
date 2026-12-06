@@ -38,6 +38,7 @@ export function generateScienceMcqBank(module: ScienceMcqModule, rng: Rng): Ques
       options: item.options,
       dedupeKey: proceduralKey(item),
       procedural: true,
+      ...(item.speakText ? { speakText: item.speakText, speakLang: item.speakLang } : {}),
     })),
   ];
 }
@@ -59,6 +60,15 @@ function generateAuthoredMcqs(module: ScienceMcqModule, rng: Rng): Question[] {
   }));
 }
 
+/**
+ * Rhyme lines are read aloud as soon as the question shows, so the missing
+ * word is spoken as a pause — otherwise the audio gives the answer away.
+ */
+export function maskAnswer(speakText: string, answer: string): string {
+  const escaped = answer.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return escaped ? speakText.replace(new RegExp(escaped, 'giu'), '…') : speakText;
+}
+
 export function generateRhymeBank(module: RhymeCompleteModule, rng: Rng): Question[] {
   const basePrompt = module.completePrompt ?? '🎵 Complete the rhyme!';
   return module.items.map((item, ii) => ({
@@ -68,7 +78,7 @@ export function generateRhymeBank(module: RhymeCompleteModule, rng: Rng): Questi
     visual: item.lines,
     answer: item.answer,
     options: shuffle(rng, [...item.options]),
-    speakText: item.speakText,
+    speakText: maskAnswer(item.speakText, item.answer),
     speakLang: item.speakLang ?? 'en-US',
     isRhyme: true,
   }));
@@ -83,7 +93,7 @@ export function generateHindiPoemBank(module: HindiPoemModule, rng: Rng): Questi
     visual: item.lines,
     answer: item.answer,
     options: shuffle(rng, [...item.options]),
-    speakText: item.speakText,
+    speakText: maskAnswer(item.speakText, item.answer),
     speakLang: 'hi-IN',
     isRhyme: true,
   }));
