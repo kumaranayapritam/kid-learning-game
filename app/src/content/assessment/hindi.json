@@ -1679,6 +1679,413 @@
         }
       ],
       "topic": "Hindi - General Knowledge"
+    },
+    {
+      "id": 74,
+      "question": "प के बाद कौन-सा व्यंजन आता है?",
+      "options": [
+        { "text": "ब", "correct": false },
+        { "text": "फ", "correct": true },
+        { "text": "म", "correct": false },
+        { "text": "त", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 75,
+      "question": "ब और म के बीच में कौन-सा अक्षर आता है?",
+      "options": [
+        { "text": "भ", "correct": true },
+        { "text": "फ", "correct": false },
+        { "text": "य", "correct": false },
+        { "text": "ल", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 76,
+      "question": "य, र, ___, व — खाली स्थान भरो।",
+      "options": [
+        { "text": "श", "correct": false },
+        { "text": "स", "correct": false },
+        { "text": "ल", "correct": true },
+        { "text": "म", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 77,
+      "question": "श, ष, स के बाद कौन-सा अक्षर आता है?",
+      "options": [
+        { "text": "क्ष", "correct": false },
+        { "text": "त्र", "correct": false },
+        { "text": "ल", "correct": false },
+        { "text": "ह", "correct": true }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 78,
+      "question": "क्ष, त्र, ज्ञ के बाद कौन-सा संयुक्त व्यंजन आता है?",
+      "options": [
+        { "text": "श्र", "correct": true },
+        { "text": "ह", "correct": false },
+        { "text": "ष", "correct": false },
+        { "text": "य", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 79,
+      "question": "\"प\" से शुरू होने वाला शब्द कौन-सा है?",
+      "options": [
+        { "text": "फल", "correct": false },
+        { "text": "पतंग", "correct": true },
+        { "text": "मछली", "correct": false },
+        { "text": "हाथी", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 80,
+      "question": "\"म\" से शुरू होने वाला जल का जीव कौन-सा है?",
+      "options": [
+        { "text": "भालू", "correct": false },
+        { "text": "बकरी", "correct": false },
+        { "text": "मछली", "correct": true },
+        { "text": "रथ", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 81,
+      "question": "\"ह\" से शुरू होने वाला बड़ा जानवर कौन-सा है?",
+      "options": [
+        { "text": "शेर", "correct": false },
+        { "text": "मोर", "correct": false },
+        { "text": "बकरी", "correct": false },
+        { "text": "हाथी", "correct": true }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 82,
+      "question": "संख्या 4 को हिन्दी शब्दों में क्या लिखते हैं?",
+      "options": [
+        { "text": "चार", "correct": true },
+        { "text": "तीन", "correct": false },
+        { "text": "पाँच", "correct": false },
+        { "text": "छह", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Numbers 1–10"
+    },
+    {
+      "id": 83,
+      "question": "संख्या 7 को हिन्दी शब्दों में क्या कहते हैं?",
+      "options": [
+        { "text": "आठ", "correct": false },
+        { "text": "सात", "correct": true },
+        { "text": "छह", "correct": false },
+        { "text": "नौ", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Numbers 1–10"
+    },
+    {
+      "id": 84,
+      "question": "\"नौ\" और \"दस\" के अंक कौन-से हैं?",
+      "options": [
+        { "text": "7 और 8", "correct": false },
+        { "text": "8 और 9", "correct": false },
+        { "text": "9 और 10", "correct": true },
+        { "text": "5 और 6", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Numbers 1–10"
+    },
+    {
+      "id": 85,
+      "question": "एक से दस में \"पाँच\" किस संख्या का नाम है?",
+      "options": [
+        { "text": "4", "correct": false },
+        { "text": "6", "correct": false },
+        { "text": "8", "correct": false },
+        { "text": "5", "correct": true }
+      ],
+      "topic": "SA3 Hindi: Numbers 1–10"
+    },
+    {
+      "id": 86,
+      "question": "घ + र को जोड़कर कौन-सा दो अक्षर वाला शब्द बनता है?",
+      "options": [
+        { "text": "घर", "correct": true },
+        { "text": "रथ", "correct": false },
+        { "text": "फल", "correct": false },
+        { "text": "जल", "correct": false }
+      ],
+      "topic": "SA3 Hindi: दो अक्षर वाले शब्द"
+    },
+    {
+      "id": 87,
+      "question": "न + ल को जोड़कर कौन-सा शब्द बनता है?",
+      "options": [
+        { "text": "बस", "correct": false },
+        { "text": "नल", "correct": true },
+        { "text": "जग", "correct": false },
+        { "text": "कल", "correct": false }
+      ],
+      "topic": "SA3 Hindi: दो अक्षर वाले शब्द"
+    },
+    {
+      "id": 88,
+      "question": "फ + ल को जोड़कर कौन-सा शब्द बनता है?",
+      "options": [
+        { "text": "हल", "correct": false },
+        { "text": "नल", "correct": false },
+        { "text": "फल", "correct": true },
+        { "text": "बल", "correct": false }
+      ],
+      "topic": "SA3 Hindi: दो अक्षर वाले शब्द"
+    },
+    {
+      "id": 89,
+      "question": "इनमें से कौन-सा दो अक्षर वाला शब्द है?",
+      "options": [
+        { "text": "कमल", "correct": false },
+        { "text": "अमरूद", "correct": false },
+        { "text": "किताब", "correct": false },
+        { "text": "बस", "correct": true }
+      ],
+      "topic": "SA3 Hindi: दो अक्षर वाले शब्द"
+    },
+    {
+      "id": 90,
+      "question": "ज + ग को जोड़कर कौन-सा शब्द बनता है?",
+      "options": [
+        { "text": "जग", "correct": true },
+        { "text": "मग", "correct": false },
+        { "text": "पग", "correct": false },
+        { "text": "नग", "correct": false }
+      ],
+      "topic": "SA3 Hindi: दो अक्षर वाले शब्द"
+    },
+    {
+      "id": 91,
+      "question": "फ के बाद कौन-सा अक्षर आता है?",
+      "options": [
+        { "text": "ब", "correct": true },
+        { "text": "प", "correct": false },
+        { "text": "म", "correct": false },
+        { "text": "य", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 92,
+      "question": "र और व के बीच में कौन-सा अक्षर आता है?",
+      "options": [
+        { "text": "य", "correct": false },
+        { "text": "ल", "correct": true },
+        { "text": "श", "correct": false },
+        { "text": "स", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 93,
+      "question": "श और स के बीच में कौन-सा अक्षर आता है?",
+      "options": [
+        { "text": "ह", "correct": false },
+        { "text": "ल", "correct": false },
+        { "text": "ष", "correct": true },
+        { "text": "क्ष", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 94,
+      "question": "\"र\" से शुरू होने वाला वाहन कौन-सा है?",
+      "options": [
+        { "text": "नल", "correct": false },
+        { "text": "फल", "correct": false },
+        { "text": "घर", "correct": false },
+        { "text": "रथ", "correct": true }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 95,
+      "question": "\"ब\" से शुरू होने वाला जानवर कौन-सा है?",
+      "options": [
+        { "text": "बकरी", "correct": true },
+        { "text": "भालू", "correct": false },
+        { "text": "मछली", "correct": false },
+        { "text": "हाथी", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 96,
+      "question": "\"भ\" से शुरू होने वाला शब्द कौन-सा है?",
+      "options": [
+        { "text": "पतंग", "correct": false },
+        { "text": "भालू", "correct": true },
+        { "text": "रथ", "correct": false },
+        { "text": "लट्टू", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 97,
+      "question": "\"त्र\" से शुरू होने वाला शब्द कौन-सा है?",
+      "options": [
+        { "text": "क्षत्रिय", "correct": false },
+        { "text": "ज्ञानी", "correct": false },
+        { "text": "त्रिशूल", "correct": true },
+        { "text": "श्रमिक", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 98,
+      "question": "\"श्र\" से शुरू होने वाला शब्द कौन-सा है?",
+      "options": [
+        { "text": "त्रिशूल", "correct": false },
+        { "text": "यज्ञ", "correct": false },
+        { "text": "सेब", "correct": false },
+        { "text": "श्रमिक", "correct": true }
+      ],
+      "topic": "SA3 Hindi: Varmala (प to श्र)"
+    },
+    {
+      "id": 99,
+      "question": "संख्या 1 को हिन्दी में क्या कहते हैं?",
+      "options": [
+        { "text": "एक", "correct": true },
+        { "text": "दो", "correct": false },
+        { "text": "तीन", "correct": false },
+        { "text": "दस", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Numbers 1–10"
+    },
+    {
+      "id": 100,
+      "question": "संख्या 2 को हिन्दी में क्या कहते हैं?",
+      "options": [
+        { "text": "एक", "correct": false },
+        { "text": "दो", "correct": true },
+        { "text": "चार", "correct": false },
+        { "text": "पाँच", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Numbers 1–10"
+    },
+    {
+      "id": 101,
+      "question": "संख्या 3 को हिन्दी शब्दों में कैसे लिखते हैं?",
+      "options": [
+        { "text": "दो", "correct": false },
+        { "text": "चार", "correct": false },
+        { "text": "तीन", "correct": true },
+        { "text": "छह", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Numbers 1–10"
+    },
+    {
+      "id": 102,
+      "question": "संख्या 6 को हिन्दी में क्या कहते हैं?",
+      "options": [
+        { "text": "पाँच", "correct": false },
+        { "text": "सात", "correct": false },
+        { "text": "आठ", "correct": false },
+        { "text": "छह", "correct": true }
+      ],
+      "topic": "SA3 Hindi: Numbers 1–10"
+    },
+    {
+      "id": 103,
+      "question": "संख्या 8 को हिन्दी शब्दों में क्या कहते हैं?",
+      "options": [
+        { "text": "आठ", "correct": true },
+        { "text": "सात", "correct": false },
+        { "text": "नौ", "correct": false },
+        { "text": "दस", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Numbers 1–10"
+    },
+    {
+      "id": 104,
+      "question": "\"एक, दो, ___, चार\" — खाली स्थान भरो।",
+      "options": [
+        { "text": "पाँच", "correct": false },
+        { "text": "तीन", "correct": true },
+        { "text": "छह", "correct": false },
+        { "text": "दस", "correct": false }
+      ],
+      "topic": "SA3 Hindi: Numbers 1–10"
+    },
+    {
+      "id": 105,
+      "question": "क + प को जोड़कर कौन-सा शब्द बनता है?",
+      "options": [
+        { "text": "नल", "correct": false },
+        { "text": "जग", "correct": false },
+        { "text": "कप", "correct": true },
+        { "text": "रथ", "correct": false }
+      ],
+      "topic": "SA3 Hindi: दो अक्षर वाले शब्द"
+    },
+    {
+      "id": 106,
+      "question": "ज + ल को जोड़कर कौन-सा शब्द बनता है?",
+      "options": [
+        { "text": "फल", "correct": false },
+        { "text": "हल", "correct": false },
+        { "text": "कल", "correct": false },
+        { "text": "जल", "correct": true }
+      ],
+      "topic": "SA3 Hindi: दो अक्षर वाले शब्द"
+    },
+    {
+      "id": 107,
+      "question": "ख + त को जोड़कर कौन-सा शब्द बनता है?",
+      "options": [
+        { "text": "खत", "correct": true },
+        { "text": "रथ", "correct": false },
+        { "text": "छत", "correct": false },
+        { "text": "नथ", "correct": false }
+      ],
+      "topic": "SA3 Hindi: दो अक्षर वाले शब्द"
+    },
+    {
+      "id": 108,
+      "question": "ट + ब को जोड़कर कौन-सा शब्द बनता है?",
+      "options": [
+        { "text": "कब", "correct": false },
+        { "text": "टब", "correct": true },
+        { "text": "जब", "correct": false },
+        { "text": "तब", "correct": false }
+      ],
+      "topic": "SA3 Hindi: दो अक्षर वाले शब्द"
+    },
+    {
+      "id": 109,
+      "question": "ह + ल को जोड़कर कौन-सा दो अक्षर का शब्द बनता है?",
+      "options": [
+        { "text": "नल", "correct": false },
+        { "text": "बल", "correct": false },
+        { "text": "हल", "correct": true },
+        { "text": "फल", "correct": false }
+      ],
+      "topic": "SA3 Hindi: दो अक्षर वाले शब्द"
+    },
+    {
+      "id": 110,
+      "question": "आ + म को जोड़कर कौन-सा फल बनता है?",
+      "options": [
+        { "text": "सेब", "correct": false },
+        { "text": "अनार", "correct": false },
+        { "text": "केला", "correct": false },
+        { "text": "आम", "correct": true }
+      ],
+      "topic": "SA3 Hindi: दो अक्षर वाले शब्द"
     }
   ]
 }

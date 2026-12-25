@@ -9,8 +9,8 @@ const ALL_MODULES = LESSON_SUBJECTS.flatMap((subject) =>
 );
 
 describe('createQuestionBank across all real content', () => {
-  it('covers all 143 modules across the 9 CBSE Class 1 subjects', () => {
-    expect(ALL_MODULES).toHaveLength(143);
+  it('covers all 144 modules across the 9 CBSE Class 1 subjects', () => {
+    expect(ALL_MODULES).toHaveLength(144);
   });
 
   it.each(ALL_MODULES.map((m) => [`${m.subjectId}/${m.module.id}`, m.module] as const))(

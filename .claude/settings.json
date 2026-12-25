@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e 'const s=require\\(\"./src/content/subjects/math.json\"\\);for\\(const id of [\"math_place_value\",\"math_skip_counting_100\",\"math_time\",\"math_data_handling\",\"math_word_problems\"]\\){const m=s.modules.find\\(x=>x.id===id\\);console.log\\(id, JSON.stringify\\(m.items.slice\\(0,2\\)\\)\\)}')",
+      "Bash(node \"C:/Users/KHUSHI~1/AppData/Local/Temp/claude/da259c7d7dec2b36/392a32c6-0d8e-4df3-92fc-5a002117b241/scratchpad/add-generators.cjs\" src/content/subjects)",
+      "PowerShell(Set-Location 'E:\\\\kid-learning-game\\\\app'; \"== TSC\"; npx tsc -b 2>&1 | Select-Object -Last 30; \"TSC_EXIT=$LASTEXITCODE\"; \"== LINT\"; npx oxlint 2>&1 | Select-Object -Last 15; \"== TEST\"; npx vitest run 2>&1 | Select-String -Pattern \"FAIL|✗|×|AssertionError|Expected|Received|Error:|Test Files|Tests  |›\" | Select-Object -First 60)",
+      "PowerShell(Set-Location 'E:\\\\kid-learning-game\\\\app'; npx tsc -b 2>&1 | Select-Object -Last 20; \"TSC_EXIT=$LASTEXITCODE\"; npx oxlint 2>&1 | Select-Object -Last 8; npx vitest run 2>&1 | Select-String -Pattern \"FAIL|×|AssertionError|Error:|Test Files|Tests  \" | Select-Object -First 40; \"== BUILD\"; npm run build 2>&1 | Select-Object -Last 5)",
+      "Bash(node \"C:/Users/KHUSHI~1/AppData/Local/Temp/claude/da259c7d7dec2b36/392a32c6-0d8e-4df3-92fc-5a002117b241/scratchpad/translate-computer.cjs\" src/content/assessment/computer.json)",
+      "Bash(git -C .. diff --stat -- app/src/content/assessment/computer.json)",
+      "Bash(grep -E \"^## |^\\\\s*$\" -v \"C:/Users/KHUSHI~1/AppData/Local/Temp/claude/da259c7d7dec2b36/392a32c6-0d8e-4df3-92fc-5a002117b241/tasks/bsg2n84nf.output\")",
+      "Bash(gh auth *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(curl -s -H \"Accept: application/vnd.github+json\" \"https://api.github.com/repos/kumaranayapritam/kid-learning-game/actions/runs?per_page=3\")",
+      "Bash(node -e 'let d=\"\";process.stdin.on\\(\"data\",c=>d+=c\\).on\\(\"end\",\\(\\)=>{const j=JSON.parse\\(d\\);if\\(!j.workflow_runs\\){console.log\\(d.slice\\(0,300\\)\\);return}for\\(const r of j.workflow_runs\\)console.log\\(r.name,\"|\",r.head_sha.slice\\(0,7\\),\"|\",r.status,r.conclusion,\"|\",r.html_url\\)}\\)')",
+      "Bash(curl -s \"https://api.github.com/repos/kumaranayapritam/kid-learning-game/pages\")",
+      "Bash(curl -s -m 50 \"https://api.github.com/repos/kumaranayapritam/kid-learning-game/actions/runs?per_page=3\" -o /tmp/runs.json)",
+      "Bash(node -e 'const j=require\\(\"/tmp/runs.json\"\\);if\\(!j.workflow_runs\\)console.log\\(JSON.stringify\\(j\\).slice\\(0,300\\)\\);else for\\(const r of j.workflow_runs\\)console.log\\(r.name,\"|\",r.head_sha.slice\\(0,7\\),\"|\",r.status,r.conclusion,\"|\",r.html_url\\)')",
+      "Bash(curl -s -m 20 -o /dev/null -w \"live site: %{http_code}\\\\n\" https://kumaranayapritam.github.io/kid-learning-game/)",
+      "PowerShell(Set-Location 'E:\\\\kid-learning-game\\\\app'; npx prettier --write src/features/lesson/engine/antiRepeat.test.ts src/features/lesson/engine/antiRepeat.ts src/features/lesson/engine/generators/mcqAndRhymes.ts src/features/lesson/engine/generators/procedural.test.ts src/features/lesson/engine/generators/procedural.ts 2>&1 | Select-Object -Last 6; npx prettier --check . 2>&1 | Select-Object -Last 2; npx oxlint 2>&1 | Select-Object -Last 3; npx tsc -b; \"TSC_EXIT=$LASTEXITCODE\"; npx vitest run 2>&1 | Select-String \"Test Files|Tests  |FAIL\")",
+      "Bash(wc -l *.ts)",
+      "Bash(curl -s -o /dev/null -w \"local preview: %{http_code}\\\\n\" http://localhost:4173/kid-learning-game/)",
+      "Bash(git -C /e/kid-learning-game rev-parse HEAD)",
+      "Bash(curl -s \"https://api.github.com/repos/kumaranayapritam/kid-learning-game/actions/runs?head_sha=$\\(git -C /e/kid-learning-game rev-parse HEAD\\)\")",
+      "Bash(node -e \"let s='';process.stdin.on\\('data',d=>s+=d\\).on\\('end',\\(\\)=>{for\\(const r of JSON.parse\\(s\\).workflow_runs||[]\\)console.log\\(r.name,r.status,r.conclusion,r.id\\)}\\)\")",
+      "Bash(curl -s \"https://api.github.com/repos/kumaranayapritam/kid-learning-game/actions/runs?per_page=6\")",
+      "Bash(node -e \"let s='';process.stdin.on\\('data',d=>s+=d\\).on\\('end',\\(\\)=>{const j=JSON.parse\\(s\\);if\\(j.message\\)console.log\\('API:',j.message\\);for\\(const r of j.workflow_runs||[]\\)console.log\\(r.name,'|',r.head_sha.slice\\(0,7\\),'|',r.status,r.conclusion,'|',r.created_at,r.html_url\\)}\\)\")",
+      "Bash(git -C /e/kid-learning-game ls-remote origin main)"
+    ]
+  }
+}

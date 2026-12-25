@@ -1840,6 +1840,336 @@
         }
       ],
       "topic": "Computer Uses"
+    },
+    {
+      "id": 81,
+      "question": "Which key gives a blank space between two words while typing?",
+      "options": [
+        { "text": "Enter key", "correct": false },
+        { "text": "Spacebar", "correct": true },
+        { "text": "Caps Lock", "correct": false },
+        { "text": "Backspace", "correct": false }
+      ],
+      "topic": "SA3 Ch 4: Touch to type"
+    },
+    {
+      "id": 82,
+      "question": "Which key moves the cursor to the next line?",
+      "options": [
+        { "text": "Enter key", "correct": true },
+        { "text": "Spacebar", "correct": false },
+        { "text": "Delete key", "correct": false },
+        { "text": "Arrow key", "correct": false }
+      ],
+      "topic": "SA3 Ch 4: Touch to type"
+    },
+    {
+      "id": 83,
+      "question": "Which key erases letters to the LEFT of the cursor?",
+      "options": [
+        { "text": "Enter key", "correct": false },
+        { "text": "Spacebar", "correct": false },
+        { "text": "Backspace key", "correct": true },
+        { "text": "Caps Lock", "correct": false }
+      ],
+      "topic": "SA3 Ch 4: Touch to type"
+    },
+    {
+      "id": 84,
+      "question": "Which key is turned ON to type ALL capital letters?",
+      "options": [
+        { "text": "Spacebar", "correct": false },
+        { "text": "Backspace", "correct": false },
+        { "text": "Tab key", "correct": false },
+        { "text": "Caps Lock key", "correct": true }
+      ],
+      "topic": "SA3 Ch 4: Touch to type"
+    },
+    {
+      "id": 85,
+      "question": "Which keys are used to type numbers 0 to 9?",
+      "options": [
+        { "text": "Number keys", "correct": true },
+        { "text": "Alphabet keys", "correct": false },
+        { "text": "Arrow keys", "correct": false },
+        { "text": "Spacebar", "correct": false }
+      ],
+      "topic": "SA3 Ch 4: Touch to type"
+    },
+    {
+      "id": 86,
+      "question": "Which keys move the cursor up, down, left, and right?",
+      "options": [
+        { "text": "Number keys", "correct": false },
+        { "text": "Arrow keys", "correct": true },
+        { "text": "Shift keys", "correct": false },
+        { "text": "Caps Lock", "correct": false }
+      ],
+      "topic": "SA3 Ch 4: Touch to type"
+    },
+    {
+      "id": 87,
+      "question": "How many alphabet keys (A to Z) are on a standard keyboard?",
+      "options": [
+        { "text": "10", "correct": false },
+        { "text": "20", "correct": false },
+        { "text": "26", "correct": true },
+        { "text": "36", "correct": false }
+      ],
+      "topic": "SA3 Ch 4: Touch to type"
+    },
+    {
+      "id": 88,
+      "question": "Digital drawing apps let us draw and colour on a computer without messy ___.",
+      "options": [
+        { "text": "Monitor", "correct": false },
+        { "text": "Keyboard", "correct": false },
+        { "text": "Mouse", "correct": false },
+        { "text": "Real paint & brushes", "correct": true }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 89,
+      "question": "Which tool in a drawing program works like a paintbrush to draw freehand?",
+      "options": [
+        { "text": "Brush / Paint tool", "correct": true },
+        { "text": "Eraser tool", "correct": false },
+        { "text": "Save tool", "correct": false },
+        { "text": "Quit tool", "correct": false }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 90,
+      "question": "Which tool is used to remove a mistake from your drawing?",
+      "options": [
+        { "text": "Fill tool", "correct": false },
+        { "text": "Eraser tool", "correct": true },
+        { "text": "Line tool", "correct": false },
+        { "text": "Stamp tool", "correct": false }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 91,
+      "question": "Which tool fills a closed shape with colour in one click?",
+      "options": [
+        { "text": "Eraser tool", "correct": false },
+        { "text": "Text tool", "correct": false },
+        { "text": "Fill / Bucket tool", "correct": true },
+        { "text": "Line tool", "correct": false }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 92,
+      "question": "Which tool lets us add ready-made pictures or stickers (like in Tux Paint)?",
+      "options": [
+        { "text": "Eraser tool", "correct": false },
+        { "text": "Line tool", "correct": false },
+        { "text": "Undo tool", "correct": false },
+        { "text": "Stamp tool", "correct": true }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 93,
+      "question": "Which button takes back your very last drawing step if you made a mistake?",
+      "options": [
+        { "text": "Undo button", "correct": true },
+        { "text": "New button", "correct": false },
+        { "text": "Save button", "correct": false },
+        { "text": "Print button", "correct": false }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 94,
+      "question": "Which tool helps you draw neat circles, squares, and triangles?",
+      "options": [
+        { "text": "Eraser tool", "correct": false },
+        { "text": "Shapes tool", "correct": true },
+        { "text": "Audio tool", "correct": false },
+        { "text": "Quit tool", "correct": false }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 95,
+      "question": "Where do you pick different colours while drawing on a computer?",
+      "options": [
+        { "text": "Keyboard", "correct": false },
+        { "text": "CPU box", "correct": false },
+        { "text": "Color Palette", "correct": true },
+        { "text": "Power button", "correct": false }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 96,
+      "question": "Which key erases the character to the RIGHT of the cursor?",
+      "options": [
+        { "text": "Delete key", "correct": true },
+        { "text": "Spacebar", "correct": false },
+        { "text": "Enter key", "correct": false },
+        { "text": "Caps Lock", "correct": false }
+      ],
+      "topic": "SA3 Ch 4: Touch to type"
+    },
+    {
+      "id": 97,
+      "question": "The Shift key is held with a letter key to type a ___ letter.",
+      "options": [
+        { "text": "Small", "correct": false },
+        { "text": "Capital", "correct": true },
+        { "text": "Number", "correct": false },
+        { "text": "Blank", "correct": false }
+      ],
+      "topic": "SA3 Ch 4: Touch to type"
+    },
+    {
+      "id": 98,
+      "question": "Good typing posture means keeping your back ___ while sitting at the computer.",
+      "options": [
+        { "text": "Bent over", "correct": false },
+        { "text": "Sideways", "correct": false },
+        { "text": "Straight", "correct": true },
+        { "text": "Lying down", "correct": false }
+      ],
+      "topic": "SA3 Ch 4: Touch to type"
+    },
+    {
+      "id": 99,
+      "question": "Which is the longest key at the bottom of the keyboard?",
+      "options": [
+        { "text": "Enter key", "correct": false },
+        { "text": "Backspace", "correct": false },
+        { "text": "Shift key", "correct": false },
+        { "text": "Spacebar", "correct": true }
+      ],
+      "topic": "SA3 Ch 4: Touch to type"
+    },
+    {
+      "id": 100,
+      "question": "How many Shift keys does a standard keyboard usually have?",
+      "options": [
+        { "text": "2", "correct": true },
+        { "text": "1", "correct": false },
+        { "text": "5", "correct": false },
+        { "text": "10", "correct": false }
+      ],
+      "topic": "SA3 Ch 4: Touch to type"
+    },
+    {
+      "id": 101,
+      "question": "Which key lets us type symbols like !, @, or # above the number keys?",
+      "options": [
+        { "text": "Spacebar", "correct": false },
+        { "text": "Shift key", "correct": true },
+        { "text": "Arrow key", "correct": false },
+        { "text": "Tab key", "correct": false }
+      ],
+      "topic": "SA3 Ch 4: Touch to type"
+    },
+    {
+      "id": 102,
+      "question": "The blinking vertical line on the screen that shows where typed letters appear is the ___.",
+      "options": [
+        { "text": "Desktop", "correct": false },
+        { "text": "Folder", "correct": false },
+        { "text": "Cursor", "correct": true },
+        { "text": "Printer", "correct": false }
+      ],
+      "topic": "SA3 Ch 4: Touch to type"
+    },
+    {
+      "id": 103,
+      "question": "Which tool in Paint lets us draw straight lines cleanly?",
+      "options": [
+        { "text": "Eraser tool", "correct": false },
+        { "text": "Stamp tool", "correct": false },
+        { "text": "Fill tool", "correct": false },
+        { "text": "Line tool", "correct": true }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 104,
+      "question": "Which tool lets us add words or our name onto a digital painting?",
+      "options": [
+        { "text": "Text tool", "correct": true },
+        { "text": "Eraser tool", "correct": false },
+        { "text": "Bucket tool", "correct": false },
+        { "text": "Line tool", "correct": false }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 105,
+      "question": "What do we click to start a fresh blank drawing canvas?",
+      "options": [
+        { "text": "Quit", "correct": false },
+        { "text": "New", "correct": true },
+        { "text": "Eraser", "correct": false },
+        { "text": "Undo", "correct": false }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 106,
+      "question": "Which tool in Tux Paint adds fun effects like rainbow, grass, or bricks?",
+      "options": [
+        { "text": "Eraser tool", "correct": false },
+        { "text": "Text tool", "correct": false },
+        { "text": "Magic tool", "correct": true },
+        { "text": "Save tool", "correct": false }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 107,
+      "question": "To keep your computer drawing so you can open it again later, click ___.",
+      "options": [
+        { "text": "Erase", "correct": false },
+        { "text": "Quit", "correct": false },
+        { "text": "Undo", "correct": false },
+        { "text": "Save", "correct": true }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 108,
+      "question": "The white area where you draw pictures in a Paint app is called the ___.",
+      "options": [
+        { "text": "Canvas / Drawing area", "correct": true },
+        { "text": "Keyboard", "correct": false },
+        { "text": "CPU", "correct": false },
+        { "text": "Speaker", "correct": false }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 109,
+      "question": "If you undo something by mistake, which button brings it back?",
+      "options": [
+        { "text": "Eraser", "correct": false },
+        { "text": "Redo", "correct": true },
+        { "text": "New", "correct": false },
+        { "text": "Save", "correct": false }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
+    },
+    {
+      "id": 110,
+      "question": "Which device is easiest to drag and draw curves with in Paint without Paint?",
+      "options": [
+        { "text": "Printer", "correct": false },
+        { "text": "Speaker", "correct": false },
+        { "text": "Mouse", "correct": true },
+        { "text": "Scanner", "correct": false }
+      ],
+      "topic": "SA3 Ch 5: Paint without Paint"
     }
   ]
 }

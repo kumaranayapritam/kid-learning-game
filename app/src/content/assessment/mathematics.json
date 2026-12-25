@@ -3450,6 +3450,171 @@
         }
       ],
       "topic": "Word Problems"
+    },
+    {
+      "id": 151,
+      "question": "24 + 13 = ?",
+      "options": [
+        { "text": "36", "correct": false },
+        { "text": "37", "correct": true },
+        { "text": "38", "correct": false },
+        { "text": "27", "correct": false }
+      ],
+      "topic": "SA3 Ch 6: Adding Greater Numbers"
+    },
+    {
+      "id": 152,
+      "question": "45 + 30 = ?",
+      "options": [
+        { "text": "75", "correct": true },
+        { "text": "65", "correct": false },
+        { "text": "85", "correct": false },
+        { "text": "55", "correct": false }
+      ],
+      "topic": "SA3 Ch 6: Adding Greater Numbers"
+    },
+    {
+      "id": 153,
+      "question": "52 + 26 = ?",
+      "options": [
+        { "text": "68", "correct": false },
+        { "text": "88", "correct": false },
+        { "text": "78", "correct": true },
+        { "text": "76", "correct": false }
+      ],
+      "topic": "SA3 Ch 6: Adding Greater Numbers"
+    },
+    {
+      "id": 154,
+      "question": "63 + 8 = ?",
+      "options": [
+        { "text": "69", "correct": false },
+        { "text": "70", "correct": false },
+        { "text": "72", "correct": false },
+        { "text": "71", "correct": true }
+      ],
+      "topic": "SA3 Ch 6: Adding Greater Numbers"
+    },
+    {
+      "id": 155,
+      "question": "39 + 40 = ?",
+      "options": [
+        { "text": "79", "correct": true },
+        { "text": "69", "correct": false },
+        { "text": "89", "correct": false },
+        { "text": "49", "correct": false }
+      ],
+      "topic": "SA3 Ch 6: Adding Greater Numbers"
+    },
+    {
+      "id": 156,
+      "question": "A fruit seller has 34 apples and 25 oranges. How many fruits in total?",
+      "options": [
+        { "text": "49", "correct": false },
+        { "text": "59", "correct": true },
+        { "text": "69", "correct": false },
+        { "text": "11", "correct": false }
+      ],
+      "topic": "SA3 Ch 6: Adding Greater Numbers"
+    },
+    {
+      "id": 157,
+      "question": "Measuring the length of a desk with your stretched hand uses a ___.",
+      "options": [
+        { "text": "Footspan", "correct": false },
+        { "text": "Cubit", "correct": false },
+        { "text": "Handspan", "correct": true },
+        { "text": "Litre", "correct": false }
+      ],
+      "topic": "SA3 Ch 8: Measurement"
+    },
+    {
+      "id": 158,
+      "question": "The distance from your elbow to the tip of your middle finger is a ___.",
+      "options": [
+        { "text": "Handspan", "correct": false },
+        { "text": "Pace", "correct": false },
+        { "text": "Finger", "correct": false },
+        { "text": "Cubit", "correct": true }
+      ],
+      "topic": "SA3 Ch 8: Measurement"
+    },
+    {
+      "id": 159,
+      "question": "Which is the HEAVIEST among a feather, a pencil, and a watermelon?",
+      "options": [
+        { "text": "Watermelon", "correct": true },
+        { "text": "Feather", "correct": false },
+        { "text": "Pencil", "correct": false },
+        { "text": "All equal", "correct": false }
+      ],
+      "topic": "SA3 Ch 8: Measurement"
+    },
+    {
+      "id": 160,
+      "question": "Which container holds the LEAST water: a spoon, a mug, or a bucket?",
+      "options": [
+        { "text": "Mug", "correct": false },
+        { "text": "Spoon", "correct": true },
+        { "text": "Bucket", "correct": false },
+        { "text": "All equal", "correct": false }
+      ],
+      "topic": "SA3 Ch 8: Measurement"
+    },
+    {
+      "id": 161,
+      "question": "A giraffe is ___ than a goat.",
+      "options": [
+        { "text": "Shorter", "correct": false },
+        { "text": "Lighter", "correct": false },
+        { "text": "Taller", "correct": true },
+        { "text": "Thinner", "correct": false }
+      ],
+      "topic": "SA3 Ch 8: Measurement"
+    },
+    {
+      "id": 162,
+      "question": "Class 1 favourite fruits: Mango = 14, Apple = 9, Banana = 11. Which fruit is liked the MOST?",
+      "options": [
+        { "text": "Apple", "correct": false },
+        { "text": "Banana", "correct": false },
+        { "text": "All equal", "correct": false },
+        { "text": "Mango", "correct": true }
+      ],
+      "topic": "SA3 Ch 11: Data"
+    },
+    {
+      "id": 163,
+      "question": "In a toy box: 6 cars, 4 balls, 8 blocks. How many toys in all?",
+      "options": [
+        { "text": "18", "correct": true },
+        { "text": "16", "correct": false },
+        { "text": "20", "correct": false },
+        { "text": "14", "correct": false }
+      ],
+      "topic": "SA3 Ch 11: Data"
+    },
+    {
+      "id": 164,
+      "question": "Stickers collected: Diya = 15, Kabir = 10. How many MORE stickers does Diya have than Kabir?",
+      "options": [
+        { "text": "25", "correct": false },
+        { "text": "5", "correct": true },
+        { "text": "10", "correct": false },
+        { "text": "15", "correct": false }
+      ],
+      "topic": "SA3 Ch 11: Data"
+    },
+    {
+      "id": 165,
+      "question": "Arranging pictures or numbers in a table to count easily is called ___ handling.",
+      "options": [
+        { "text": "Time", "correct": false },
+        { "text": "Money", "correct": false },
+        { "text": "Data", "correct": true },
+        { "text": "Shape", "correct": false }
+      ],
+      "topic": "SA3 Ch 11: Data"
     }
   ]
 }

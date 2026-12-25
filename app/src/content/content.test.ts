@@ -18,19 +18,19 @@ const EXPECTED_MODULES: Record<string, number> = {
   kannada: 14,
   hindi: 23,
   science: 18,
-  computer: 6,
+  computer: 7,
   rhymes: 2,
   gk: 9,
   mental_math: 17,
 };
 
 const EXPECTED_ASSESSMENT: Record<string, number> = {
-  mathematics: 150,
-  english: 107,
-  hindi: 73,
-  computer: 80,
-  kannada: 71,
-  evs: 84,
+  mathematics: 165,
+  english: 126,
+  hindi: 110,
+  computer: 110,
+  kannada: 110,
+  evs: 110,
 };
 
 describe('content schemas', () => {
@@ -55,16 +55,17 @@ describe('count parity with v1 sources', () => {
     expect(STORIES.stories).toHaveLength(10);
   });
 
-  it('has the full 565-question assessment bank', () => {
+  it('has the full 731-question assessment bank (at least 100 per subject)', () => {
     expect(ASSESSMENT_SUBJECTS.map((s) => s.id).sort()).toEqual(
       Object.keys(EXPECTED_ASSESSMENT).sort(),
     );
     let total = 0;
     for (const subject of ASSESSMENT_SUBJECTS) {
       expect(subject.questions, subject.id).toHaveLength(EXPECTED_ASSESSMENT[subject.id]!);
+      expect(subject.questions.length, subject.id).toBeGreaterThanOrEqual(100);
       total += subject.questions.length;
     }
-    expect(total).toBe(565);
+    expect(total).toBe(731);
   });
 
   it('never drops below the frozen v1 baseline (conversion manifest)', () => {

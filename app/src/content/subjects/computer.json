@@ -597,6 +597,104 @@
           "options": ["Humans", "Birds", "Trees", "Clouds"]
         }
       ]
+    },
+    {
+      "id": "comp_paint_tux",
+      "title": "Paint without Paint (Drawing Tools)",
+      "type": "scienceMcq",
+      "questions": 10,
+      "items": [
+        {
+          "question": "Digital drawing apps let us paint on a screen without messy ___.",
+          "visual": "🎨",
+          "answer": "Real paint",
+          "options": ["Real paint", "Keyboard", "Monitor", "Mouse"]
+        },
+        {
+          "question": "Which tool works like a paintbrush for freehand drawing?",
+          "visual": "🖌️",
+          "answer": "Brush tool",
+          "options": ["Brush tool", "Eraser tool", "Save tool", "Quit tool"]
+        },
+        {
+          "question": "Which tool removes mistakes from your drawing?",
+          "visual": "🧽",
+          "answer": "Eraser tool",
+          "options": ["Eraser tool", "Fill tool", "Line tool", "Stamp tool"]
+        },
+        {
+          "question": "Which tool fills a closed shape with colour in one click?",
+          "visual": "🪣",
+          "answer": "Fill / Bucket tool",
+          "options": ["Fill / Bucket tool", "Eraser tool", "Text tool", "Line tool"]
+        },
+        {
+          "question": "Which tool draws straight lines?",
+          "visual": "📏",
+          "answer": "Line tool",
+          "options": ["Line tool", "Stamp tool", "Eraser tool", "Fill tool"]
+        },
+        {
+          "question": "Which tool draws circles, squares, and triangles?",
+          "visual": "🔷",
+          "answer": "Shapes tool",
+          "options": ["Shapes tool", "Text tool", "Eraser tool", "Save tool"]
+        },
+        {
+          "question": "Which tool adds ready-made stickers or pictures in Tux Paint?",
+          "visual": "🌟",
+          "answer": "Stamp tool",
+          "options": ["Stamp tool", "Line tool", "Undo tool", "Eraser tool"]
+        },
+        {
+          "question": "Which tool adds fun effects like rainbow or bricks in Tux Paint?",
+          "visual": "🪄",
+          "answer": "Magic tool",
+          "options": ["Magic tool", "Text tool", "Eraser tool", "Quit tool"]
+        },
+        {
+          "question": "Which tool lets us type words onto our drawing?",
+          "visual": "🔤",
+          "answer": "Text tool",
+          "options": ["Text tool", "Bucket tool", "Line tool", "Stamp tool"]
+        },
+        {
+          "question": "Which button takes back your very last drawing step?",
+          "visual": "↩️",
+          "answer": "Undo",
+          "options": ["Undo", "New", "Save", "Print"]
+        },
+        {
+          "question": "Which button brings back an undone step?",
+          "visual": "↪️",
+          "answer": "Redo",
+          "options": ["Redo", "Eraser", "New", "Quit"]
+        },
+        {
+          "question": "Where do you choose different colours for your brush?",
+          "visual": "🎨",
+          "answer": "Color Palette",
+          "options": ["Color Palette", "Power button", "CPU", "Speaker"]
+        },
+        {
+          "question": "Which button saves your drawing so you can open it later?",
+          "visual": "💾",
+          "answer": "Save",
+          "options": ["Save", "Erase", "Quit", "Undo"]
+        },
+        {
+          "question": "Which button opens a fresh blank drawing canvas?",
+          "visual": "📄",
+          "answer": "New",
+          "options": ["New", "Quit", "Redo", "Eraser"]
+        },
+        {
+          "question": "The white area where we draw on screen is called the ___.",
+          "visual": "🖼️",
+          "answer": "Canvas",
+          "options": ["Canvas", "Keyboard", "Mouse pad", "Wire"]
+        }
+      ]
     }
   ]
 }

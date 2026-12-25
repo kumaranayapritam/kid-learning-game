@@ -2461,6 +2461,215 @@
         }
       ],
       "topic": "Grammar: Adjectives"
+    },
+    {
+      "id": 108,
+      "question": "Which organ inside our chest beats \"lub-dub\" to pump blood?",
+      "options": [
+        { "text": "Stomach", "correct": false },
+        { "text": "Heart", "correct": true },
+        { "text": "Nose", "correct": false },
+        { "text": "Ear", "correct": false }
+      ],
+      "topic": "SA3 Prose: Listen to my Body"
+    },
+    {
+      "id": 109,
+      "question": "What sound does our tummy often make when we feel hungry?",
+      "options": [
+        { "text": "A rumble / growl", "correct": true },
+        { "text": "A clap", "correct": false },
+        { "text": "A whistle", "correct": false },
+        { "text": "A ring", "correct": false }
+      ],
+      "topic": "SA3 Prose: Listen to my Body"
+    },
+    {
+      "id": 110,
+      "question": "Which body parts help us breathe fresh air in and out?",
+      "options": [
+        { "text": "Ears", "correct": false },
+        { "text": "Teeth", "correct": false },
+        { "text": "Lungs", "correct": true },
+        { "text": "Nails", "correct": false }
+      ],
+      "topic": "SA3 Prose: Listen to my Body"
+    },
+    {
+      "id": 111,
+      "question": "When our body feels tired and we yawn, what does it need?",
+      "options": [
+        { "text": "Loud noise", "correct": false },
+        { "text": "Heavy work", "correct": false },
+        { "text": "Ice cream", "correct": false },
+        { "text": "Rest and sleep", "correct": true }
+      ],
+      "topic": "SA3 Prose: Listen to my Body"
+    },
+    {
+      "id": 112,
+      "question": "Which of these is a safe pet animal to keep at home?",
+      "options": [
+        { "text": "Dog", "correct": true },
+        { "text": "Lion", "correct": false },
+        { "text": "Crocodile", "correct": false },
+        { "text": "Tiger", "correct": false }
+      ],
+      "topic": "SA3 Prose: I want a Pet"
+    },
+    {
+      "id": 113,
+      "question": "Who should we take our pet to if it falls sick?",
+      "options": [
+        { "text": "A mechanic", "correct": false },
+        { "text": "A vet (animal doctor)", "correct": true },
+        { "text": "A pilot", "correct": false },
+        { "text": "A tailor", "correct": false }
+      ],
+      "topic": "SA3 Prose: I want a Pet"
+    },
+    {
+      "id": 114,
+      "question": "What does a pet rabbit love to eat?",
+      "options": [
+        { "text": "Stones", "correct": false },
+        { "text": "Paper", "correct": false },
+        { "text": "Carrots and leafy greens", "correct": true },
+        { "text": "Shoes", "correct": false }
+      ],
+      "topic": "SA3 Prose: I want a Pet"
+    },
+    {
+      "id": 115,
+      "question": "In \"What do They Do?\", what do birds do in the sky?",
+      "options": [
+        { "text": "Swim", "correct": false },
+        { "text": "Bake", "correct": false },
+        { "text": "Drive", "correct": false },
+        { "text": "Fly", "correct": true }
+      ],
+      "topic": "SA3 Poem: What do They Do?"
+    },
+    {
+      "id": 116,
+      "question": "What do busy bees do around flowers?",
+      "options": [
+        { "text": "Buzz and collect nectar", "correct": true },
+        { "text": "Bark loudly", "correct": false },
+        { "text": "Swim in oceans", "correct": false },
+        { "text": "Drive buses", "correct": false }
+      ],
+      "topic": "SA3 Poem: What do They Do?"
+    },
+    {
+      "id": 117,
+      "question": "Sita is absent today. ___ is not well.",
+      "options": [
+        { "text": "He", "correct": false },
+        { "text": "She", "correct": true },
+        { "text": "It", "correct": false },
+        { "text": "We", "correct": false }
+      ],
+      "topic": "SA3 Grammar: Pronouns"
+    },
+    {
+      "id": 118,
+      "question": "My brother and I like cycling. ___ ride in the evening.",
+      "options": [
+        { "text": "He", "correct": false },
+        { "text": "She", "correct": false },
+        { "text": "We", "correct": true },
+        { "text": "It", "correct": false }
+      ],
+      "topic": "SA3 Grammar: Pronouns"
+    },
+    {
+      "id": 119,
+      "question": "Look at that parrot. ___ has green feathers.",
+      "options": [
+        { "text": "He", "correct": false },
+        { "text": "She", "correct": false },
+        { "text": "They", "correct": false },
+        { "text": "It", "correct": true }
+      ],
+      "topic": "SA3 Grammar: Pronouns"
+    },
+    {
+      "id": 120,
+      "question": "Fill in the article: \"I ate ___ orange after lunch.\"",
+      "options": [
+        { "text": "an", "correct": true },
+        { "text": "a", "correct": false },
+        { "text": "the", "correct": false },
+        { "text": "none", "correct": false }
+      ],
+      "topic": "SA3 Grammar: Articles"
+    },
+    {
+      "id": 121,
+      "question": "Fill in the article: \"___ moon shines brightly at night.\"",
+      "options": [
+        { "text": "A", "correct": false },
+        { "text": "The", "correct": true },
+        { "text": "An", "correct": false },
+        { "text": "None", "correct": false }
+      ],
+      "topic": "SA3 Grammar: Articles"
+    },
+    {
+      "id": 122,
+      "question": "___ are sweet mangoes in my basket right here.",
+      "options": [
+        { "text": "Those", "correct": false },
+        { "text": "This", "correct": false },
+        { "text": "These", "correct": true },
+        { "text": "That", "correct": false }
+      ],
+      "topic": "SA3 Grammar: This, that, these, those"
+    },
+    {
+      "id": 123,
+      "question": "___ is an aeroplane flying high up in the sky.",
+      "options": [
+        { "text": "This", "correct": false },
+        { "text": "These", "correct": false },
+        { "text": "Those", "correct": false },
+        { "text": "That", "correct": true }
+      ],
+      "topic": "SA3 Grammar: This, that, these, those"
+    },
+    {
+      "id": 124,
+      "question": "Fill in the blank: \"I ___ reading my English storybook.\"",
+      "options": [
+        { "text": "am", "correct": true },
+        { "text": "is", "correct": false },
+        { "text": "are", "correct": false },
+        { "text": "were", "correct": false }
+      ],
+      "topic": "SA3 Grammar: Doing words & am, is, are"
+    },
+    {
+      "id": 125,
+      "question": "Fill in the blank: \"The children ___ singing a poem.\"",
+      "options": [
+        { "text": "is", "correct": false },
+        { "text": "are", "correct": true },
+        { "text": "am", "correct": false },
+        { "text": "has", "correct": false }
+      ],
+      "topic": "SA3 Grammar: Doing words & am, is, are"
+    },
+    {
+      "id": 126,
+      "question": "Find the doing word (action word) in: \"The frog jumps into the pond.\"",
+      "options": [
+        { "text": "frog", "correct": false },
+        { "text": "pond", "correct": false },
+        { "text": "jumps", "correct": true },
+        { "text": "the", "correct": false }
+      ],
+      "topic": "SA3 Grammar: Doing words & am, is, are"
     }
   ]
 }

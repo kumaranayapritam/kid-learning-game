@@ -1633,6 +1633,435 @@
         }
       ],
       "topic": "Kannada - Opposites"
+    },
+    {
+      "id": 72,
+      "question": "ಕನ್ನಡ ವರ್ಣಮಾಲೆಯಲ್ಲಿ ಸ್ವರಗಳು (ಅ ಇಂದ ಔ ವರೆಗೆ) ಎಷ್ಟು ಇವೆ?",
+      "options": [
+        { "text": "10", "correct": false },
+        { "text": "13", "correct": true },
+        { "text": "15", "correct": false },
+        { "text": "34", "correct": false }
+      ],
+      "topic": "SA3 Kannada: Varnamale"
+    },
+    {
+      "id": 73,
+      "question": "ಕನ್ನಡದಲ್ಲಿ ಯೋಗವಾಹಗಳು ಯಾವುವು?",
+      "options": [
+        { "text": "ಅಂ, ಅಃ", "correct": true },
+        { "text": "ಅ, ಆ", "correct": false },
+        { "text": "ಕ, ಖ", "correct": false },
+        { "text": "ಎ, ಏ", "correct": false }
+      ],
+      "topic": "SA3 Kannada: Varnamale"
+    },
+    {
+      "id": 74,
+      "question": "ಕನ್ನಡ ವರ್ಣಮಾಲೆಯಲ್ಲಿ ವ್ಯಂಜನಗಳು (ಕ ಇಂದ ಳ ವರೆಗೆ) ಎಷ್ಟು ಇವೆ?",
+      "options": [
+        { "text": "13", "correct": false },
+        { "text": "20", "correct": false },
+        { "text": "34", "correct": true },
+        { "text": "15", "correct": false }
+      ],
+      "topic": "SA3 Kannada: Varnamale"
+    },
+    {
+      "id": 75,
+      "question": "\"ಇ\" ನಂತರ ಬರುವ ಸ್ವರಾಕ್ಷರ ಯಾವುದು?",
+      "options": [
+        { "text": "ಅ", "correct": false },
+        { "text": "ಉ", "correct": false },
+        { "text": "ಎ", "correct": false },
+        { "text": "ಈ", "correct": true }
+      ],
+      "topic": "SA3 Kannada: Varnamale"
+    },
+    {
+      "id": 76,
+      "question": "\"ಒ\" ಮತ್ತು \"ಔ\" ನಡುವೆ ಬರುವ ಅಕ್ಷರ ಯಾವುದು?",
+      "options": [
+        { "text": "ಓ", "correct": true },
+        { "text": "ಐ", "correct": false },
+        { "text": "ಎ", "correct": false },
+        { "text": "ಅಂ", "correct": false }
+      ],
+      "topic": "SA3 Kannada: Varnamale"
+    },
+    {
+      "id": 77,
+      "question": "ಕನ್ನಡ ವರ್ಣಮಾಲೆಯ ಮೊದಲ ಅಕ್ಷರ ಯಾವುದು?",
+      "options": [
+        { "text": "ಆ", "correct": false },
+        { "text": "ಅ", "correct": true },
+        { "text": "ಕ", "correct": false },
+        { "text": "ಅಃ", "correct": false }
+      ],
+      "topic": "SA3 Kannada: Varnamale"
+    },
+    {
+      "id": 78,
+      "question": "\"ಅ\" ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಪದ ಯಾವುದು?",
+      "options": [
+        { "text": "ಆನೆ (Elephant)", "correct": false },
+        { "text": "ಇಲಿ (Mouse)", "correct": false },
+        { "text": "ಅಮ್ಮ (Mother)", "correct": true },
+        { "text": "ಊಟ (Meal)", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 79,
+      "question": "\"ಆ\" ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಪ್ರಾಣಿ ಯಾವುದು?",
+      "options": [
+        { "text": "ಅಳಿಲು (Squirrel)", "correct": false },
+        { "text": "ಇರುವೆ (Ant)", "correct": false },
+        { "text": "ಒಂಟೆ (Camel)", "correct": false },
+        { "text": "ಆನೆ (Elephant)", "correct": true }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 80,
+      "question": "\"ಇ\" ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಪದ ಯಾವುದು?",
+      "options": [
+        { "text": "ಇಲಿ (Mouse)", "correct": true },
+        { "text": "ಈರುಳ್ಳಿ (Onion)", "correct": false },
+        { "text": "ಉಂಗುರ (Ring)", "correct": false },
+        { "text": "ಎಲೆ (Leaf)", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 81,
+      "question": "\"ಈ\" ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ತರಕಾರಿ ಯಾವುದು?",
+      "options": [
+        { "text": "ಇರುವೆ (Ant)", "correct": false },
+        { "text": "ಈರುಳ್ಳಿ (Onion)", "correct": true },
+        { "text": "ಊರು (Village)", "correct": false },
+        { "text": "ಏಣಿ (Ladder)", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 82,
+      "question": "\"ಉ\" ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಪದ ಯಾವುದು?",
+      "options": [
+        { "text": "ಊಟ (Meal)", "correct": false },
+        { "text": "ಒಂದು (One)", "correct": false },
+        { "text": "ಉಂಗುರ (Ring)", "correct": true },
+        { "text": "ಅಮ್ಮ (Mother)", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 83,
+      "question": "\"ಊ\" ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಪದ ಯಾವುದು?",
+      "options": [
+        { "text": "ಉಡುಗೊರೆ (Gift)", "correct": false },
+        { "text": "ಎತ್ತು (Ox)", "correct": false },
+        { "text": "ಐದು (Five)", "correct": false },
+        { "text": "ಊಟ (Meal)", "correct": true }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 84,
+      "question": "\"ಋ\" ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಪದ ಯಾವುದು?",
+      "options": [
+        { "text": "ಋಷಿ (Sage)", "correct": true },
+        { "text": "ಎಲೆ (Leaf)", "correct": false },
+        { "text": "ಓದು (Read)", "correct": false },
+        { "text": "ಔಷಧ (Medicine)", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 85,
+      "question": "\"ಎ\" ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಪದ ಯಾವುದು?",
+      "options": [
+        { "text": "ಏಣಿ (Ladder)", "correct": false },
+        { "text": "ಎಲೆ (Leaf)", "correct": true },
+        { "text": "ಐದು (Five)", "correct": false },
+        { "text": "ಇಲಿ (Mouse)", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 86,
+      "question": "\"ಏ\" ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಪದ ಯಾವುದು?",
+      "options": [
+        { "text": "ಎಲೆ (Leaf)", "correct": false },
+        { "text": "ಒಂಟೆ (Camel)", "correct": false },
+        { "text": "ಏಣಿ (Ladder)", "correct": true },
+        { "text": "ಅಂಗಿ (Shirt)", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 87,
+      "question": "\"ಐ\" ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಸಂಖ್ಯೆ ಯಾವುದು?",
+      "options": [
+        { "text": "ಒಂದು (One)", "correct": false },
+        { "text": "ಎರಡು (Two)", "correct": false },
+        { "text": "ಹತ್ತು (Ten)", "correct": false },
+        { "text": "ಐದು (Five)", "correct": true }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 88,
+      "question": "\"ಒ\" ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಪ್ರಾಣಿ ಯಾವುದು?",
+      "options": [
+        { "text": "ಒಂಟೆ (Camel)", "correct": true },
+        { "text": "ಆನೆ (Elephant)", "correct": false },
+        { "text": "ಇಲಿ (Mouse)", "correct": false },
+        { "text": "ಏಡಿ (Crab)", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 89,
+      "question": "\"ಓ\" ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಕ್ರಿಯಾಪದ ಯಾವುದು?",
+      "options": [
+        { "text": "ಊಟ (Meal)", "correct": false },
+        { "text": "ಓದು (Read)", "correct": true },
+        { "text": "ಒಂದು (One)", "correct": false },
+        { "text": "ಔಷಧ (Medicine)", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 90,
+      "question": "\"ಔ\" ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಪದ ಯಾವುದು?",
+      "options": [
+        { "text": "ಓಲೆ (Letter)", "correct": false },
+        { "text": "ಅಂಗಿ (Shirt)", "correct": false },
+        { "text": "ಔಷಧ (Medicine)", "correct": true },
+        { "text": "ಉಂಗುರ (Ring)", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 91,
+      "question": "\"ಅಂ\" ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುವ ಪದ ಯಾವುದು?",
+      "options": [
+        { "text": "ಅರಸ (King)", "correct": false },
+        { "text": "ಆಟ (Play)", "correct": false },
+        { "text": "ಇರುವೆ (Ant)", "correct": false },
+        { "text": "ಅಂಗಿ (Shirt)", "correct": true }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 92,
+      "question": "\"ಅ\" ಮತ್ತು \"ಇ\" ನಡುವೆ ಬರುವ ಸ್ವರಾಕ್ಷರ ಯಾವುದು?",
+      "options": [
+        { "text": "ಆ", "correct": true },
+        { "text": "ಈ", "correct": false },
+        { "text": "ಉ", "correct": false },
+        { "text": "ಎ", "correct": false }
+      ],
+      "topic": "SA3 Kannada: Varnamale"
+    },
+    {
+      "id": 93,
+      "question": "\"ಉ\" ನಂತರ ಬರುವ ಸ್ವರಾಕ್ಷರ ಯಾವುದು?",
+      "options": [
+        { "text": "ಇ", "correct": false },
+        { "text": "ಊ", "correct": true },
+        { "text": "ಋ", "correct": false },
+        { "text": "ಎ", "correct": false }
+      ],
+      "topic": "SA3 Kannada: Varnamale"
+    },
+    {
+      "id": 94,
+      "question": "\"ಎ\" ನಂತರ ಬರುವ ಸ್ವರಾಕ್ಷರ ಯಾವುದು?",
+      "options": [
+        { "text": "ಐ", "correct": false },
+        { "text": "ಒ", "correct": false },
+        { "text": "ಏ", "correct": true },
+        { "text": "ಋ", "correct": false }
+      ],
+      "topic": "SA3 Kannada: Varnamale"
+    },
+    {
+      "id": 95,
+      "question": "\"ಕ\" ವರ್ಗದ ಮೊದಲ ಅಕ್ಷರ ಯಾವುದು?",
+      "options": [
+        { "text": "ಖ", "correct": false },
+        { "text": "ಗ", "correct": false },
+        { "text": "ಚ", "correct": false },
+        { "text": "ಕ", "correct": true }
+      ],
+      "topic": "SA3 Kannada: Varnamale"
+    },
+    {
+      "id": 96,
+      "question": "\"ಕ\" ಮತ್ತು \"ಗ\" ನಡುವೆ ಬರುವ ವ್ಯಂಜನ ಯಾವುದು?",
+      "options": [
+        { "text": "ಖ", "correct": true },
+        { "text": "ಘ", "correct": false },
+        { "text": "ಙ", "correct": false },
+        { "text": "ಚ", "correct": false }
+      ],
+      "topic": "SA3 Kannada: Varnamale"
+    },
+    {
+      "id": 97,
+      "question": "\"ಅಂ\" ನಂತರ ಬರುವ ಯೋಗವಾಹ ಅಕ್ಷರ ಯಾವುದು?",
+      "options": [
+        { "text": "ಔ", "correct": false },
+        { "text": "ಅಃ", "correct": true },
+        { "text": "ಕ", "correct": false },
+        { "text": "ಅ", "correct": false }
+      ],
+      "topic": "SA3 Kannada: Varnamale"
+    },
+    {
+      "id": 98,
+      "question": "\"ಪ\" ವರ್ಗದ ಮೊದಲ ಅಕ್ಷರ ಯಾವುದು?",
+      "options": [
+        { "text": "ಫ", "correct": false },
+        { "text": "ಬ", "correct": false },
+        { "text": "ಪ", "correct": true },
+        { "text": "ಮ", "correct": false }
+      ],
+      "topic": "SA3 Kannada: Varnamale"
+    },
+    {
+      "id": 99,
+      "question": "ಕನ್ನಡ ವರ್ಣಮಾಲೆಯ ಕೊನೆಯ ವ್ಯಂಜನಾಕ್ಷರ ಯಾವುದು?",
+      "options": [
+        { "text": "ಹ", "correct": false },
+        { "text": "ಸ", "correct": false },
+        { "text": "ಶ", "correct": false },
+        { "text": "ಳ", "correct": true }
+      ],
+      "topic": "SA3 Kannada: Varnamale"
+    },
+    {
+      "id": 100,
+      "question": "\"ಅರಸ\" ಎಂದರೆ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಏನು?",
+      "options": [
+        { "text": "King", "correct": true },
+        { "text": "Queen", "correct": false },
+        { "text": "Boy", "correct": false },
+        { "text": "Tree", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 101,
+      "question": "\"ಇರುವೆ\" ಎಂದರೆ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಯಾವ ಜೀವಿ?",
+      "options": [
+        { "text": "Bee", "correct": false },
+        { "text": "Ant", "correct": true },
+        { "text": "Bird", "correct": false },
+        { "text": "Fish", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 102,
+      "question": "\"ಈಜು\" ಎಂದರೆ ಏನು?",
+      "options": [
+        { "text": "Run", "correct": false },
+        { "text": "Jump", "correct": false },
+        { "text": "Swim", "correct": true },
+        { "text": "Sleep", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 103,
+      "question": "\"ಉಡುಗೊರೆ\" ಎಂದರೆ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಏನು?",
+      "options": [
+        { "text": "Ring", "correct": false },
+        { "text": "Book", "correct": false },
+        { "text": "Toy", "correct": false },
+        { "text": "Gift", "correct": true }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 104,
+      "question": "\"ಊರು\" ಎಂದರೆ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಏನು?",
+      "options": [
+        { "text": "Village / Town", "correct": true },
+        { "text": "River", "correct": false },
+        { "text": "Forest", "correct": false },
+        { "text": "Mountain", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 105,
+      "question": "\"ಎತ್ತು\" ಎಂದರೆ ಯಾವ ಪ್ರಾಣಿ?",
+      "options": [
+        { "text": "Dog", "correct": false },
+        { "text": "Ox", "correct": true },
+        { "text": "Cat", "correct": false },
+        { "text": "Goat", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 106,
+      "question": "\"ಏಡಿ\" ಎಂದರೆ ಯಾವ ಜಲಜೀವಿ?",
+      "options": [
+        { "text": "Fish", "correct": false },
+        { "text": "Frog", "correct": false },
+        { "text": "Crab", "correct": true },
+        { "text": "Turtle", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 107,
+      "question": "\"ಒಂದು\" ಎಂದರೆ ಯಾವ ಸಂಖ್ಯೆ?",
+      "options": [
+        { "text": "5", "correct": false },
+        { "text": "2", "correct": false },
+        { "text": "10", "correct": false },
+        { "text": "1", "correct": true }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 108,
+      "question": "\"ಓಲೆ\" ಎಂದರೆ ಏನು?",
+      "options": [
+        { "text": "Letter / Earring", "correct": true },
+        { "text": "Ladder", "correct": false },
+        { "text": "Medicine", "correct": false },
+        { "text": "Shirt", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 109,
+      "question": "\"ಅಳಿಲು\" ಎಂದರೆ ಯಾವ ಪ್ರಾಣಿ?",
+      "options": [
+        { "text": "Rabbit", "correct": false },
+        { "text": "Squirrel", "correct": true },
+        { "text": "Monkey", "correct": false },
+        { "text": "Elephant", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
+    },
+    {
+      "id": 110,
+      "question": "\"ದುಃಖ\" ಪದದಲ್ಲಿ ಬರುವ ಯೋಗವಾಹ ಅಕ್ಷರ ಯಾವುದು?",
+      "options": [
+        { "text": "ಅಂ", "correct": false },
+        { "text": "ಆ", "correct": false },
+        { "text": "ಅಃ (ವಿಸರ್ಗ)", "correct": true },
+        { "text": "ಔ", "correct": false }
+      ],
+      "topic": "SA3 Kannada: ಅ to ಅಃ Words"
     }
   ]
 }

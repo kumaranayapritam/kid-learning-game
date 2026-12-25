@@ -1932,6 +1932,292 @@
         }
       ],
       "topic": "Sense Organs"
+    },
+    {
+      "id": 85,
+      "question": "Moving air is called ___.",
+      "options": [
+        { "text": "Water", "correct": false },
+        { "text": "Wind", "correct": true },
+        { "text": "Rain", "correct": false },
+        { "text": "Soil", "correct": false }
+      ],
+      "topic": "SA3 Ch 11: Air"
+    },
+    {
+      "id": 86,
+      "question": "A gentle and pleasant wind is called a ___.",
+      "options": [
+        { "text": "Breeze", "correct": true },
+        { "text": "Storm", "correct": false },
+        { "text": "Thunder", "correct": false },
+        { "text": "Flood", "correct": false }
+      ],
+      "topic": "SA3 Ch 11: Air"
+    },
+    {
+      "id": 87,
+      "question": "A very strong wind with rain and thunder is a ___.",
+      "options": [
+        { "text": "Breeze", "correct": false },
+        { "text": "Cloud", "correct": false },
+        { "text": "Storm", "correct": true },
+        { "text": "Dew", "correct": false }
+      ],
+      "topic": "SA3 Ch 11: Air"
+    },
+    {
+      "id": 88,
+      "question": "Can we see air?",
+      "options": [
+        { "text": "Yes, it is blue", "correct": false },
+        { "text": "Yes, it is white", "correct": false },
+        { "text": "No, it does not exist", "correct": false },
+        { "text": "No, we can only feel it", "correct": true }
+      ],
+      "topic": "SA3 Ch 11: Air"
+    },
+    {
+      "id": 89,
+      "question": "All living things need air to ___.",
+      "options": [
+        { "text": "Breathe", "correct": true },
+        { "text": "Swim", "correct": false },
+        { "text": "Write", "correct": false },
+        { "text": "Sleep", "correct": false }
+      ],
+      "topic": "SA3 Ch 11: Air"
+    },
+    {
+      "id": 90,
+      "question": "Which of these is filled with air to bounce?",
+      "options": [
+        { "text": "Stone", "correct": false },
+        { "text": "Football", "correct": true },
+        { "text": "Brick", "correct": false },
+        { "text": "Book", "correct": false }
+      ],
+      "topic": "SA3 Ch 11: Air"
+    },
+    {
+      "id": 91,
+      "question": "What is the MAIN natural source of water on Earth?",
+      "options": [
+        { "text": "Tap", "correct": false },
+        { "text": "Bottle", "correct": false },
+        { "text": "Rain", "correct": true },
+        { "text": "Bucket", "correct": false }
+      ],
+      "topic": "SA3 Ch 12: Water"
+    },
+    {
+      "id": 92,
+      "question": "Which of these is a natural source of water?",
+      "options": [
+        { "text": "Swimming pool", "correct": false },
+        { "text": "Water tank", "correct": false },
+        { "text": "Plastic bottle", "correct": false },
+        { "text": "River", "correct": true }
+      ],
+      "topic": "SA3 Ch 12: Water"
+    },
+    {
+      "id": 93,
+      "question": "Clean drinking water has no colour, no smell, and no ___.",
+      "options": [
+        { "text": "Taste", "correct": true },
+        { "text": "Weight", "correct": false },
+        { "text": "Drops", "correct": false },
+        { "text": "Coolness", "correct": false }
+      ],
+      "topic": "SA3 Ch 12: Water"
+    },
+    {
+      "id": 94,
+      "question": "How can we make tap water safe for drinking at home?",
+      "options": [
+        { "text": "Add mud", "correct": false },
+        { "text": "Boil or filter it", "correct": true },
+        { "text": "Leave it uncovered", "correct": false },
+        { "text": "Mix oil", "correct": false }
+      ],
+      "topic": "SA3 Ch 12: Water"
+    },
+    {
+      "id": 95,
+      "question": "To save water while brushing teeth, we should ___.",
+      "options": [
+        { "text": "Leave the tap running", "correct": false },
+        { "text": "Splash water", "correct": false },
+        { "text": "Turn off the tap", "correct": true },
+        { "text": "Use a hose", "correct": false }
+      ],
+      "topic": "SA3 Ch 12: Water"
+    },
+    {
+      "id": 96,
+      "question": "Which part of a plant grows under the soil and holds it firmly?",
+      "options": [
+        { "text": "Leaf", "correct": false },
+        { "text": "Flower", "correct": false },
+        { "text": "Fruit", "correct": false },
+        { "text": "Root", "correct": true }
+      ],
+      "topic": "SA3 Ch 3: The World of Plants"
+    },
+    {
+      "id": 97,
+      "question": "Which part of a plant is called its \"food factory\" (kitchen)?",
+      "options": [
+        { "text": "Leaf", "correct": true },
+        { "text": "Root", "correct": false },
+        { "text": "Seed", "correct": false },
+        { "text": "Bark", "correct": false }
+      ],
+      "topic": "SA3 Ch 3: The World of Plants"
+    },
+    {
+      "id": 98,
+      "question": "Big and tall plants with thick woody trunks (like mango and banyan) are called ___.",
+      "options": [
+        { "text": "Herbs", "correct": false },
+        { "text": "Trees", "correct": true },
+        { "text": "Creepers", "correct": false },
+        { "text": "Climbers", "correct": false }
+      ],
+      "topic": "SA3 Ch 3: The World of Plants"
+    },
+    {
+      "id": 99,
+      "question": "Weak plants like money plant and pea that need support to grow upward are called ___.",
+      "options": [
+        { "text": "Trees", "correct": false },
+        { "text": "Shrubs", "correct": false },
+        { "text": "Climbers", "correct": true },
+        { "text": "Herbs", "correct": false }
+      ],
+      "topic": "SA3 Ch 3: The World of Plants"
+    },
+    {
+      "id": 100,
+      "question": "Plants like pumpkin and watermelon that spread along the ground are called ___.",
+      "options": [
+        { "text": "Trees", "correct": false },
+        { "text": "Shrubs", "correct": false },
+        { "text": "Climbers", "correct": false },
+        { "text": "Creepers", "correct": true }
+      ],
+      "topic": "SA3 Ch 3: The World of Plants"
+    },
+    {
+      "id": 101,
+      "question": "Name the four things a plant needs to grow healthy.",
+      "options": [
+        { "text": "Sunlight, air, water, and soil", "correct": true },
+        { "text": "Toys, milk, TV, and sand", "correct": false },
+        { "text": "Darkness, plastic, ice, and oil", "correct": false },
+        { "text": "Only stones and paint", "correct": false }
+      ],
+      "topic": "SA3 Ch 3: The World of Plants"
+    },
+    {
+      "id": 102,
+      "question": "Which gas in the air do human beings and animals breathe in to stay alive?",
+      "options": [
+        { "text": "Oxygen", "correct": true },
+        { "text": "Smoke", "correct": false },
+        { "text": "Dust", "correct": false },
+        { "text": "Steam", "correct": false }
+      ],
+      "topic": "SA3 Ch 11: Air"
+    },
+    {
+      "id": 103,
+      "question": "Air fills up space and has ___.",
+      "options": [
+        { "text": "Colour", "correct": false },
+        { "text": "Weight", "correct": true },
+        { "text": "Taste", "correct": false },
+        { "text": "Smell", "correct": false }
+      ],
+      "topic": "SA3 Ch 11: Air"
+    },
+    {
+      "id": 104,
+      "question": "What helps wet clothes dry faster on a clothesline?",
+      "options": [
+        { "text": "Darkness", "correct": false },
+        { "text": "Rain", "correct": false },
+        { "text": "Sun and moving air (wind)", "correct": true },
+        { "text": "Snow", "correct": false }
+      ],
+      "topic": "SA3 Ch 11: Air"
+    },
+    {
+      "id": 105,
+      "question": "Which of these uses wind energy to turn its blades?",
+      "options": [
+        { "text": "Bicycle", "correct": false },
+        { "text": "Train", "correct": false },
+        { "text": "Clock", "correct": false },
+        { "text": "Windmill", "correct": true }
+      ],
+      "topic": "SA3 Ch 11: Air"
+    },
+    {
+      "id": 106,
+      "question": "Which of these is a waste of water?",
+      "options": [
+        { "text": "Leaving the tap open while playing", "correct": true },
+        { "text": "Using a bucket for bathing", "correct": false },
+        { "text": "Closing a dripping tap", "correct": false },
+        { "text": "Watering plants with leftover water", "correct": false }
+      ],
+      "topic": "SA3 Ch 12: Water"
+    },
+    {
+      "id": 107,
+      "question": "We store drinking water cleanly at home in a ___ container.",
+      "options": [
+        { "text": "Dirty", "correct": false },
+        { "text": "Covered and clean", "correct": true },
+        { "text": "Open", "correct": false },
+        { "text": "Broken", "correct": false }
+      ],
+      "topic": "SA3 Ch 12: Water"
+    },
+    {
+      "id": 108,
+      "question": "A baby plant inside a seed grows into a new plant when it gets air, warmth, and ___.",
+      "options": [
+        { "text": "Plastic", "correct": false },
+        { "text": "Sand only", "correct": false },
+        { "text": "Water", "correct": true },
+        { "text": "Salt", "correct": false }
+      ],
+      "topic": "SA3 Ch 3: The World of Plants"
+    },
+    {
+      "id": 109,
+      "question": "Small plants with soft green stems like mint and coriander are called ___.",
+      "options": [
+        { "text": "Trees", "correct": false },
+        { "text": "Shrubs", "correct": false },
+        { "text": "Climbers", "correct": false },
+        { "text": "Herbs", "correct": true }
+      ],
+      "topic": "SA3 Ch 3: The World of Plants"
+    },
+    {
+      "id": 110,
+      "question": "Bushy plants with woody stems near the ground like rose and hibiscus are called ___.",
+      "options": [
+        { "text": "Shrubs", "correct": true },
+        { "text": "Trees", "correct": false },
+        { "text": "Creepers", "correct": false },
+        { "text": "Herbs", "correct": false }
+      ],
+      "topic": "SA3 Ch 3: The World of Plants"
     }
   ]
 }
